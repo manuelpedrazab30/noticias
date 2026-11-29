@@ -1,0 +1,254 @@
+{
+ "day": "2026-11-29",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "España celebra elecciones generales con un posible giro a la derecha",
+   "resumen": "Los ciudadanos españoles acuden a las urnas en unas elecciones generales anticipadas. Los comicios podrían poner fin al mandato del presidente Pedro Sánchez y permitir el acceso de la extrema derecha al gobierno.",
+   "enfoques": "The Guardian y DW enfatizan el contexto histórico de la posible llegada de la extrema derecha desde la época de Franco y las protestas recientes, mientras que BBC y Al Jazeera se centran en la disputa electoral.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+     "title": "Spain voting in election that could put far right in power for first time since Franco"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+     "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "title": "Spain goes to the polls as right-wing bloc eyes victory"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+     "title": "Why Spain's election is so important"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Líderes políticos de Israel discuten la formación de un gobierno de unidad",
+   "resumen": "El primer ministro interino Benjamin Netanyahu y Gadi Eisenkot se reúnen para conversar sobre la creación de un gobierno de unidad. Las reuniones ocurren tras la propuesta de Netanyahu de ofrecer una jefatura de gobierno rotativa.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Una explosión en Afganistán deja diez estudiantes muertos",
+   "resumen": "Una explosión registrada cerca de una escuela en el este de Afganistán causa la muerte de diez estudiantes y deja más de cien heridos. Según las autoridades, el incidente fue ocasionado por la negligencia en un depósito de explosivos cercano.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+     "title": "Afghanistan: Several killed in blast near middle school"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El presidente del gobierno español vota en las elecciones anticipadas",
+   "resumen": "El presidente del gobierno español, Pedro Sánchez, vota en un colegio electoral en Madrid durante los comicios generales. Sánchez convocó estas elecciones anticipadas tras el rechazo a reformas en las leyes de vivienda.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+     "title": "Spanish Prime Minister Pedro Sanchez votes in snap election"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+     "title": "Spaniards vote in general election with PM Sanchez in tight race"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Informan que Irán utilizó el servicio Starlink en operaciones militares",
+   "resumen": "Según informes de prensa, Irán utilizó el servicio de internet satelital Starlink durante los primeros días de operaciones contra fuerzas de Estados Unidos. La situación generó descontento en el director ejecutivo de SpaceX, Elon Musk.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+     "title": "Did Iran use Musk’s Starlink in attacks against US forces?"
+    },
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "title": "Iran reportedly used Starlink in military operations against U.S."
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Otorgan máxima condecoración civil a héroe del ataque en Bondi Beach",
+   "resumen": "Ahmed Al-Amed recibe la Cruz al Valor por salvar vidas durante el ataque ocurrido en Bondi Beach. Es el sexto receptor de esta máxima distinción civil por valentía en Australia.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+     "title": "Bondi Beach attack hero receives Australia’s highest bravery award"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+     "title": "Bondi beach attack hero receives Australia's civilian bravery award"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Comienza juicio en la CPI contra el ex presidente filipino Rodrigo Duterte",
+   "resumen": "El ex presidente filipino Rodrigo Duterte enfrenta su primer día de juicio ante la Corte Penal Internacional. El exmandatario es procesado por cargos de lesa humanidad relacionados con su campaña antidrogas.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=e58bc0bee489136e3c689c1e6837d8a7",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+     "title": "Philippine families seek justice as Duterte’s ICC trial set to open"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Ejército encuentra emisora clandestina de disidencias en Cauca",
+   "resumen": "Las fuerzas armadas hallaron una estación de radiodifusión perteneciente a las disidencias de Iván Mordisco en una zona rural del municipio de Argelia. La infraestructura estaba valorada en setenta y cinco millones de pesos.",
+   "enfoques": "Semana destaca que el objetivo de la emisora era intimidar a las comunidades de la región.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GILZOULQRFD77APBD34CUP5LIE.jpg?auth=9d78951937638b89a72caac0cfdea7544f8ce3ce13fe8bb38cca6df3a51b26fa&smart=true&width=1280&height=720",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/asi-era-la-emisora-clandestina-de-las-disidencias-de-ivan-mordisco-que-el-ejercito-encontro-en-el-cauca-estaba-avaluada-en-75-millones-3605297",
+     "title": "Así era la emisora clandestina de las disidencias de Iván Mordisco que el Ejército encontró en el Cauca: estaba avaluada en $75 millones"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/asi-era-la-emisora-de-75-millones-con-la-que-disidencias-de-ivan-mordisco-buscaban-intimidar-a-comunidades-en-argelia-cauca/202606/",
+     "title": "Así era la emisora de $75 millones con la que disidencias de Iván Mordisco buscaban intimidar a comunidades en Argelia, Cauca"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Debate en Colombia sobre cifras de trabajadores con salario mínimo",
+   "resumen": "Un análisis basado en encuestas de hogares señala una reducción en el número de personas que ganan un salario mínimo en el último año. No obstante, se cuestiona la interpretación de dichos datos a partir de otros registros oficiales.",
+   "enfoques": "La República reporta la caída directa de los datos del salario mínimo, mientras que Portafolio incluye la negativa del exdirector del Dane sobre dicha tendencia.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/28/6b0b1112262a5.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/finanzas/exdirector-del-dane-niega-que-haya-caido-a-la-mitad-el-numero-de-personas-que-ganan-un-salario-minimo-507307",
+     "title": "Exdirector del Dane Juan Daniel Oviedo niega que hayan bajado a la mitad las personas que ganan un salario mínimo"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/personas-que-ganan-un-salario-minimo-se-redujeron-a-la-mitad-en-el-ultimo-ano-4534426",
+     "title": "Las personas que ganan un salario mínimo se redujeron a la mitad en el último año"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Ciudadanos demandan al Estado neerlandés por exclusión en pensiones",
+   "resumen": "Abogados demandan al Estado neerlandés en representación de miles de ciudadanos surinameses de los Países Bajos. Acusan al Estado de perjudicarlos al no otorgarles pensiones por los años que vivieron en Surinam antes de su independencia.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/7/9/Y/H/1/o/C3NzaWUNcSRCu2oxuQx3SyDDnoHqVGMWHpzDvtM/0x0x1920x1080-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2641478",
+     "title": "Surinaamse Nederlanders dagen Staat vanwege AOW-gat: 'Strijd nog niet gestreden'"
+    }
+   ]
+  }
+ ]
+}
