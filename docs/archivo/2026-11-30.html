@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbiased — lunes 30 de noviembre de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400;1,8..60,700&display=swap" rel="stylesheet">
+<style>
+  /* Tema oscuro: "papel" casi negro y cálido, "tinta" color hueso. */
+  :root {
+    color-scheme: dark;
+    --yellow: #ffc500;   /* único color: solo marca los puntos ciegos */
+    --ink: #ece8df;
+    --cream: #121110;
+    --white: #1b1a18;    /* superficie de la barra superior */
+    --panel: #26241f;
+    --rule: #3a3833;
+    --caption: #a8a399;
+    --mute: #77736b;
+    --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+    --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--cream); }
+  body { margin: 0; color: var(--ink); font: 16px/1.38 var(--serif); letter-spacing: .01em; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  .utility { background: var(--white); border-bottom: 1px solid var(--rule); }
+  .utility .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; padding-bottom: 8px;
+                   font: 700 13px/1.25 var(--sans); letter-spacing: .01em; text-transform: uppercase; }
+  .utility nav { display: flex; gap: 16px; }
+
+  .masthead { padding: 22px 0 16px; }
+  .wordmark { margin: 0; font-weight: 700; font-style: italic; font-size: 52px; line-height: 1; letter-spacing: -.02em; text-align: center; }
+  .sections { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0;
+              text-align: center; font-size: 13px; letter-spacing: .075em; text-transform: uppercase; }
+  .sections span { color: var(--mute); padding: 0 10px; }
+
+  .eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .eyebrow small { font-weight: 400; color: var(--caption); letter-spacing: .05em; }
+  h2, h3, h4 { margin: 0 0 8px; font-weight: 400; text-wrap: balance; overflow-wrap: break-word; }
+  .h-display { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.02; letter-spacing: -.02em; }
+  .h-lg { font-size: 28px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-md { font-size: 24px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-sm { font-size: 20px; line-height: 1.25; letter-spacing: -.02em; }
+  p { margin: 0 0 8px; }
+  .angles { font-style: italic; font-size: 15px; }
+  img { display: block; width: 100%; height: auto; object-fit: cover; background: var(--panel); filter: brightness(.9); }
+  .credit { font-size: 12px; color: var(--mute); margin: 4px 0 10px; }
+
+  .sources { font-size: 13px; line-height: 1.45; color: var(--caption); font-variant: small-caps; letter-spacing: .05em;
+             border-top: 1px solid var(--rule); padding-top: 6px; margin-top: 10px; }
+  /* Medidor de sesgo: barra de 5 tramos, de izquierda a derecha; claros los lados que cubren la historia */
+  .meter { display: flex; align-items: center; margin: 2px 0 6px;
+           font: 700 11px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--caption); }
+  .meter::before { content: "Izq"; margin-right: 6px; }
+  .meter::after { content: "Der"; margin-left: 6px; }
+  .meter i { width: 28px; height: 9px; background: var(--rule); }
+  .meter i + i { box-shadow: inset 2px 0 0 var(--cream); }
+  .meter i.on { background: var(--ink); }
+  .lead .meter i { width: 40px; height: 12px; }
+  /* El único amarillo de la página: lo que de verdad importa para leer con criterio. */
+  .blind { display: inline-block; margin-top: 6px; padding: 1px 6px; background: var(--yellow);
+           font: 700 12px/1.4 var(--sans); letter-spacing: .02em; text-transform: uppercase; color: #000; }
+
+  .grid { display: grid; grid-template-columns: 1.55fr 1fr 300px; padding: 24px 0 8px; }
+  .grid.cols-2 { grid-template-columns: 1.55fr 1fr; }
+  .grid.cols-1 { grid-template-columns: 1fr; }
+  .grid > * { padding: 0 20px; }
+  .grid > *:first-child { padding-left: 0; }
+  .grid > *:last-child { padding-right: 0; }
+  .grid > * + * { border-left: 1px solid var(--rule); }
+  .story { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }
+  .story:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .lead img { aspect-ratio: 3 / 2; margin-top: 12px; }
+  .lead .summary { font-size: 18px; line-height: 1.44; }
+  .mid img { aspect-ratio: 16 / 10; margin-bottom: 4px; }
+
+  .card { margin-bottom: 20px; }
+  .card h3 { margin: 0; padding: 8px 12px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .card .item { padding: 12px; border-bottom: 1px solid var(--rule); }
+  .card .item:last-of-type { border-bottom: 0; }
+  .card .sources { border-top: 0; padding-top: 0; margin-top: 4px; }
+  /* Colombia: amarillo (mitad), azul y rojo */
+  .card.co { background: #1f1c10; }
+  .card.co h3 { background: #003893; color: #fff; border-top: 10px solid #fcd116; border-bottom: 5px solid #ce1126; }
+  /* Países Bajos: rojo, blanco y azul en franjas iguales */
+  .card.nl { background: #151923; }
+  .card.nl h3 { background: #fff; color: #21468b; border-top: 7px solid #ae1c28; border-bottom: 7px solid #21468b; }
+
+  .row-title { border-top: 1px solid var(--ink); padding-top: 8px; margin-top: 40px; }
+  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 12px 0 0; }
+  .features img { aspect-ratio: 4 / 3; border-radius: 8px; margin-bottom: 10px; }
+
+  footer { border-top: 1px solid var(--rule); margin-top: 56px; padding: 16px 0 40px;
+           font-size: 13px; color: var(--caption); letter-spacing: .05em; }
+  footer a { text-decoration: underline; text-underline-offset: 2px; }
+
+  /* Celular: una columna, titulares igual de grandes */
+  @media (max-width: 860px) {
+    .wrap { padding: 0 16px; }
+    .masthead { padding: 16px 0 12px; }
+    .wordmark { font-size: 44px; }
+    .sections { overflow-x: auto; white-space: nowrap; text-align: left; }
+    .grid, .grid.cols-2, .features { grid-template-columns: 1fr; }
+    .grid > * { padding: 0; }
+    .grid > * + * { border-left: 0; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 16px; }
+    .h-display { font-size: 40px; }
+    .utility .wrap { font-size: 12px; }
+    .utility nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="utility"><div class="wrap">
+  <span>Edición de la mañana · lunes 30 de noviembre de 2026</span>
+  <nav><a href="#archivo">Ediciones anteriores</a><a href="https://github.com/manuelpedrazab30/noticias#readme">Cómo funciona</a></nav>
+</div></div>
+<div class="wrap">
+  <header>
+    <div class="masthead"><h1 class="wordmark">Unbiased</h1></div>
+    <nav class="sections"><a href="#t-geopolitica">Geopolítica</a><span>|</span><a href="#t-economia">Economía</a><span>|</span><a href="#t-colombia">Colombia</a></nav>
+  </header>
+  <main>
+    <div class="grid cols-3"><article class="lead" id="t-geopolitica"><p class="eyebrow">Geopolítica <small>· 5 medios</small></p><h2 class="h-display">Pedro Sánchez dimite tras la derrota electoral en España</h2><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg" alt="" referrerpolicy="no-referrer" fetchpriority="high"><p class="credit">Foto: BBC</p><div class="summary"><p>El bloque conservador ganó las elecciones parlamentarias en España y el Partido Popular de Alberto Núñez Feijóo busca formar gobierno, posiblemente con el partido Vox. Tras la derrota, el primer ministro saliente Pedro Sánchez renunció como líder del Partido Socialista.</p><p class="angles">Washington Examiner destacó la reacción positiva de Donald Trump ante los resultados, mientras que The Guardian y Al Jazeera centraron su cobertura en la salida de Sánchez y el fin de su mandato.</p></div><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><a href="https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro · <a href="https://www.washingtonexaminer.com/news/world/4817238/trump-sanchez-election-loss-great-news/">Washington Examiner</a>, c.-der.</div></article><section class="mid"><article class="story"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 5 medios</small></p><h3 class="h-lg">Inicia el juicio de Rodrigo Duterte en la CPI</h3><p>El ex presidente de Filipinas, Rodrigo Duterte, se declaró no culpable en el juicio iniciado en la Corte Penal Internacional por cargos de crímenes de lesa humanidad. El proceso está relacionado con las muertes ocurridas durante su campaña antidrogas.</p><p class="angles">Al Jazeera y DW detallaron los cargos específicos de asesinato y la estimación de duración del juicio, mientras que The Guardian enfatizó que es el primer líder asiático en ser juzgado en dicho tribunal.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro · <a href="https://nltimes.nl/2026/11/30/trial-former-philippine-president-duterte-begins-icc-alleged-drug-war-murders">NL Times</a>, centro</div></article><article class="story"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h3 class="h-md">Kim Jong Un realizará visita a China</h3><p>Medios estatales informaron que el líder norcoreano Kim Jong Un viajará a China por invitación de Xi Jinping para una visita de estado. Este viaje ocurre en medio de especulaciones sobre posibles relaciones y reuniones con Estados Unidos.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping">The Guardian</a>, izq. · <a href="https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article class="story" id="t-colombia"><p class="eyebrow">Colombia <small>· 2 medios</small></p><h3 class="h-sm">Presidente de Colombia firmará decreto de delimitación en San Andrés</h3><p>El mandatario colombiano viajará a la isla de San Andrés para firmar un decreto que define las líneas de base marítimas del archipiélago. La medida será publicada en las cartas náuticas oficiales.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span><a href="https://www.lasillavacia.com/en-vivo/abelardo-delimita-hoy-el-archipielago-de-san-andres-sobre-nicaragua/">La Silla Vacía</a>, c.-izq. · <a href="https://www.larepublica.co/economia/presidente-de-la-espriella-viajara-hoy-a-san-andres-para-definir-delimitacion-del-archipielago-4536823">La República</a>, ~c.-der.</div></article></section><aside><section class="card co"><h3>Colombia</h3><div class="item"><h4 class="h-sm">Ataque con drones en el sur de Bolívar deja un militar muerto</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i class="on"></i></span><a href="https://www.eltiempo.com/colombia/otras-ciudades/un-cabo-muerto-y-seis-militares-heridos-deja-nuevo-ataque-con-drones-contra-la-base-de-san-lucas-el-segundo-mortal-en-el-sur-de-bolivar-en-noviembre-3605527">El Tiempo</a>, ~c.-der. · <a href="https://www.semana.com/nacion/articulo/eln-seria-el-responsable-del-ataque-con-drones-y-explosivos-en-el-sur-de-bolivar-donde-fue-asesinado-un-cabo-del-ejercito/202620/">Semana</a>, ~der.</div><span class="blind">Punto ciego · solo derecha</span></div><div class="item"><h4 class="h-sm">Reacciones internacionales ante la victoria de la derecha en España</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span><a href="https://www.lasillavacia.com/en-vivo/el-pp-gana-elecciones-en-espana-y-alberto-nunez-feijoo-seria-el-nuevo-presidente/">La Silla Vacía</a>, c.-izq. · <a href="https://www.portafolio.co/economia/gobierno/de-la-espriella-felicita-a-alberto-nunez-feijoo-y-a-santiago-abascal-por-triunfo-electoral-de-la-derecha-en-espana-507364">Portafolio</a>, ~c.-der.</div></div><div class="item" id="t-economia"><p class="eyebrow">Economía <small>· 1 medio</small></p><h4 class="h-sm">Aumenta la tasa de desempleo en Colombia según el Dane</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i></i></span><a href="https://www.larepublica.co/economia/el-dane-reporto-325-000-ocupados-menos-en-octubre-y-la-tasa-de-desempleo-subio-a-8-4-4536860">La República</a>, ~c.-der.</div></div></section></aside></div>
+    <p class="eyebrow row-title">También hoy</p><div class="features"><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Recapturan a reclusa embarazada tras fuga en Nuevo México</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape">The Guardian</a>, izq. · <a href="https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Terremoto de magnitud 7.4 en el mar de Bering genera alerta de tsunami</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea">The Guardian</a>, izq. · <a href="https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Tribunal francés rechaza apelación de Nicolas Sarkozy</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i></i><i></i><i></i></span><a href="https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq.</div><span class="blind">Punto ciego · solo izquierda</span></article></div>
+  </main>
+  <footer id="archivo">
+    <p>Orientación: AllSides y Media Bias/Fact Check · ~ = estimación propia</p>
+    <p>Ediciones anteriores: <a href="../archivo/2026-11-29.html">2026-11-29</a> · <a href="../archivo/2026-11-28.html">2026-11-28</a> · <a href="../archivo/2026-11-27.html">2026-11-27</a> · <a href="../archivo/2026-11-26.html">2026-11-26</a> · <a href="../archivo/2026-11-25.html">2026-11-25</a> · <a href="../archivo/2026-11-24.html">2026-11-24</a> · <a href="../archivo/2026-11-23.html">2026-11-23</a> · <a href="../archivo/2026-11-22.html">2026-11-22</a> · <a href="../archivo/2026-11-21.html">2026-11-21</a> · <a href="../archivo/2026-11-20.html">2026-11-20</a> · <a href="../archivo/2026-11-19.html">2026-11-19</a> · <a href="../archivo/2026-11-18.html">2026-11-18</a> · <a href="../archivo/2026-11-17.html">2026-11-17</a> · <a href="../archivo/2026-11-16.html">2026-11-16</a></p>
+  </footer>
+</div>
+</body>
+</html>
