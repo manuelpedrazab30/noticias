@@ -1,0 +1,290 @@
+{
+ "day": "2026-12-01",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Jensen Huang niega ante el Congreso de EE. UU. haber entregado información confidencial",
+   "resumen": "El director ejecutivo de Nvidia, Jensen Huang, compareció en reuniones a puerta cerrada ante comisiones del Congreso de Estados Unidos. Durante las sesiones, Huang negó haber compartido información confidencial con una presunta espía china con la que mantuvo una relación.",
+   "enfoques": "Ars Technica y The Guardian destacan las sospechas del Congreso y la preocupación por una posible interceptación de chips por parte de China, mientras que otros medios se enfocan únicamente en la comparecencia y las declaraciones del ejecutivo.",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+     "title": "House leaders question Jensen Huang over affair with alleged Chinese spy"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+     "title": "Nvidia CEO tells Congress he did nothing wrong"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-rdf",
+     "title": "Nvidia's Huang: Did not believe affair was with Chinese spy"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+     "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataque ruso con misiles en Ucrania deja al menos cinco muertos",
+   "resumen": "Rusia lanzó una ola de ataques masivos con misiles y drones que dejó al menos cinco muertos en Kiev y decenas de heridos. La ofensiva afectó la infraestructura de transporte, alcanzando un puente sobre el río Dniéper y dañando la residencia del embajador británico.",
+   "enfoques": "Washington Examiner resalta que es la primera vez que se destruye un cruce del río Dniéper durante el conflicto, mientras que The Guardian enfatiza los daños a la residencia diplomática británica.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+     "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-all-1573-rdf",
+     "title": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes key Ukrainian bridge in major daytime attack"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4818884/russia-escalates-bridge-attacks-first-dnieper-river-crossing-destroyed/",
+     "title": "Russia escalates bridge attacks with destruction of first Dnieper crossing"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Kim Jong-un se reúne con Xi Jinping durante su visita a China",
+   "resumen": "El líder norcoreano Kim Jong-un llegó a Pekín en una visita de Estado para reunirse con el presidente chino Xi Jinping. Ambos mandatarios conversaron sobre el fortalecimiento de las relaciones bilaterales y asuntos de interés común.",
+   "enfoques": "Washington Examiner destaca las declaraciones oficiales de que la visita refleja el creciente poder global de Corea del Norte, mientras que BBC y otros medios se centran en el compromiso de apoyo de China.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+     "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010?maca=en-rss-en-all-1573-rdf",
+     "title": "North Korea's Kim Jong Un meets China's Xi in Beijing"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4817660/kim-jong-un-arrive-china-meet-xi-jingping/",
+     "title": "Kim Jong Un arrives in China to meet with Xi"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Chuck Schumer es reelecto como líder de los demócratas en el Senado",
+   "resumen": "Los senadores demócratas reeligieron a Chuck Schumer como su líder en el Senado de Estados Unidos para el próximo periodo legislativo. Schumer se impuso en una votación secreta tras enfrentar un desafío impulsado por el sector progresista de la bancada.",
+   "enfoques": "The Guardian destaca la tensión interna provocada por la candidatura del progresista Chris Van Hollen, mientras que BBC y DW se concentran en la trayectoria y ratificación de Schumer.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=7a97aacd7496706070a0227c73ac992b",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+     "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+     "title": "Who is Chuck Schumer, US Senate majority leader?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-all-1573-rdf",
+     "title": "Schumer wins another term as Senate Democratic leader"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ford cerrará la producción de automóviles en su planta de Colonia",
+   "resumen": "La empresa estadounidense Ford anunció el fin de la fabricación de vehículos en su planta de Colonia, Alemania, tras casi un siglo de operaciones. La medida afectará a unos 2.300 trabajadores de la instalación.",
+   "enfoques": "The Guardian atribuye la decisión a la competencia con empresas chinas y la desaceleración del mercado de vehículos eléctricos, mientras que BBC y DW enfatizan los problemas de rentabilidad y el impacto en el sector automotriz alemán.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+     "title": "Ford to end car production in Germany after nearly a century"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+     "title": "Germany: Ford to end Cologne vehicle production"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+     "title": "Ford to end car production in Germany after more than 100 years"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Extremistas israelíes atacan e incendian iglesias en Cisjordania",
+   "resumen": "Grupos de extremistas israelíes atacaron e incendiaron instalaciones en iglesias y un monasterio palestino en Cisjordania ocupada. Los agresores quemaron objetos religiosos, un vehículo y dejaron pintadas con mensajes violentos.",
+   "enfoques": "BBC añade a su cobertura la presencia de generales israelíes retirados que protegen a agricultores palestinos, mientras que The Guardian resalta la posibilidad de que Italia se sume a un boicot contra productos de los asentamientos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+     "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+     "title": "Pastor’s defiant message after Israeli settlers attack his church"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Inicia juicio masivo contra más de 500 presuntos pandilleros en El Salvador",
+   "resumen": "Un tribunal de El Salvador inició un juicio masivo contra más de 560 presuntos integrantes de pandillas. Organizaciones de derechos humanos señalan que varios de los procesados han permanecido detenidos durante años sin pruebas ni acusaciones formales.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
+     "title": "El Salvador holds second mass trial for hundreds of suspected gang members"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Gobierno colombiano negocia ajustes a la Ley de Rescate con el Congreso",
+   "resumen": "Representantes del Gobierno de Colombia y ponentes del Congreso se reunieron para discutir modificaciones al proyecto de Ley de Rescate económico. La negociación se enfoca en ajustes al IVA y en descartar impuestos a la cerveza o la venta de activos estatales.",
+   "enfoques": "La Silla Vacía detalla los acuerdos específicos para no imponer IVA al internet ni vender activos como Ecopetrol, mientras que La República resalta la falta de un texto definitivo tras levantarse la reunión.",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/diario-del-gobierno-de-abelardo-conclusiones-de-la-reunion-con-ponentes/",
+     "title": "Diario del gobierno de Abelardo: conclusiones de la reunión con ponentes"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/gobierno-y-ponentes-levantan-reunion-y-no-habra-ponencia-de-ley-de-rescate-4538364",
+     "title": "Gobierno y ponentes levantan reunión y no habrá ponencia de Ley de Rescate"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Gobierno colombiano busca consensos parlamentarios sobre la ley de rescate económico",
+   "resumen": "El ministro del Interior de Colombia sostuvo reuniones con legisladores para acordar el contenido de la ley de rescate económico. Según el funcionario, existe un ambiente favorable en el Congreso para lograr consensos sobre el texto definitivo.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/gobierno-converso-con-el-congreso-para-lograr-acuerdos-sobre-la-ley-de-rescate-economico-4538394",
+     "title": "Gobierno conversó con el Congreso para lograr acuerdos sobre la ley de rescate económico"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Cancelan huelga de transporte en Países Bajos tras lograr un acuerdo",
+   "resumen": "Los sindicatos y las patronales del transporte público regional en los Países Bajos alcanzaron un acuerdo sobre el nuevo convenio colectivo de trabajo. Como consecuencia del acuerdo pactado, las organizaciones sindicales desconvocaron los paros previstos para esta semana.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/01/dutch-public-transport-unions-reach-deal-cancelling-planned-strikes",
+     "title": "Dutch public transport unions reach deal, cancelling planned strikes"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/regional-transport-strikes-called-off-after-unions-announce-deal/",
+     "title": "Regional transport strikes called off after unions announce deal"
+    }
+   ]
+  }
+ ]
+}
