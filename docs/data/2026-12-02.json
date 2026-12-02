@@ -1,0 +1,266 @@
+{
+ "day": "2026-12-02",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "El inversor estadounidense Warren Buffett fallece a los 96 años",
+   "resumen": "El inversor estadounidense Warren Buffett, quien dirigió la firma Berkshire Hathaway, falleció a los 96 años de edad. Según The Guardian, la compañía confirmó que el deceso ocurrió el martes de forma pacífica.",
+   "enfoques": "Mientras BBC y The Guardian destacan su faceta filantrópica, DW resalta su retiro como director ejecutivo a finales de 2025.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/46c5/live/4c633d70-1dd0-11ef-baa7-25d483663b8e.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+     "title": "Warren Buffett, famed investor and philanthropist, dies aged 96"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+     "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-all-1573-rdf",
+     "title": "Legendary investor Warren Buffett dead at 96"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+     "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Rusia realiza ataques con misiles contra infraestructura urbana en Ucrania",
+   "resumen": "Rusia lanzó una serie de ataques con misiles contra Ucrania que causaron cinco muertos en Kiev y alcanzaron un puente en el río Dniéper. Según The Guardian, la residencia del embajador británico en la capital también sufrió daños.",
+   "enfoques": "Washington Examiner centra su cobertura en la relevancia estratégica del puente afectado, mientras que The Guardian enfatiza el impacto en la residencia diplomática británica.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+     "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-all-1573-rdf",
+     "title": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes key Ukrainian bridge in major daytime attack"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4818884/russia-escalates-bridge-attacks-first-dnieper-river-crossing-destroyed/",
+     "title": "Russia escalates bridge attacks with destruction of first Dnieper crossing"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Chuck Schumer es reelegido como líder demócrata en el Senado",
+   "resumen": "El senador por Nueva York Chuck Schumer, de 76 años, fue reelegido como líder de la bancada demócrata en el Senado de Estados Unidos. El legislador ha encabezado a su partido en la Cámara Alta durante casi una década.",
+   "enfoques": "The Guardian enfatiza el descontento de votantes jóvenes y progresistas ante la reelección, a diferencia de DW y Al Jazeera que se centran en los detalles de la votación.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/34993e1e9def0122fbd785bfc8a7253b76f1cf39/0_0_6179_4943/master/6179.jpg?width=700&quality=85&auto=format&fit=max&s=ab2b2adeee6ccd55886f8e3f2aa9ffd7",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
+     "title": "Young people furious after Democrats pick Schumer as majority leader: ‘A vote for the status quo’"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+     "title": "Who is Chuck Schumer, US Senate majority leader?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-all-1573-rdf",
+     "title": "Schumer wins another term as Senate Democratic leader"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ford cesará la producción de vehículos en su fábrica de Colonia",
+   "resumen": "La empresa Ford anunció el cierre de la producción de automóviles en su planta de Colonia, Alemania. Según DW y The Guardian, la decisión afectará aproximadamente a 2.300 puestos de trabajo.",
+   "enfoques": "The Guardian enmarca el cierre en el contexto de la competencia china y el freno de los vehículos eléctricos, aspectos no mencionados por los otros medios.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+     "title": "Ford to end car production in Germany after nearly a century"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+     "title": "Germany: Ford to end Cologne vehicle production"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+     "title": "Ford to end car production in Germany after more than 100 years"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Kim Jong-un se reúne con Xi Jinping durante visita a China",
+   "resumen": "El líder norcoreano Kim Jong-un viajó a Pekín para sostener reuniones oficiales con el presidente chino Xi Jinping. El encuentro busca fortalecer las relaciones diplomáticas bilaterales entre ambas naciones.",
+   "enfoques": "Washington Examiner destaca que la visita refleja el peso global de Corea del Norte, mientras que BBC resalta que se trata del segundo encuentro entre ambos líderes este año.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+     "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4817660/kim-jong-un-arrive-china-meet-xi-jingping/",
+     "title": "Kim Jong Un arrives in China to meet with Xi"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Un militar muere tras un ataque armado en Suárez, Cauca",
+   "resumen": "Un militar del Ejército Nacional falleció tras un ataque perpetrado en el parque principal del municipio de Suárez, Cauca. El Tiempo y Semana atribuyen la acción armada a disidencias de las Farc.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5CNGVXNAJVEB7IRJA5737O5Z2U.jpg?auth=438c08d89e59c24c49848be53e9c3abb2201348f990aaae8b2031aeceffe47d5&smart=true&width=960&height=540",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/el-era-el-soldado-johiner-esneyder-gutierrez-pabon-asesinado-en-un-ataque-de-disidentes-de-las-farc-en-el-parque-principal-de-suarez-cauca-3606118",
+     "title": "Él era el soldado Johiner Esneyder Gutiérrez Pabón, asesinado en un ataque de disidentes de las Farc en el parque principal de Suárez, Cauca"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cali/articulo/disidencias-de-las-farc-atacaron-al-ejercito-en-pleno-parque-central-de-suarez-cauca-un-militar-fue-asesinado/202641/",
+     "title": "Disidencias de las Farc atacaron al Ejército en pleno parque central de Suárez, Cauca: un militar fue asesinado"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El Salvador inicia un juicio masivo contra cientos de acusados",
+   "resumen": "Las autoridades de El Salvador iniciaron un juicio masivo contra más de 500 presuntos integrantes de pandillas. Según Al Jazeera, organizaciones de derechos humanos señalan que estos procesos colectivos niegan el derecho a una audiencia justa.",
+   "enfoques": "BBC resalta que varios acusados llevan años detenidos sin pruebas, mientras que Al Jazeera cita denuncias de organizaciones civiles sobre el debido proceso.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
+     "title": "Mass trial of El Salvador ‘gang members’"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Aprueban en primer debate el proyecto de presupuesto para Bogotá",
+   "resumen": "El proyecto del presupuesto de Bogotá para 2027, por un monto de 42,6 billones de pesos, superó su primer debate en el Concejo Distrital. Los recursos asignados se destinarán a obras de infraestructura, educación, vivienda y salud.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/09/25/6ab6a514399bb.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/presupuesto-de-bogota-para-2027-por-42-6-billones-pasa-el-primer-debate-en-concejo-de-esta-manera-se-repartiria-507531",
+     "title": "Presupuesto de Bogotá para 2027 por $42,6 billones pasa el primer debate en Concejo: de esta manera se repartiría"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Sindicatos de transporte en Países Bajos desconvocan la huelga anunciada",
+   "resumen": "Los sindicatos y los empleadores del transporte público regional en Países Bajos alcanzaron un acuerdo sobre el convenio colectivo de trabajo. Tras el consenso, las organizaciones sindicales cancelaron los paros que tenían programados.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/regional-transport-strikes-called-off-after-unions-announce-deal/",
+     "title": "Regional transport strikes called off after unions announce deal"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/01/dutch-public-transport-unions-reach-deal-cancelling-planned-strikes",
+     "title": "Dutch public transport unions reach deal, cancelling planned strikes"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "El aeropuerto de Maastricht prevé incremento de pasajeros por un cierre",
+   "resumen": "El aeropuerto de Maastricht Aachen proyecta recibir entre 250.000 y 450.000 pasajeros adicionales debido al cierre temporal del aeropuerto de Eindhoven. La llegada de viajeros permitirá añadir rutas comerciales hacia destinos en África y Oriente Medio.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/ece-incoming/lsmmdo-file7zciol8awqethzzv9oq.jpg/alternates/BASE_SIXTEEN_NINE/file7zciol8awqethzzv9oq.jpg",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/regio/maastricht/en-plots-kun-je-vanaf-maastricht-vliegen-naar-marokko-kaapverdie-of-egypte-sluiting-eindhoven-airport-levert-250.000-tot-450.000-extra-reizigers-op/165314244.html",
+     "title": "En plots kun je vanaf Maastricht vliegen naar Marokko, Kaapverdië of Egypte: sluiting Eindhoven Airport levert 250.000 tot 450.000 extra reizigers op"
+    }
+   ]
+  }
+ ]
+}
