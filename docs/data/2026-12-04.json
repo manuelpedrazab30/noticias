@@ -1,0 +1,248 @@
+{
+ "day": "2026-12-04",
+ "ai": "Gemini/gemini-flash-lite-latest",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Jensen Huang comparece ante el Senado estadounidense por chips y espionaje",
+   "resumen": "El director ejecutivo de Nvidia, Jensen Huang, testificó ante el Senado estadounidense en una audiencia donde enfrentó cuestionamientos sobre el contrabando de chips hacia China y su relación con una presunta espía china. Según DW y TechCrunch, Huang atribuyó la llegada de chips restringidos a China a fugas en la cadena de suministro.",
+   "enfoques": "Medios como The Guardian y TechCrunch enfatizaron las acusaciones de haber mentido al Congreso y el impacto en la credibilidad del directivo, mientras que la BBC y DW se centraron en los detalles generales de la audiencia y las declaraciones sobre el suministro.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+     "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain"
+    },
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Presidente Abelardo anuncia recorte de 24 billones en gasto público",
+   "resumen": "El presidente Abelardo de la Espriella anunció un recorte de 24 billones de dólares en el gasto público de el Estado. El mandatario detalló que la reducción se logrará mediante recortes de nómina, la eliminación de contratos de prestación de servicios y cambios en el gasto.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11e46e37803.r_d.1201-512-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/abelardo-promete-recorte-de-24-billones-si-le-dan-facultades-en-tributaria/",
+     "title": "Abelardo promete recorte de $24 billones si le dan facultades en tributaria"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/que-no-cunda-el-panico-de-la-espriella-anuncia-recorte-de-24-billones-al-estado-y-otros-cambios-economicos-507695",
+     "title": "'Que no cunda el pánico': De La Espriella anuncia recorte de $24 billones al Estado y otros cambios económicos"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/abelardo-de-la-espriella-anuncio-un-recorte-de-24-billones-en-el-gasto-publico-4540302",
+     "title": "Presidente Abelardo de la Espriella anunció un recorte de $24 billones en el gasto público"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Informan que presunta espía china solicitó empleo en Nvidia",
+   "resumen": "Legisladores informaron que una presunta espía china solicitó un puesto de trabajo en Nvidia. Según la BBC y The Telegraph, la revelación sobre Alice Huang se dio a conocer antes del testimonio de Jensen Huang.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/policy/technology/4821202/alleged-chinese-spy-jensen-huang-nvidia-job/",
+     "title": "Alleged Chinese spy asked Jensen Huang for Nvidia job, Meeks says"
+    },
+    {
+     "name": "The Telegraph",
+     "label": "centro-der",
+     "link": "https://www.telegraph.co.uk/business/2026/12/03/jensen-huang-nvidia-congress-hearing-china-chips-spy-market/",
+     "title": "Huang admits suspected spy applied for job at Nvidia"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Tribunal determina que Woolworths engañó a clientes con descuentos falsos",
+   "resumen": "La corte federal de Australia dictaminó que el supermercado Woolworths engañó a los compradores al promover descuentos falsos. Según The Guardian, la medida afecta a la mayor cadena de supermercados del país por contravenir la ley del consumidor.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+     "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Russell Brand apelará condena por agresión sexual y violación",
+   "resumen": "El comediante Russell Brand presentó una notificación para apelar su condena y su sentencia de prisión. Según DW y The Guardian, el artista cumple una pena de más de diez años tras ser hallado culpable de violación y agresión sexual.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/2200f26d30668ece18744a854ed4c69d69448754/1085_43_2501_2001/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=904b069b114f0892fe8a0675e0eea2e3",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
+     "title": "Russell Brand to appeal against conviction for rape and sexual assault"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf",
+     "title": "UK: Russell Brand to appeal rape, sexual assault convictions"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Edmundo González regresa a Venezuela tras su exilio",
+   "resumen": "El líder opositor venezolano Edmundo González regresó a su país tras permanecer en el exilio. Según Al Jazeera y la BBC, González participó como candidato presidencial en las elecciones de 2024 frente a Nicolás Maduro.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+     "title": "Rapturous scenes as Venezuela opposition leader returns from exile"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Descubren tumbas reales mayas intactas en Guatemala",
+   "resumen": "Dos tumbas reales mayas fueron halladas intactas debajo de un antiguo palacio en Guatemala. Según DW y Ars Technica, el descubrimiento aporta información sobre la historia y los gobernantes de una ciudad poco conocida.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286?maca=en-rss-en-all-1573-rdf",
+     "title": "Guatemala unveils discovery of rare intact Maya royal tombs"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+     "title": "Two intact royal tombs discovered in Guatemalan jungle"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Ataque con explosivos afecta central hidroeléctrica de Celsia en el Valle",
+   "resumen": "Un atentado con explosivos se registró en la zona de captación de la central hidroeléctrica Alto Tuluá, situada entre los municipios de Tuluá y Buga. El hecho paralizó las operaciones de la planta en medio de una alerta energética.",
+   "enfoques": "Semana calificó el hecho directamente como un 'atentado terrorista', mientras que El Tiempo lo describió de manera más neutral como un ataque con explosivos.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SIWK7KORQZCNFBYEA7K76ZR3XY.webp?auth=62463d45f2827fb7a0919cf5296f9725a5b93dd8a19aa75f79a8bfb353e8c32d&smart=true&width=700&height=394",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/ataque-con-explosivos-paraliza-operaciones-de-una-central-hidroelectrica-de-celsia-entre-los-municipios-de-tulua-y-buga-en-el-centro-del-valle-3606838",
+     "title": "Ataque con explosivos paraliza operaciones de una central hidroeléctrica de Celsia entre los municipios de Tuluá y Buga en el centro del Valle"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cali/articulo/nuevo-atentado-terrorista-en-el-valle-atacaron-central-hidroelectrica-de-alto-tulua-en-medio-de-la-alerta-energetica/202626/",
+     "title": "Nuevo atentado terrorista en el Valle: atacaron central hidroeléctrica de Alto Tuluá en medio de la alerta energética"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "Desacuerdo en la coalición de Sittard-Geleen sobre la sede de funcionarios",
+   "resumen": "Existe un desacuerdo dentro de la coalición del municipio de Sittard-Geleen respecto a la financiación para la vivienda de los funcionarios. Según De Limburger, el partido gob apoya mantener el plan original mientras que el resto opta por realizar una investigación.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/ece-incoming/h78lr9-de-verbouwing-van-gemeentehuis-in-geleen-is-gestaakt/alternates/BASE_SIXTEEN_NINE/De%20verbouwing%20van%20gemeentehuis%20in%20Geleen%20is%20gestaakt",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/regio/sittard-geleen/coalitie-sittard-geleen-lijnrecht-tegenover-elkaar-in-debat-over-huisvesting-ambtenaren-gob-wil-als-enige-behoud-van-oorspronkelijk-plan/165489903.html",
+     "title": "Coalitie Sittard-Geleen lijnrecht tegenover elkaar in debat over huisvesting ambtenaren: gob wil als enige behoud van oorspronkelijk plan"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Países Bajos rechaza a más solicitantes ucranianos tras endurecer reglas",
+   "resumen": "El Servicio de Indigencia y Naturalización de los Países Bajos ha rechazado un mayor número de solicitudes de protección temporal por parte de ciudadanos ucranianos. Según NOS, el promedio mensual de negativas aumentó de manera significativa desde el endurecimiento de las normas de acogida.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/3/2/n/W/B/D/8adrYnoqSWHQKopxxJBWiXFvwKb5NiXXnfGZ97B/557x140x3296x1854-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2642153",
+     "title": "Nederland weigert zeven keer zoveel Oekraïners sinds aanscherping opvangregels"
+    }
+   ]
+  }
+ ]
+}
