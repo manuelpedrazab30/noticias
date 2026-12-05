@@ -1,0 +1,296 @@
+{
+ "day": "2026-12-05",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Piloto estadounidense es rescatado tras estrellarse su caza en Ormuz",
+   "resumen": "Un piloto de un avión caza F-16 de Estados Unidos fue rescatado tras caer cerca del estrecho de Ormuz. Las causas del incidente siguen siendo desconocidas mientras las autoridades investigan lo sucedido.",
+   "enfoques": "Washington Examiner y BBC destacan las declaraciones de Donald Trump sobre el buen estado del piloto, mientras que DW y The Guardian enfatizan que la causa del siniestro sigue sin aclararse.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+     "title": "US F-16 aircraft downed near Hormuz: What happened and how?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/policy/defense/4824023/f-16-pilot-survive-down-strait-of-hormuz-drone-boat-rescue/",
+     "title": "F-16 pilot survives going down near Strait of Hormuz thanks to drone boat rescue"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataque a mina en Pakistán deja muertos y rehenes extranjeros",
+   "resumen": "Un grupo de militantes atacó el proyecto minero Reko Diq en la provincia de Balochistán, Pakistán, provocando al menos cinco muertos. Durante el asalto, varias personas fueron tomadas como rehenes, incluidos ciudadanos extranjeros.",
+   "enfoques": "Al Jazeera enfatiza el cuestionamiento a la capacidad de seguridad del gobierno pakistaní, mientras que BBC, DW y The Guardian centran su cobertura en la presencia de rehenes internacionales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+     "title": "At least two Australians among miners taken hostage in Pakistan"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+     "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf",
+     "title": "Pakistan: Militants storm mining project and take foreign hostages"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Aviones lanzan folletos sobre La Habana solicitando libertad de expresión",
+   "resumen": "Una o más aeronaves pequeñas lanzaron volantes con demandas políticas sobre la capital de Cuba. El presidente Miguel Díaz-Canel condenó lo sucedido calificándolo como una provocación gubernamental.",
+   "enfoques": "The Guardian identifica a un piloto canadiense en un hidroavión ultraligero como responsable, mientras que Washington Examiner menciona la presencia de dos aeronaves y detalles de testigos presenciales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-rdf",
+     "title": "Cuba: Plane drops 'independence' leaflets over Havana"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4823414/leaflet-drop-havana-cuba-free-election/",
+     "title": "Leaflets dropped over Havana calling for free elections"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Incendio de un camión en un túnel causa veintiséis muertos en China",
+   "resumen": "Al menos veintiséis personas murieron tras incendiarse un camión en un túnel de autopista en la provincia de Fujian, China. El siniestro y el posterior bloqueo de la vía impidieron la evacuación de los atrapados.",
+   "enfoques": "DW especifica que la mayoría de los fallecidos se encontraban en un autobús bloqueado, a diferencia de BBC y The Guardian que enfatizan la causa del fuego reportada por medios estatales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf",
+     "title": "China: Dozens killed as truck catches fire inside tunnel"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "title": "Highway tunnel fire in China kills 26, state media reports"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "John Bolton es condenado a seis meses de prisión",
+   "resumen": "El exasesor de seguridad nacional de Estados Unidos, John Bolton, fue sentenciado a seis meses de cárcel. La condena se debe al manejo indebido de información clasificada que compartió con familiares.",
+   "enfoques": "The Guardian profundiza en la trayectoria ideológica y diferencias políticas de Bolton con Trump, mientras que BBC y DW se limitan a informar sobre los detalles de la condena judicial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison",
+     "title": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
+     "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Corte Suprema estadounidense autoriza ejecución militar de Nidal Hasan",
+   "resumen": "La Corte Suprema de Estados Unidos rechazó detener la ejecución del exmayor Nidal Hasan, condenado por matar a trece personas en 2009. Hasan enfrentará la pena de muerte mediante un escuadrón de fusilamiento militar este sábado.",
+   "enfoques": "BBC y The Guardian destacan que se trata de la primera ejecución militar por escuadrón de fusilamiento en Estados Unidos en décadas, mientras que DW se centra en la secuencia de decisiones judiciales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+     "title": "US to execute Fort Hood shooter by military firing squad"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf",
+     "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Donald Trump nombra a Mike Waltz como nuevo portavoz de la Casa Blanca",
+   "resumen": "El presidente electo Donald Trump anunció a Mike Waltz como el próximo secretario de Prensa de la Casa Blanca. Waltz, actual embajador ante las Naciones Unidas, asumirá sus funciones el primero de enero.",
+   "enfoques": "BBC detalla la rotación previa en dicho cargo, mientras que DW y The Guardian recogen las declaraciones de Trump elogiando el desempeño de Waltz.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+     "title": "Trump picks Mike Waltz as next White House press secretary"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf",
+     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Abelardo de la Espriella declara insubsistente a subgerente de EnTerritorio",
+   "resumen": "El presidente Abelardo de la Espriella apartó de su cargo al subgerente de EnTerritorio argumentando presuntos hechos de corrupción. El mandatario afirmó que hay agentes encubiertos en entidades públicas y solicitó la actuación de la Fiscalía.",
+   "enfoques": "Semana resalta la respuesta defensiva del funcionario removido, mientras que La República se enfoca en las medidas y exigencias del presidente ante la Fiscalía.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/X3J4S73QPVBXDAQS7446GENQWU.jpg?auth=6a9e4e18e7cd6fb736a60d7e219e2e5a730be4f6b6b1301cb31061d04131f547&smart=true&width=1280&height=720",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/de-la-espriella-declara-insubsistente-a-subgerente-de-enterritorio-por-presuntos-sobornos-4540684",
+     "title": "El presidente Abelardo de la Espriella declaró insubsistente a subgerente de EnTerritorio"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/leonardo-andrade-respondio-a-de-la-espriella-tras-declararlo-insubsistente-por-presunta-corrupcion-no-es-un-agente-encubierto/202635/",
+     "title": "Leonardo Andrade respondió a De La Espriella tras declararlo insubsistente por presunta corrupción: “No es un agente encubierto”"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Estados Unidos registra una pérdida imprevista de empleos en noviembre",
+   "resumen": "La economía de Estados Unidos perdió seis mil puestos de trabajo durante el mes de noviembre. El resultado contrasta con las proyecciones de los analistas, que preveían un incremento en la contratación.",
+   "enfoques": "The Guardian destaca la revisión a la baja de las cifras de empleo de los dos meses anteriores, un elemento que no menciona la BBC.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+     "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "El director del COA solicita no rechazar a grupos de asilados",
+   "resumen": "El nuevo presidente del organismo neerlandés de recepción de asilados pidió que los municipios dejen de vetar a ciertos grupos de refugiados. La medida cuenta con el respaldo explícito de la ministra de Asilo y Migración.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/5/7/D/j/G/G/sdkfspmdgnVspgnyhw1hPpZHN3h5SLf11UqUMnD/3x236x3936x2214-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2642305",
+     "title": "Nieuwe COA-baas wil dat gemeenten niet langer groepen asielzoekers weigeren"
+    }
+   ]
+  }
+ ]
+}
