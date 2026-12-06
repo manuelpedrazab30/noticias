@@ -1,0 +1,254 @@
+{
+ "day": "2026-12-06",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Surfista muere en ataque de tiburón en Australia",
+   "resumen": "Un surfista joven murió tras un ataque de tiburón en la costa de Australia. La policía y los equipos de rescate acudieron al lugar de los hechos.",
+   "enfoques": "The Guardian destaca que el incidente ocurrió en la costa sur de Nueva Gales del Sur frente a numerosos testigos, mientras que la BBC y DW se centran en la confirmación policial y el hallazgo de restos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+     "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+     "title": "Human remains found after shark attack on surfer in Australia"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "title": "Surfer dies in shark attack in eastern Australia"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ocho muertos en ataque miliciano a mina en Pakistán",
+   "resumen": "Ocho personas, incluidos tres extranjeros, murieron en un ataque miliciano contra un proyecto minero en la provincia de Baluchistán. Las fuerzas de seguridad abatieron a los atacantes en el enfrentamiento posterior.",
+   "enfoques": "The Guardian y DW detallan las nacionalidades de las víctimas y la identidad de un exsoldado australiano fallecido, mientras que la BBC se enfoca en el número total de víctimas y la toma de rehenes.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+     "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ejecutan por fusilamiento al autor del tiroteo en Fort Hood",
+   "resumen": "Nidal Hasan fue ejecutado por un pelotón de fusilamiento militar tras un prolongado proceso legal. El agresor había matado a 13 personas en la base del Ejército de Fort Hood en 2009.",
+   "enfoques": "Al Jazeera resalta la descripción de los testigos sobre el carácter surrealista y silencioso del evento, mientras que la BBC y DW enfatizan que es la primera ejecución militar de este tipo en más de 60 años.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+     "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
+     "title": "US military executes Fort Hood shooter by firing squad"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Mike Waltz es designado nuevo secretario de prensa de la Casa Blanca",
+   "resumen": "Mike Waltz asumirá el cargo de secretario de prensa de la Casa Blanca en enero. El presidente estadounidense nombró al exasesor de seguridad nacional para el puesto.",
+   "enfoques": "Al Jazeera destaca las declaraciones de Waltz definiéndose como un luchador para Trump, mientras que DW menciona la valoración del presidente sobre la relevancia del cargo a nivel mundial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+     "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf",
+     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Australia conmemora un año del tiroteo en Bondi Beach",
+   "resumen": "Miles de personas se reunieron en Bondi Beach para recordar a las víctimas del atentado ocurrido durante la celebración de Hanukkah. El evento contó con mensajes de apoyo y actos de recuerdo.",
+   "enfoques": "The Guardian enfatiza las declaraciones del primer ministro Anthony Albanese afirmando que los asistentes no están solos, frente a la cobertura general de la BBC sobre la concentración masiva.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6ef8/live/6c5ff5f0-f172-11f1-99a1-253766e7ad8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+     "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+     "title": "One year on from Bondi Beach shooting, Australia remembers"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Muere comandante militar de Hamás en ataque en Gaza",
+   "resumen": "El ejército israelí informó sobre la muerte de Nafez Sabih, identificado como jefe del ala militar de Hamás, durante un ataque nocturno en Gaza. Un familiar confirmó el fallecimiento.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+     "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "title": "Hamas military chief killed in overnight Gaza strike"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Muere a los 48 años la actriz Marlyne Barrett",
+   "resumen": "La actriz Marlyne Barrett, conocida por sus papeles en televisión, falleció a los 48 años. Representantes y medios informaron que su muerte ocurrió tras una enfermedad.",
+   "enfoques": "The Guardian detalla que la actriz había anunciado previamente su diagnóstico de cáncer uterino y ovárico, mientras que la BBC menciona que falleció tras una breve enfermedad según un representante.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48",
+     "title": "Marlyne Barrett, Chicago Med actor, dies at 48"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+     "title": "Chicago Med star Marlyne Barrett dies aged 48"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Dos ciudadanos británicos son liberados tras 18 años en Dubái",
+   "resumen": "Dos hombres británicos, incluidos Ryan Cornelius y Charles Ridley, fueron liberados tras pasar 18 años detenidos en Dubái. Cornelius había sido detenido inicialmente en 2008 bajo sospecha de fraude.",
+   "enfoques": "The Guardian destaca que la liberación de Cornelius se produjo tras la presión del gobierno británico y un grupo de la ONU debido a su detención arbitraria.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+     "title": "British businessman released after 18 years’ imprisonment in Dubai"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+     "title": "Two British men freed after 18 years in Dubai prison"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Tres policías heridos en hostigamiento en Tolima",
+   "resumen": "Tres oficiales de la policía resultaron heridos tras un ataque contra una caravana en el departamento del Tolima. Las autoridades locales atribuyen la autoría a las disidencias de las FARC.",
+   "enfoques": "Semana detalla que el ataque iba dirigido específicamente contra una caravana del Goes, mientras que El Tiempo enfatiza el rechazo de la gobernadora departamental ante lo sucedido.",
+   "blind": "derecha",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/05/6b149e5c44593.jpeg",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/hostigamiento-contra-la-policia-en-tolima-deja-tres-oficiales-heridos-senalan-a-las-disidencias-de-las-farc-3607329",
+     "title": "Hostigamiento contra la Policía en Tolima deja tres oficiales heridos: señalan a las disidencias de las Farc"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/manizales/articulo/dos-policias-heridos-en-hostigamiento-a-caravana-del-goes-en-tolima/202636/",
+     "title": "Tres policías heridos en hostigamiento a caravana del Goes en Tolima"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Transportadores rechazan propuesta gubernamental sobre el precio del diésel",
+   "resumen": "Representantes del gremio de transportadores criticaron la posible alza del diésel propuesta por el Gobierno en la reforma tributaria. El presidente de la Asociación Colombiana de Camioneros cuestionó la fórmula de cálculo.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/transportadores-rechazan-posible-alza-del-diesel-propuesta-por-el-gobierno-en-la-tributaria-4541802",
+     "title": "Transportadores rechazan posible alza del diésel propuesta por el Gobierno en la tributaria"
+    }
+   ]
+  }
+ ]
+}
