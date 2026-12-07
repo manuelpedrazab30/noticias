@@ -1,0 +1,272 @@
+{
+ "day": "2026-12-07",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Gadi Eisenkot anuncia un acuerdo para formar gobierno en Israel",
+   "resumen": "El líder opositor israelí Gadi Eisenkot afirmó estar listo para formar un gobierno que reemplace al del primer ministro Benjamin Netanyahu. Para asumir la jefatura de gobierno, la nueva coalición deberá someterse a una votación en el parlamento israelí.",
+   "enfoques": "Al Jazeera enfatiza la falta de detalles sobre los miembros del gabinete, mientras que otros medios se centran en el avance de las negociaciones y el inicio del plazo parlamentario.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
+     "title": "Why has Israel’s Eisenkot not named members of his government?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel: Gadi Eisenkot tells president he can form government"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/",
+     "title": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Tesla y SpaceX cancelan las conversaciones para una fusión empresarial",
+   "resumen": "Las empresas Tesla y SpaceX pusieron fin a las negociaciones para concretar una fusión entre ambas compañías. La decisión se tomó tras no alcanzar un acuerdo sobre la valoración de Tesla.",
+   "enfoques": "Ars Technica y TechCrunch enfatizan el desacuerdo sobre la valoración de Tesla como la causa de la ruptura, mientras que BBC y The Guardian destacan la magnitud histórica que habría tenido la operación.",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "title": "Elon Musk’s Tesla and SpaceX end merger talks"
+    },
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+     "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+     "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El presidente ucraniano Volodímir Zelenski se reúne con autoridades en Reino Unido",
+   "resumen": "Volodímir Zelenski viajó a Reino Unido para reunirse con el primer ministro Andy Burnham y fortalecer la cooperación entre ambos países. Durante su visita, el mandatario ucraniano alertó sobre posibles ataques rusos contra los sistemas financieros europeos.",
+   "enfoques": "Al Jazeera y The Guardian destacan las advertencias de Zelenski sobre las intenciones de Rusia hacia Reino Unido y sus mercados, mientras que DW enfatiza las reuniones bilaterales y los ataques recientes en Zaporiyia.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/16d65aa70f102bad7ab7ab900e7f34dddd454d1f/999_0_6729_5384/master/6729.jpg?width=700&quality=85&auto=format&fit=max&s=68b615e82f00ceab160ea8b56b2b953b",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+     "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+     "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Un caza estadounidense es derribado por fuego amigo cerca de Ormuz",
+   "resumen": "Un avión de combate F-16 de Estados Unidos fue alcanzado por error por otra aeronave estadounidense cerca del estrecho de Ormuz. Tras el incidente, el Pentágono anunció que dejará de utilizar el término fuego amigo para referirse a estos eventos.",
+   "enfoques": "BBC destaca el rescate del piloto mediante un bote dron, mientras que DW y The Guardian se enfocan en el cambio de nomenclatura del Pentágono respecto a estos incidentes.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+     "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf",
+     "title": "US F-16 downed near Iran mistakenly targeted by own side, US says"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Autoridades investigan masacre de tres personas en Rozo, Colombia",
+   "resumen": "Tres personas, dos hombres y una mujer, fueron asesinadas en el corregimiento de Rozo, en Palmira. Las autoridades ya identificaron a las víctimas y continúan las investigaciones para dar con los responsables.",
+   "enfoques": "Semana destaca que una de las víctimas habría sido el objetivo principal de los sicarios, a diferencia de El Tiempo que enfoca la nota en la investigación general.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/NUS5XASPGZDLVK3GTWODK5CYF4.jpg?auth=fc31ab85c157100a1b831f63f51d67d28f97db890dded9f08af4c3647cb6746e&smart=true&width=1920&height=1080",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/quienes-eran-las-victimas-de-la-masacre-en-el-corregimiento-de-rozo-en-palmira-valle-asi-avanza-la-investigacion-por-el-triple-asesinato-3607524",
+     "title": "¿Quiénes eran las víctimas de la masacre en el corregimiento de Rozo, en Palmira, Valle? Así avanza la investigación por el triple asesinato"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cali/articulo/identifican-a-las-tres-victimas-de-la-masacre-en-rozo-palmira-una-de-ellas-seria-el-objetivo-de-los-sicarios/202627/",
+     "title": "Identifican a las tres víctimas de la masacre en Rozo, Palmira: una de ellas sería el objetivo de los sicarios"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Cierran edificio de la Universidad Nacional en Bogotá por amenazas a decana",
+   "resumen": "La Universidad Nacional de Colombia cerró temporalmente el edificio de la Facultad de Derecho en la sede Bogotá tras amenazas dirigidas a su decana. La medida se tomó de forma preventiva mientras las autoridades universitarias evalúan la situación.",
+   "enfoques": "La Silla Vacía detalla que hubo panfletos y un ataque con pintura roja en la oficina de la decana, aspecto no especificado en el reporte de Semana.",
+   "blind": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/BFVVF7KUFFGDFD26A32IYAMNWE.jpg?auth=202a1ac3544570b3a6de851bf6e421ab4f637c7498f6bacd968d8b5d39e58420&smart=true&width=630&height=345",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/unal-cierra-edificio-de-la-facultad-de-derecho-tras-amenazas-a-su-decana/",
+     "title": "Unal cierra edificio de la facultad de Derecho tras amenazas a su decana"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/bogota/articulo/cierran-temporalmente-el-edificio-de-la-facultad-de-derecho-de-la-universidad-nacional-sede-bogota-por-amenazas/202636/",
+     "title": "Cierran temporalmente el edificio de la Facultad de Derecho de la Universidad Nacional, sede Bogotá, por amenazas"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "The New York Times acuerda la compra de Letterboxd por 330 millones",
+   "resumen": "La compañía The New York Times anunció un acuerdo para adquirir la red social sobre cine Letterboxd por 330 millones de dólares. La plataforma mantendrá su acceso gratuito junto con las opciones de suscripción de pago existentes.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/c6f1e7542751b87dfa309b51f74dde02c628c863/230_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=4afeebc829554fc430012456609d5f8e",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+     "title": "New York Times agrees to acquire film platform Letterboxd for $330m"
+    },
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+     "title": "The New York Times is acquiring Letterboxd for $330M"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Integrantes de la junta de Fedegán solicitan la renuncia de su presidente",
+   "resumen": "Nueve miembros de la junta directiva de Fedegán solicitaron la dimisión del presidente del gremio ganadero, José Félix Lafaurie. Los directivos plantearon una transición ordenada para garantizar la continuidad institucional de la entidad.",
+   "enfoques": "La Silla Vacía atribuye la solicitud a un mes de disputas entre el presidente del gremio y el gobierno, mientras que Portafolio resalta la petición de los directivos por una transición respetuosa.",
+   "blind": "",
+   "image": "https://www.youtube.com/embed/o_jDP9DPGKc",
+   "image_source": "La Silla Vacía",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/miembros-de-la-junta-de-fedegan-piden-a-lafaurie-que-renuncie-al-cargo/",
+     "title": "Miembros de la junta de Fedegán piden a Lafaurie que renuncie al cargo"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/agro/crece-polemica-nueve-miembros-de-la-junta-directiva-de-fedegan-piden-renuncia-de-jose-felix-lafaurie-507857",
+     "title": "Crece polémica: nueve miembros de la junta directiva de Fedegán piden renuncia de José Félix Lafaurie"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Colombia prepara negociaciones del salario mínimo tras próximo dato de inflación",
+   "resumen": "El departamento de estadística colombiano presentará el informe de inflación de noviembre, un dato clave para definir el aumento del salario mínimo de 2027. Las estimaciones sitúan la cifra de inflación anual en un 6,6 por ciento.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/01/30/697ce051e3a3a.r_d.1024-682-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/inflacion-en-colombia-este-es-el-dato-que-se-conocera-y-que-sera-clave-para-el-salario-minimo-de-507853",
+     "title": "Salario mínimo de 2027 entra en una semana decisiva: el Dane revelará una de las cifras más esperadas del año"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Un incendio en tubería de hidrógeno paraliza el puerto de Rotterdam",
+   "resumen": "Una fuga en una tubería de hidrógeno provocó un incendio en la zona portuaria de Rotterdam. El incidente ha obligado a paralizar las operaciones en gran parte del puerto y las labores de extinción podrían prolongarse.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/07/hydrogen-fire-grinds-operations-large-part-rotterdam-port-area-halt",
+     "title": "Hydrogen fire grinds operations in large part of Rotterdam port area to a halt"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/hydrogen-pipeline-fire-shuts-down-port-area-could-burn-for-days/",
+     "title": "Hydrogen pipeline fire shuts down port area, could burn for days"
+    }
+   ]
+  }
+ ]
+}
