@@ -1,0 +1,278 @@
+{
+ "day": "2026-12-08",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Ulrich Siegmund es elegido primer ministro del estado alemán de Sajonia-Anhalt",
+   "resumen": "Ulrich Siegmund, del partido Alternativa para Alemania, fue elegido primer ministro del estado de Sajonia-Anhalt en una segunda vuelta de votaciones. Se trata de la primera vez que un político de extrema derecha asume la jefatura de un estado alemán desde 1945.",
+   "enfoques": "BBC y The Guardian destacan las advertencias del canciller alemán sobre un punto de inflexión democrático, mientras que Washington Examiner enfatiza el fracaso del cordón sanitario de los partidos tradicionales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+     "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+     "title": "Germany's AfD becomes first far-right party to lead a state since WWII"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "title": "Far right takes power in German state for first time since World War Two"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4826204/right-wing-afd-wins-german-state-election/",
+     "title": "Right-wing AfD wins German state elections as establishment ‘firewall’ fails"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado para 2028",
+   "resumen": "La congresista por Nueva York Alexandria Ocasio-Cortez anunció que se presentará a las elecciones para el Senado de Estados Unidos en 2028. La decisión surge tras el anuncio de retiro del actual líder demócrata en la Cámara Alta, Chuck Schumer.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+     "title": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
+     "title": "AOC announces 2028 Senate bid following Schumer retirement news"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos contempla suspender ayuda a Ucrania si ocurre un cierre gubernamental",
+   "resumen": "El gobierno de Estados Unidos advirtió sobre la posible suspensión de la ayuda militar a Ucrania si no se aprueba el presupuesto antes de la fecha límite. La medida busca presionar a demócratas y republicanos para alcanzar un acuerdo sobre el plan de gasto estatal.",
+   "enfoques": "Mientras BBC se enfoca en los preparativos del Pentágono, Al Jazeera destaca las declaraciones del presidente Zelenskyy expresando su deseo de que no se corte la asistencia militar.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+     "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump threatens Ukraine aid cuts if US government shuts down"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Reclusa escapa de prisión en Bélgica tras intercambiar ropa con su hija",
+   "resumen": "Jessica Lancini, condenada a 30 años por el homicidio de su exesposo, se fugó de una cárcel cerca de Bruselas durante una visita familiar. La reclusa logró salir del recinto tras intercambiar vestimenta con su hija de 15 años.",
+   "enfoques": "DW enfatiza la inclusión de la prisionera en la lista de los más buscados y la interrogación a su hija, mientras BBC y Al Jazeera centran su encuadre en los detalles del escape.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
+     "title": "Belgian prison break: How did a murderer escape dressed as her daughter?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf",
+     "title": "Belgian murderer escapes prison by swapping clothes with teen daughter"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+     "title": "Belgian murderer swaps clothes with daughter to escape prison"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Hallan muerta en su residencia a la atleta etíope Frehiwot Gesese",
+   "resumen": "La atleta etíope Frehiwot Gesese, de 20 años, fue encontrada sin vida en su vivienda en Adís Abeba. Las autoridades investigan el caso y han señalado a su esposo como el principal sospechoso.",
+   "enfoques": "DW y The Guardian enmarcan el suceso dentro del incremento de asesinatos de atletas femeninas en África Oriental, a diferencia de BBC que destaca los logros deportivos de Gesese.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+     "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf",
+     "title": "Ethiopian athlete, 20, dies with husband named as suspect"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+     "title": "Ethiopian athlete Frehiwot Gesese found killed at home"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Tesla y SpaceX cancelan negociaciones para fusionar ambas empresas",
+   "resumen": "Las empresas Tesla y SpaceX abandonaron las conversaciones encaminadas a realizar una fusión corporativa entre ambas firmas. La falta de acuerdo respecto a la valoración financiera de Tesla impidió concretar la transacción.",
+   "enfoques": "Ars Technica resalta las objeciones de los accionistas de Tesla sobre la operación, mientras BBC y The Guardian subrayan la magnitud histórica que habría tenido la fusión de ambas compañías.",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "title": "Elon Musk’s Tesla and SpaceX end merger talks"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+     "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Piden rigor técnico en negociación del salario mínimo colombiano ante la inflación",
+   "resumen": "La presidenta de la ANDI, Luz Stella Murgas, solicitó rigor técnico en las negociaciones para fijar el salario mínimo debido a la persistencia de la alta inflación. La cifra anual alcanzó un 6,62 % en noviembre, frente al 5,30 % registrado en el mismo mes del año anterior.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1819683f9cc.r_d.2067-522-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/crecimiento/andi-pide-que-el-salario-minimo-para-2027-se-defina-con-rigor-tecnico-ante-persistencia-de-la-inflacion-507912",
+     "title": "Andi pide que el salario mínimo para 2027 se defina con rigor técnico ante persistencia de la alta inflación"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/murgas-advierte-que-inflacion-de-6-62-exige-rigor-en-la-negociacion-del-salario-minimo-4542782",
+     "title": "Murgas advierte que inflación de 6,62% exige rigor en la negociación del salario mínimo"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Autoridades frustran un atentado con explosivos contra la Policía en Jamundí",
+   "resumen": "Las autoridades interceptaron en Jamundí un vehículo cargado con 420 kilogramos de explosivos dirigidos contra la estación de Policía local. Según El Tiempo, dos presuntos disidentes de las FARC murieron durante la operación policial.",
+   "enfoques": "El Tiempo destaca la confirmación del presidente De La Espriella y la muerte de los disidentes, mientras que Semana centra su reporte en el video que registró el momento de la detonación.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RWENXYC4LZHJVBRWSBSYY56FUQ.jpeg?auth=877f6f82d66e776ff61e47eb163d798b78b898134708d871c56a3479cde859c7&smart=true&width=1280&height=720",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/el-presidente-abelardo-de-la-espriella-confirmo-que-frustran-atentado-terrorista-y-caen-abatidos-dos-presuntos-disidentes-de-farc-en-jamundi-valle-3607851",
+     "title": "Video | El presidente De La Espriella confirma que frustran atentado terrorista y caen abatidos dos presuntos disidentes de Farc en Jamundí, Valle"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cali/articulo/frustraron-atentado-terrorista-con-420-kilos-de-explosivos-contra-la-policia-en-jamundi-camara-capto-momento-de-la-detonacion/202649/",
+     "title": "Frustraron atentado terrorista con 420 kilos de explosivos contra la Policía en Jamundí; cámara captó momento de la detonación"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "The New York Times demanda a la empresa de IA de Elon Musk",
+   "resumen": "The New York Times presentó una demanda por infracción de derechos de autor contra la empresa de inteligencia artificial de Elon Musk. El medio afirma que la compañía utilizó millones de sus artículos sin autorización para entrenar al chatbot Grok.",
+   "enfoques": "TechCrunch enmarca el hecho recordando litigios previos del periódico contra OpenAI, Microsoft y Perplexity, mientras The Guardian resalta el reclamo de indemnizaciones multimillonarias.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=700&quality=85&auto=format&fit=max&s=e1fe025dd76503aa6fd6027343e5ecf3",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+     "title": "New York Times sues Elon Musk’s AI company for copyright infringement"
+    },
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "La Corte Penal Internacional busca dialogar con Estados Unidos ante posibles sanciones",
+   "resumen": "Los Estados miembros de la Corte Penal Internacional aprobaron la creación de una delegación compuesta por 11 países para negociar con Estados Unidos. El tribunal busca entablar un diálogo frente a las sanciones que el gobierno estadounidense planea imponer contra la institución.",
+   "enfoques": "NL Times resalta la participación de Países Bajos en la delegación aprobada por unanimidad, mientras DutchNews enfatiza la disposición general del tribunal a entablar conversaciones.",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/08/netherlands-joins-icc-delegation-seeking-talks-us-sanctions",
+     "title": "The Netherlands joins ICC delegation seeking talks with U.S. over sanctions"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/icc-is-open-to-talks-with-the-us-after-sanctions-threat/",
+     "title": "ICC is “open to talks” with the US after sanctions threat"
+    }
+   ]
+  }
+ ]
+}
