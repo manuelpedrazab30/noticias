@@ -1,0 +1,272 @@
+{
+ "day": "2026-12-10",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "La Knesset somete a votación un nuevo gobierno liderado por Eisenkot",
+   "resumen": "Gadi Eisenkot presentó ante el parlamento israelí una propuesta de gobierno de coalición para sustituir a Benjamin Netanyahu. El proceso incluye una moción de confianza que podría finalizar la gestión del actual primer ministro.",
+   "enfoques": "Washington Examiner resalta los mensajes de Eisenkot a Estados Unidos y sus apoyos partidarios, mientras The Guardian destaca las advertencias de Netanyahu sobre la estabilidad de la coalición.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/677c443297af1c23b97d3076903e68b85a2cde6c/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fc0be3b1f9e86dd0aa22ea4c3b44ea8a",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+     "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel: Knesset votes on new Eisenkot coalition government"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4830111/eisenkot-message-speech-vote-israel/",
+     "title": "Eisenkot issues message to US in speech vote to cement coalition: ‘Judge us by our actions’"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El primer ministro de Sajonia-Anhalt se reúne con líderes estatales alemanes",
+   "resumen": "Ulrich Siegmund, jefe de gobierno de Sajonia-Anhalt por la AfD, asistió a una reunión de gobernadores con el canciller Friedrich Merz. Es la primera vez que un representante de dicho partido participa en este encuentro de líderes regionales.",
+   "enfoques": "DW pone énfasis en la preocupación de la comunidad judía y medidas hacia medios públicos, mientras BBC centra su reporte en el plan de acción del partido.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+     "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
+     "title": "AfD leader joins talks with state premiers for first time"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
+     "title": "Jewish voices sound alarm as far-right AfD takes power in German state"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+     "title": "What can Germany's far-right AfD do with its new power in east?"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Sindicatos y gremios presentan propuestas para el salario mínimo de 2027",
+   "resumen": "Las centrales obreras colombianas solicitaron un aumento del 16 % para el salario mínimo de 2027. Por su parte, los gremios empresariales propusieron un incremento del 6,77 %.",
+   "enfoques": "La Silla Vacía reporta una posible propuesta del gobierno del 15 %, mientras La República y Portafolio se enfocan en los cálculos detallados sobre el monto base.",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/10/6b1ada4d4141e.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/salario-minimo-2027-sindicatos-proponen-un-aumento-del-16/",
+     "title": "Salario mínimo 2027: sindicatos proponen un aumento del 16%"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/se-destapan-las-cartas-sindicatos-y-gremios-anunciaron-sus-propuestas-para-el-aumento-del-salario-minimo-508063",
+     "title": "Se destapan las cartas: sindicatos y gremios anunciaron sus propuestas para el aumento del salario mínimo para 2027"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/se-conocieron-las-propuestas-para-el-minimo-de-2027-en-esto-quedaria-en-ambos-escenarios-4543963",
+     "title": "En esto quedaría el salario mínimo de 2027 con las propuestas de gremios y sindicatos"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Nvidia reduce el salario base de su director ejecutivo a un dólar",
+   "resumen": "La empresa Nvidia recortó el salario base de Jensen Huang a un dólar y suspendió sus bonificaciones hasta 2028. La decisión fue comunicada mediante una notificación formal ante las autoridades regulatorias.",
+   "enfoques": "DW menciona que Huang testificará ante legisladores estadounidenses, mientras TechCrunch enfatiza los detalles técnicos del reporte financiero.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
+     "title": "Nvidia chief Jensen Huang's salary slashed to $1"
+    },
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+     "title": "What Jensen Huang's $1 Nvidia salary actually means"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Fallece la diseñadora Mónica Vives Saravia en un accidente de tránsito",
+   "resumen": "La diseñadora Mónica Vives Saravia falleció tras un accidente de tránsito en el departamento de La Guajira. La mujer se desplazaba junto a su familia cuando ocurrió el evento vial.",
+   "enfoques": "El Tiempo menciona las condolencias del presidente colombiano e investigaciones de las autoridades, mientras Semana ofrece un reporte breve del suceso.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/QVBDZTSQV5GZLJLIVWNPW6T2BE.jpg?auth=6bf6ca3afff236791cdf9235d4103dfff4e732353e69da46d68ed6a8cd363918&smart=true&width=1920&height=1080",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/murio-monica-vives-saravia-joven-disenadora-en-tragico-accidente-de-transito-en-la-guajira-presidente-y-personalidades-lamentaron-su-fallecimiento-3608425",
+     "title": "Murió Mónica Vives Saravia, joven diseñadora, en trágico accidente de tránsito en La Guajira: presidente y personalidades lamentaron su fallecimiento"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/tragedia-en-guajira-joven-disenadora-samaria-murio-en-accidente-de-transito-viajaba-con-su-familia/202621/",
+     "title": "Tragedia en La Guajira: Mónica Vives Saravia, joven diseñadora, murió en un accidente de tránsito; viajaba con su familia"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Sectores políticos anuncian alianza electoral con el Pacto Histórico",
+   "resumen": "Movimientos liderados por Juan Fernando Cristo, Claudia López y Roy Barreras acordaron una alianza con el Pacto Histórico para los próximos comicios. La coalición prevé definir sus candidaturas mediante consultas interpartidistas.",
+   "enfoques": "La Silla Vacía señala que dentro del Pacto Histórico desconocían el acuerdo, mientras Portafolio enfoca su nota en la estrategia de consultas interpartidistas.",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/10/6b1accab5e1e7.png",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/partidos-de-cristo-y-claudia-se-unen-al-pacto-en-el-pacto-no-sabian/",
+     "title": "Partidos de Cristo y Claudia se unen al Pacto. En el Pacto no sabían"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/pacto-historico-y-movimientos-de-claudia-lopez-roy-barreras-y-juan-fernando-cristo-se-alian-para-las-elecciones-508056",
+     "title": "Pacto Histórico y movimientos de Claudia López, Roy Barreras y Juan Fernando Cristo se alían para las elecciones"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Navi Pillay recibe el Premio Nobel de la Paz en Noruega",
+   "resumen": "La abogada sudafricana Navi Pillay recibió el Premio Nobel de la Paz 2026 durante una ceremonia en el Ayuntamiento de Oslo. La distinción reconoce su labor previa al frente de la Oficina de Derechos Humanos de la ONU y como jueza de la CPI.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
+     "title": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/10/former-icc-judge-navi-pillay-receives-nobel-peace-prize-norway",
+     "title": "Former ICC judge Navi Pillay receives Nobel Peace Prize in Norway"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Condenan a periodista ruso mientras Putin ofrece su conferencia de prensa anual",
+   "resumen": "El presidente ruso Vladimir Putin respondió a preguntas de medios en su habitual conferencia de prensa anual. Paralelamente, la justicia de ese país condenó a prisión al periodista de investigación Oleg Roldugin.",
+   "enfoques": "The Guardian destaca la coincidencia temporal de la condena con la conferencia, mientras DW contextualiza el cierre reciente del medio Novaya Gazeta.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+     "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-rdf",
+     "title": "Russia sentences investigative journalist to nearly six years prison"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Medios evalúan alternativas globales para la obtención de tierras raras",
+   "resumen": "Diversas iniciativas buscan desarrollar la capacidad de procesamiento de tierras raras para abastecer la industria tecnológica y de defensa. Estos minerales requieren infraestructuras especializadas que actualmente lidera China.",
+   "enfoques": "DW analiza la estrategia estatal de India frente al dominio chino, mientras Ars Technica expone el proyecto de reciclaje de una empresa emergente estadounidense.",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1-1152x648.webp",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf",
+     "title": "Can India's rare earth industry challenge China's dominance?"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+     "title": "The US needs rare earth minerals. This startup has a cleaner way to get them."
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Países Bajos planea aplicar un impuesto al azúcar desde 2030",
+   "resumen": "El gobierno neerlandés contempla gravar los alimentos procesados que contengan más del 13 % de azúcar a partir de enero de 2030. La medida busca encarecer los productos con alto contenido de este ingrediente.",
+   "enfoques": "NL Times precisa que el impuesto abarca también bebidas, mientras DutchNews destaca que la tarifa aumentará paulatinamente.",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/10/dutch-sugar-tax-set-make-sweet-foods-drinks-expensive-2030",
+     "title": "Dutch sugar tax set to make sweet foods and drinks more expensive from 2030"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/sugar-tax-to-push-up-prices-of-sweet-foods-from-2030/",
+     "title": "Sugar tax to push up prices of sweet foods from 2030"
+    }
+   ]
+  }
+ ]
+}
