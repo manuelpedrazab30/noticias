@@ -1,0 +1,272 @@
+{
+ "day": "2026-12-11",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Gadi Eisenkot asume como nuevo primer ministro de Israel tras votación",
+   "resumen": "El parlamentario Gadi Eisenkot juró como nuevo primer ministro de Israel tras ganar una votación de confianza con 58 votos a favor y 50 en contra. El exjefe militar asume la jefatura del Gobierno en reemplazo de Benjamin Netanyahu.",
+   "enfoques": "The Guardian destaca la promesa de Eisenkot de curar la división nacional tras años de gobierno de extrema derecha, mientras Washington Examiner enfatiza las abstenciones de los partidos árabes y su mensaje hacia Estados Unidos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live"
+    },
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/israel-gadi-eisenkot-asume-como-primer-ministro-y-desbanca-a-netanyahu/",
+     "title": "Israel: Gadi Eisenkot asume como primer ministro y desbanca a Netanyahu"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+     "title": "Gadi Eisenkot sworn in as Israel’s next prime minister"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+     "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4830361/eisenkot-ousts-netanyahu-israel-prime-minister/",
+     "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister after winning confidence vote to form new government"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Detienen a presuntos responsables de atentado contra Abelardo De La Espriella",
+   "resumen": "Las autoridades capturaron a varios presuntos responsables del atentado contra Abelardo De La Espriella en la ciudad de Pasto. Según La Silla Vacía, dos de los aprehendidos serían hombres de confianza de alias Caregato.",
+   "enfoques": "Semana se refiere a De La Espriella como presidente en sus titulares, a diferencia de los otros medios que se centran estrictamente en el operativo y la captura.",
+   "blind": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/ZJP2VE54Y5BGDDZM4JP2DIKA6U.jpg?auth=1542f99ef63d3fb0152d729f060ac17cbe0e2fc068dc3da208d7c33e923981f9&smart=true&width=1600&height=868",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/capturados-presuntos-responsables-del-atentado-contra-abelardo-en-pasto/",
+     "title": "Capturados presuntos responsables del atentado contra Abelardo en Pasto"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/capturan-a-presuntos-responsables-del-atentado-contra-abelardo-de-la-espriella-en-pasto-esto-es-lo-que-se-sabe-508082",
+     "title": "Capturan a presuntos responsables del atentado contra Abelardo De La Espriella en Pasto: esto es lo que se sabe"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/primeras-cuatro-personas-capturadas-por-el-atentado-contra-el-presidente-abelardo-de-la-espriella/202656/",
+     "title": "Primeras cuatro personas capturadas por el atentado contra el presidente Abelardo De La Espriella"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos elimina el Estatuto de Protección Temporal para libaneses",
+   "resumen": "El Gobierno de Estados Unidos canceló la designación del Estatuto de Protección Temporal para los ciudadanos del Líbano. La decisión elimina los permisos de residencia y trabajo legal para los libaneses que cumplían los requisitos en territorio estadounidense.",
+   "enfoques": "Al Jazeera y The Guardian enfatizan que la medida ocurre en medio de la invasión israelí al Líbano, mientras Washington Examiner centra su atención en la revisión de condiciones realizada por el Departamento de Seguridad Nacional.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/56c9a747076c49a204d1d242bc5a7c4103aaa7d7/559_0_5593_4474/master/5593.jpg?width=700&quality=85&auto=format&fit=max&s=b0d2b9605cb99f2f356e72d515e2b0c9",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+     "title": "US ends temporary protected status for eligible Lebanese people"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+     "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/",
+     "title": "Mullin revokes Lebanon’s Temporary Protected Status allowing nationals to work in US"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Nvidia reduce a un dólar el salario base de su director",
+   "resumen": "La empresa Nvidia recortó el salario base anual de su director ejecutivo, Jensen Huang, a un dólar y suspendió sus bonificaciones hasta 2028. Huang asumió nuevamente el liderazgo de la compañía tras prestar declaración ante el Congreso estadounidense.",
+   "enfoques": "TechCrunch prioriza en su titular las declaraciones de Huang en el Congreso sobre la desviación de chips, mientras BBC y DW se concentran en el significado del cambio salarial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
+     "title": "Nvidia chief Jensen Huang's salary slashed to $1"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+     "title": "What Jensen Huang's $1 Nvidia salary actually means"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Deuda externa de Colombia alcanzó 46 por ciento del PIB en septiembre",
+   "resumen": "La deuda externa total de Colombia alcanzó los 252.902 millones de dólares al cierre de septiembre. Este monto representa el 46 por ciento del Producto Interno Bruto nacional.",
+   "enfoques": "La República resalta las cifras específicas del sector público, mientras Portafolio enfatiza el incremento anual del 6,9 por ciento en comparación con el año anterior.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/06/28/68606b2461114.png",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/deuda-externa-de-colombia-llego-a-los-us-252-902-millones-en-septiembre-y-alcanzo-el-46-del-pib-508081",
+     "title": "Deuda externa de Colombia llegó a los US$ 252.902 millones en septiembre y alcanzó el 46% del PIB"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/deuda-externa-totalizo-us-252-902-millones-y-llego-a-46-del-pib-a-septiembre-4544371",
+     "title": "Deuda externa totalizó US$252.902 millones y llegó a 46% del PIB a septiembre"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Fitch mantiene la calificación de riesgo de Colombia en BB",
+   "resumen": "La agencia de calificación Fitch mantuvo la nota crediticia de Colombia en la categoría BB. No obstante, la entidad advirtió sobre el deterioro fiscal y proyectó que la deuda pública alcanzará el 64,9 por ciento del PIB en 2028.",
+   "enfoques": "La República advierte sobre riesgos vinculados a la Ley de Rescate y la inflación, mientras Portafolio enfatiza la alerta sobre el menor crecimiento económico.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/12/14/693ed02a2f058.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/crecimiento/fitch-mantiene-la-nota-de-colombia-en-bb-pero-advierte-sobre-el-deterioro-fiscal-y-el-menor-crecimiento-economico-508089",
+     "title": "Fitch mantiene la nota de Colombia en BB, pero advierte sobre el deterioro fiscal y el menor crecimiento económico"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/fitch-mantuvo-la-calificacion-de-colombia-en-bb-pero-advierte-por-deficit-fiscal-y-deuda-4544107",
+     "title": "Fitch mantuvo la calificación de Colombia en BB, pero advierte por déficit fiscal y deuda"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Fallece a los 81 años el cantautor estadounidense Don McLean",
+   "resumen": "El cantante y compositor estadounidense Don McLean falleció a los 81 años de edad. McLean fue el autor de la célebre canción American Pie, lanzada en 1971.",
+   "enfoques": "The Guardian precisa que la causa del fallecimiento fue un paro cardíaco, detalle que no incluye la BBC.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aaf2/live/7eb802c0-f4e6-11f1-8195-9b194497d3ab.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+     "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+     "title": "Looking back at the career of American Pie singer Don McLean"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Reino Unido suspende visados de visitante a ciudadanos de Eritrea",
+   "resumen": "El Gobierno de Reino Unido suspendió la emisión de visados de visita para los ciudadanos de Eritrea. La medida responde a la falta de cooperación de ese país en el proceso de repatriación de migrantes.",
+   "enfoques": "DW remarca que es la primera vez que Gran Bretaña prohíbe visados a todo un país por este motivo, mientras Al Jazeera lo encuadra en las políticas gubernamentales de restricción migratoria.",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+     "title": "Why is the UK blocking visitor visas for Eritreans?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf",
+     "title": "UK bans visas for Eritrean nationals over refused migrant returns"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Países Bajos aplicará impuesto al azúcar en alimentos desde 2030",
+   "resumen": "El Gobierno de Países Bajos planea implementar un impuesto a los alimentos empaquetados con más de un 13 por ciento de azúcar a partir de 2030. La medida encarecerá los productos dulces y bebidas que superen dicho límite.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/10/dutch-sugar-tax-set-make-sweet-foods-drinks-expensive-2030",
+     "title": "Dutch sugar tax set to make sweet foods and drinks more expensive from 2030"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/sugar-tax-to-push-up-prices-of-sweet-foods-from-2030/",
+     "title": "Sugar tax to push up prices of sweet foods from 2030"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "Niels Dauven es nominado como nuevo alcalde de Meerssen",
+   "resumen": "Niels Dauven fue propuesto como el nuevo alcalde del municipio de Meerssen en Países Bajos. Dauven, de 32 años, es originario de la localidad de Berg en Terblijt.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/ece-incoming/9wgcz1-wethouder-niels-dauven-niet-achter-het-bureau-blijven-zitten-maar-de-straat-op-.jpg/alternates/BASE_SIXTEEN_NINE/Wethouder%20Niels%20Dauven%20niet%20achter%20het%20bureau%20blijven%20zitten%20maar%20de%20straat%20op_.jpg",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/regio/meerssen/niels-dauven-uit-berg-en-terblijt-wordt-de-nieuwe-burgemeester-van-meerssen/164871334.html",
+     "title": "Niels Dauven uit Berg en Terblijt wordt de nieuwe burgemeester van Meerssen"
+    }
+   ]
+  }
+ ]
+}
