@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbiased — domingo 13 de diciembre de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400;1,8..60,700&display=swap" rel="stylesheet">
+<style>
+  /* Tema oscuro: "papel" casi negro y cálido, "tinta" color hueso. */
+  :root {
+    color-scheme: dark;
+    --yellow: #ffc500;   /* único color: solo marca los puntos ciegos */
+    --ink: #ece8df;
+    --cream: #121110;
+    --white: #1b1a18;    /* superficie de la barra superior */
+    --panel: #26241f;
+    --rule: #3a3833;
+    --caption: #a8a399;
+    --mute: #77736b;
+    --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+    --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--cream); }
+  body { margin: 0; color: var(--ink); font: 16px/1.38 var(--serif); letter-spacing: .01em; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  .utility { background: var(--white); border-bottom: 1px solid var(--rule); }
+  .utility .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; padding-bottom: 8px;
+                   font: 700 13px/1.25 var(--sans); letter-spacing: .01em; text-transform: uppercase; }
+  .utility nav { display: flex; gap: 16px; }
+
+  .masthead { padding: 22px 0 16px; }
+  .wordmark { margin: 0; font-weight: 700; font-style: italic; font-size: 52px; line-height: 1; letter-spacing: -.02em; text-align: center; }
+  .sections { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0;
+              text-align: center; font-size: 13px; letter-spacing: .075em; text-transform: uppercase; }
+  .sections span { color: var(--mute); padding: 0 10px; }
+
+  .eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .eyebrow small { font-weight: 400; color: var(--caption); letter-spacing: .05em; }
+  h2, h3, h4 { margin: 0 0 8px; font-weight: 400; text-wrap: balance; overflow-wrap: break-word; }
+  .h-display { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.02; letter-spacing: -.02em; }
+  .h-lg { font-size: 28px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-md { font-size: 24px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-sm { font-size: 20px; line-height: 1.25; letter-spacing: -.02em; }
+  p { margin: 0 0 8px; }
+  .angles { font-style: italic; font-size: 15px; }
+  img { display: block; width: 100%; height: auto; object-fit: cover; background: var(--panel); filter: brightness(.9); }
+  .credit { font-size: 12px; color: var(--mute); margin: 4px 0 10px; }
+
+  .sources { font-size: 13px; line-height: 1.45; color: var(--caption); font-variant: small-caps; letter-spacing: .05em;
+             border-top: 1px solid var(--rule); padding-top: 6px; margin-top: 10px; }
+  /* Medidor de sesgo: barra de 5 tramos, de izquierda a derecha; claros los lados que cubren la historia */
+  .meter { display: flex; align-items: center; margin: 2px 0 6px;
+           font: 700 11px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--caption); }
+  .meter::before { content: "Izq"; margin-right: 6px; }
+  .meter::after { content: "Der"; margin-left: 6px; }
+  .meter i { width: 28px; height: 9px; background: var(--rule); }
+  .meter i + i { box-shadow: inset 2px 0 0 var(--cream); }
+  .meter i.on { background: var(--ink); }
+  .lead .meter i { width: 40px; height: 12px; }
+  /* El único amarillo de la página: lo que de verdad importa para leer con criterio. */
+  .blind { display: inline-block; margin-top: 6px; padding: 1px 6px; background: var(--yellow);
+           font: 700 12px/1.4 var(--sans); letter-spacing: .02em; text-transform: uppercase; color: #000; }
+
+  .grid { display: grid; grid-template-columns: 1.55fr 1fr 300px; padding: 24px 0 8px; }
+  .grid.cols-2 { grid-template-columns: 1.55fr 1fr; }
+  .grid.cols-1 { grid-template-columns: 1fr; }
+  .grid > * { padding: 0 20px; }
+  .grid > *:first-child { padding-left: 0; }
+  .grid > *:last-child { padding-right: 0; }
+  .grid > * + * { border-left: 1px solid var(--rule); }
+  .story { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }
+  .story:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .lead img { aspect-ratio: 3 / 2; margin-top: 12px; }
+  .lead .summary { font-size: 18px; line-height: 1.44; }
+  .mid img { aspect-ratio: 16 / 10; margin-bottom: 4px; }
+
+  .card { margin-bottom: 20px; }
+  .card h3 { margin: 0; padding: 8px 12px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .card .item { padding: 12px; border-bottom: 1px solid var(--rule); }
+  .card .item:last-of-type { border-bottom: 0; }
+  .card .sources { border-top: 0; padding-top: 0; margin-top: 4px; }
+  /* Colombia: amarillo (mitad), azul y rojo */
+  .card.co { background: #1f1c10; }
+  .card.co h3 { background: #003893; color: #fff; border-top: 10px solid #fcd116; border-bottom: 5px solid #ce1126; }
+  /* Países Bajos: rojo, blanco y azul en franjas iguales */
+  .card.nl { background: #151923; }
+  .card.nl h3 { background: #fff; color: #21468b; border-top: 7px solid #ae1c28; border-bottom: 7px solid #21468b; }
+
+  .row-title { border-top: 1px solid var(--ink); padding-top: 8px; margin-top: 40px; }
+  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 12px 0 0; }
+  .features img { aspect-ratio: 4 / 3; border-radius: 8px; margin-bottom: 10px; }
+
+  footer { border-top: 1px solid var(--rule); margin-top: 56px; padding: 16px 0 40px;
+           font-size: 13px; color: var(--caption); letter-spacing: .05em; }
+  footer a { text-decoration: underline; text-underline-offset: 2px; }
+
+  /* Celular: una columna, titulares igual de grandes */
+  @media (max-width: 860px) {
+    .wrap { padding: 0 16px; }
+    .masthead { padding: 16px 0 12px; }
+    .wordmark { font-size: 44px; }
+    .sections { overflow-x: auto; white-space: nowrap; text-align: left; }
+    .grid, .grid.cols-2, .features { grid-template-columns: 1fr; }
+    .grid > * { padding: 0; }
+    .grid > * + * { border-left: 0; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 16px; }
+    .h-display { font-size: 40px; }
+    .utility .wrap { font-size: 12px; }
+    .utility nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="utility"><div class="wrap">
+  <span>Edición de la mañana · domingo 13 de diciembre de 2026</span>
+  <nav><a href="#archivo">Ediciones anteriores</a><a href="https://github.com/manuelpedrazab30/noticias#readme">Cómo funciona</a></nav>
+</div></div>
+<div class="wrap">
+  <header>
+    <div class="masthead"><h1 class="wordmark">Unbiased</h1></div>
+    <nav class="sections"><a href="#t-geopolitica">Geopolítica</a><span>|</span><a href="#t-economia">Economía</a><span>|</span><a href="#t-colombia">Colombia</a></nav>
+  </header>
+  <main>
+    <div class="grid cols-2"><article class="lead" id="t-geopolitica"><p class="eyebrow">Geopolítica <small>· 5 medios</small></p><h2 class="h-display">Trump anuncia propuestas de tregua entre Rusia y Ucrania para las festividades</h2><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg" alt="" referrerpolicy="no-referrer" fetchpriority="high"><p class="credit">Foto: BBC</p><div class="summary"><p>Donald Trump mantuvo comunicaciones con los líderes de Ucrania y Rusia para plantear un alto el fuego temporal durante las festividades de fin de año. El mandatario estadounidense instó a Volodymyr Zelensky a buscar un acuerdo para finalizar el conflicto bélico.</p><p class="angles">The Guardian destaca la supuesta tensión y reclamos de Trump hacia Zelensky durante una llamada telefónica, mientras Washington Examiner y DW se centran en los términos de la tregua y declaraciones sobre la ayuda militar estadounidense.</p></div><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><a href="https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro · <a href="https://www.washingtonexaminer.com/news/world/4832278/zelensky-ukraine-periods-without-us-intelligence-missiles/">Washington Examiner</a>, c.-der.</div></article><section class="mid"><article class="story"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 5 medios</small></p><h3 class="h-lg">Explosión en una fábrica de explosivos en Serbia deja múltiples víctimas</h3><p>Una explosión en una fábrica de explosivos cerca de Belgrado provocó la muerte de al menos once personas y heridas a más de mil. Las autoridades locales procedieron a evacuar zonas residenciales mientras los equipos de emergencia atendían los daños causados por el estallido.</p><p class="angles">The Guardian subraya la investigación oficial ante un posible sabotaje, mientras BBC y Washington Examiner hacen énfasis en la cantidad de personas lesionadas y los registros sismológicos de las detonaciones.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><a href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates">The Guardian</a>, izq. · <a href="https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://nltimes.nl/2026/12/12/pm-jetten-responds-serbia-factory-explosion-kills-7-injures-1000">NL Times</a>, centro · <a href="https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro · <a href="https://www.washingtonexaminer.com/news/world/4832320/large-blast-flatten-serbia-explosive-factory/">Washington Examiner</a>, c.-der.</div></article><article class="story"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 4 medios</small></p><h3 class="h-md">Carles Puigdemont regresa a España tras años de exilio en el extranjero</h3><p>El expresidente catalán Carles Puigdemont regresó a España tras casi una década en el extranjero luego de los sucesos independentistas de 2017. A su retorno, fue recibido por simpatizantes y reiteró su llamado a la independencia de Cataluña.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article class="story" id="t-colombia"><p class="eyebrow">Colombia <small>· 2 medios</small></p><h3 class="h-sm">Montería pone en funcionamiento el sistema de transporte fluvial Businú</h3><p>La Alcaldía de Montería puso en operación el sistema de transporte público fluvial denominado Businú a través del río Sinú. Según La República, el servicio opera de forma gratuita, conecta tres embarcaderos y cuenta con capacidad para trasladar a 36 pasajeros.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i class="on"></i></span><a href="https://www.larepublica.co/economia/monteria-pone-en-funcionamiento-businu-el-primer-sistema-de-transporte-publico-fluvial-del-pais-4545665">La República</a>, ~c.-der. · <a href="https://www.semana.com/nacion/articulo/el-transporte-publico-llega-al-rio-sinu-monteria-le-dira-adios-a-los-trancones-con-la-llegada-de-businu/202608/">Semana</a>, ~der.</div><span class="blind">Punto ciego · solo derecha</span></article></section></div>
+    <p class="eyebrow row-title">También hoy</p><div class="features"><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h4 class="h-sm">El primer ministro de Bélgica renuncia tras desacuerdos sobre el presupuesto</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget">The Guardian</a>, izq. · <a href="https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h4 class="h-sm">Tiroteo frente a una mezquita en Milwaukee deja un fallecido</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting">The Guardian</a>, izq. · <a href="https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h4 class="h-sm">Filtración de datos afecta a cientos de miles de pasajeros de aerolíneas</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://nltimes.nl/2026/12/12/ryanair-third-party-breach-exposed-names-contacts-500000-customers">NL Times</a>, centro · <a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Los líderes de Canadá e India buscan restablecer sus lazos bilaterales</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Estados Unidos aprueba ley de gasto para evitar el cierre gubernamental</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article id="t-economia"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Economía <small>· 2 medios</small></p><h4 class="h-sm">Novedades empresariales y de productos vinculadas a la marca LEGO</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i class="on"></i><i></i><i></i></span><a href="https://nltimes.nl/2026/12/12/fan-designed-lego-set-featuring-amsterdam-canal-houses-expected-march">NL Times</a>, centro · <a href="https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article></div>
+  </main>
+  <footer id="archivo">
+    <p>Orientación: AllSides y Media Bias/Fact Check · ~ = estimación propia</p>
+    <p>Ediciones anteriores: <a href="../archivo/2026-12-12.html">2026-12-12</a> · <a href="../archivo/2026-12-11.html">2026-12-11</a> · <a href="../archivo/2026-12-10.html">2026-12-10</a> · <a href="../archivo/2026-12-09.html">2026-12-09</a> · <a href="../archivo/2026-12-08.html">2026-12-08</a> · <a href="../archivo/2026-12-07.html">2026-12-07</a> · <a href="../archivo/2026-12-06.html">2026-12-06</a> · <a href="../archivo/2026-12-05.html">2026-12-05</a> · <a href="../archivo/2026-12-04.html">2026-12-04</a> · <a href="../archivo/2026-12-03.html">2026-12-03</a> · <a href="../archivo/2026-12-02.html">2026-12-02</a> · <a href="../archivo/2026-12-01.html">2026-12-01</a> · <a href="../archivo/2026-11-30.html">2026-11-30</a> · <a href="../archivo/2026-11-29.html">2026-11-29</a></p>
+  </footer>
+</div>
+</body>
+</html>

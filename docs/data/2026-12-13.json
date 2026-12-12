@@ -1,0 +1,302 @@
+{
+ "day": "2026-12-13",
+ "ai": "Gemini/gemini-flash-latest",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Trump anuncia propuestas de tregua entre Rusia y Ucrania para las festividades",
+   "resumen": "Donald Trump mantuvo comunicaciones con los líderes de Ucrania y Rusia para plantear un alto el fuego temporal durante las festividades de fin de año. El mandatario estadounidense instó a Volodymyr Zelensky a buscar un acuerdo para finalizar el conflicto bélico.",
+   "enfoques": "The Guardian destaca la supuesta tensión y reclamos de Trump hacia Zelensky durante una llamada telefónica, mientras Washington Examiner y DW se centran en los términos de la tregua y declaraciones sobre la ayuda militar estadounidense.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+     "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+     "title": "Trump urges Zelenskyy to make deal to end Ukraine war"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4832278/zelensky-ukraine-periods-without-us-intelligence-missiles/",
+     "title": "Zelensky says Ukraine has already had ‘some periods’ without US intelligence and missiles"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Explosión en una fábrica de explosivos en Serbia deja múltiples víctimas",
+   "resumen": "Una explosión en una fábrica de explosivos cerca de Belgrado provocó la muerte de al menos once personas y heridas a más de mil. Las autoridades locales procedieron a evacuar zonas residenciales mientras los equipos de emergencia atendían los daños causados por el estallido.",
+   "enfoques": "The Guardian subraya la investigación oficial ante un posible sabotaje, mientras BBC y Washington Examiner hacen énfasis en la cantidad de personas lesionadas y los registros sismológicos de las detonaciones.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+     "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
+     "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/12/pm-jetten-responds-serbia-factory-explosion-kills-7-injures-1000",
+     "title": "PM Jetten responds after Serbia factory explosion kills 7, injures over 1,000"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4832320/large-blast-flatten-serbia-explosive-factory/",
+     "title": "Large blasts flatten Serbian explosives factory with 11 dead and over 1,600 injured"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Carles Puigdemont regresa a España tras años de exilio en el extranjero",
+   "resumen": "El expresidente catalán Carles Puigdemont regresó a España tras casi una década en el extranjero luego de los sucesos independentistas de 2017. A su retorno, fue recibido por simpatizantes y reiteró su llamado a la independencia de Cataluña.",
+   "enfoques": "Al Jazeera resalta las declaraciones de Puigdemont calificando su vuelta como una victoria política, mientras DW pone el acento en los cambios de poder en Madrid.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+     "title": "Catalan separatist leader returns to Spain after nine years in exile"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+     "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
+     "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+     "title": "Ex-Catalan president renews independence call after returning to Spain from exile"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El primer ministro de Bélgica renuncia tras desacuerdos sobre el presupuesto",
+   "resumen": "El primer ministro de Bélgica, Bart De Wever, presentó su renuncia ante el rey Felipe tras no lograr un acuerdo presupuestario dentro de su coalición. La dimisión fue aceptada y el gobierno continuará en funciones de forma interina.",
+   "enfoques": "The Guardian enfatiza la falta de consenso en la coalición de cinco partidos respecto a medidas de austeridad, mientras BBC y DW abordan el estancamiento presupuestario en términos generales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+     "title": "Belgian prime minister resigns after failure to agree cost-cutting budget"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+     "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "title": "Belgium's prime minister resigns after failed budget negotiations"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Tiroteo frente a una mezquita en Milwaukee deja un fallecido",
+   "resumen": "Un hombre de 19 años mató a una persona e hirió a otra cerca de una mezquita en Milwaukee antes de ser abatido por un individuo armado. Las autoridades policiales tratan el hecho como un ataque dirigido hacia la comunidad musulmana tras hallar simbología de esvástica en el chaleco del agresor.",
+   "enfoques": "The Guardian centra su atención en la intervención de la seguridad para neutralizar al tirador y evitar mayores víctimas, a diferencia de BBC y DW que priorizan los datos oficiales sobre el sospechoso y el equipo que portaba.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+     "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
+     "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Filtración de datos afecta a cientos de miles de pasajeros de aerolíneas",
+   "resumen": "Un ataque informático contra un proveedor externo de pagos expuso los datos personales de aproximadamente 500.000 clientes de la aerolínea Ryanair. Según BBC y DW, otras empresas del sector aéreo europeo también registraron afectaciones en la información de sus usuarios.",
+   "enfoques": "BBC detalla el número específico de clientes afectados en la compañía Jet2, mientras NL Times y DW ponen el foco principal en la relación de la brecha con el procesador de pagos externo.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+     "title": "Ryanair data breach exposes personal details of 500,000 passengers"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/12/ryanair-third-party-breach-exposed-names-contacts-500000-customers",
+     "title": "Ryanair: third-party breach exposed names, contacts of 500,000 customers"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Los líderes de Canadá e India buscan restablecer sus lazos bilaterales",
+   "resumen": "El primer ministro indio Narendra Modi y su homólogo canadiense Mark Carney celebraron reuniones con el objetivo de restablecer las relaciones diplomáticas bilaterales. Las conversaciones se centraron en acuerdos comerciales tras tensiones previas generadas por diferendos políticos.",
+   "enfoques": "DW enfatiza la finalización de negociaciones para reducir aranceles en el 95% del comercio bilateral, mientras BBC remarca la decisión de priorizar la agenda económica por encima de los desacuerdos políticos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+     "title": "India, Canada end trade talks to cut tariffs, Carney says"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+     "title": "How Canada's Carney and India's Modi are mending ruptured ties"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos aprueba ley de gasto para evitar el cierre gubernamental",
+   "resumen": "El Congreso de Estados Unidos aprobó una legislación de financiamiento presupuestario que fue posteriormente firmada por el presidente Donald Trump. La iniciativa garantiza los fondos federales para impedir la paralización de las operaciones del gobierno.",
+   "enfoques": "Al Jazeera subraya que la medida de financiamiento solo extiende los fondos por tres meses, mientras BBC se enfoca en las declaraciones de Trump ratificando que se evitó el cierre.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+     "title": "Trump signs spending bill, averting last-minute government shutdown"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "title": "Senate passes funding bill to avert US government shutdown"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Montería pone en funcionamiento el sistema de transporte fluvial Businú",
+   "resumen": "La Alcaldía de Montería puso en operación el sistema de transporte público fluvial denominado Businú a través del río Sinú. Según La República, el servicio opera de forma gratuita, conecta tres embarcaderos y cuenta con capacidad para trasladar a 36 pasajeros.",
+   "enfoques": "Semana enfoca la noticia en la reducción del tráfico terrestre de la ciudad, mientras La República resalta las especificaciones técnicas del servicio como su capacidad y gratuidad.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/Q3X3IFJQP5BRLNNH5PR7DG44V4.jpg?auth=256c5e34fbe6379d0c966bfeeff6ed9410757ffdfe744297cd8335aa534e6fea&smart=true&width=1920&height=1080",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/monteria-pone-en-funcionamiento-businu-el-primer-sistema-de-transporte-publico-fluvial-del-pais-4545665",
+     "title": "Montería pone en funcionamiento Businú, el primer sistema de transporte público fluvial del país"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/el-transporte-publico-llega-al-rio-sinu-monteria-le-dira-adios-a-los-trancones-con-la-llegada-de-businu/202608/",
+     "title": "El transporte público llega al río Sinú: Montería le dirá adiós a los trancones con la llegada de Businú"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Novedades empresariales y de productos vinculadas a la marca LEGO",
+   "resumen": "Según BBC, la empresa matriz de Lego acordó adquirir el control total del operador británico de parques temáticos Merlin Entertainments. Por su parte, NL Times reporta sobre la próxima comercialización de un modelo de Lego inspirado en las casas de los canales de Ámsterdam.",
+   "enfoques": "BBC aborda una adquisición comercial en el sector de parques recreativos en el Reino Unido, mientras NL Times trata el lanzamiento de un set temático diseñado por aficionados.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/12/fan-designed-lego-set-featuring-amsterdam-canal-houses-expected-march",
+     "title": "Fan-designed LEGO set featuring Amsterdam canal houses expected in March"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+     "title": "Lego owner set to take over UK theme park giant"
+    }
+   ]
+  }
+ ]
+}
