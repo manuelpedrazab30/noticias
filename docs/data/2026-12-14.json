@@ -1,0 +1,260 @@
+{
+ "day": "2026-12-14",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Rusia confirma ceses al fuego en Ucrania durante las festividades",
+   "resumen": "Rusia confirmó pausas en sus operaciones militares en Ucrania durante las festividades de Navidad y Año Nuevo. Estas medidas permitirán varios días de cese al fuego en el conflicto.",
+   "enfoques": "Washington Examiner destaca el papel de Donald Trump en la extensión de la tregua, mientras que DW enfatiza la falta de avances para lograr el fin del conflicto.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+     "title": "Russia agrees additional holiday pause in hostilities against Ukraine"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+     "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4833443/trump-announces-expansion-russia-ukraine-ceasefire-christmas/",
+     "title": "Trump announces expansion of Russia-Ukraine ceasefire to Christmas"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Donald Trump inaugura la cumbre del G20 en Florida",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, inauguró la cumbre del G20 abogando por acuerdos de paz para Ucrania e Irán. Por su parte, Vladimir Putin participó de forma remota y afirmó la disposición de Rusia para trabajar con Estados Unidos y Europa.",
+   "enfoques": "The Guardian resalta los cuestionamientos de líderes europeos hacia Putin sobre Ucrania, mientras que Washington Examiner se centra en la sede del evento y los asistentes previstos.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=228e1e546de6b71cd5ce5e137c4df033",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+     "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4833214/watch-live-trump-hosts-world-leaders-doral-golf-resort-g20/",
+     "title": "WATCH LIVE: Trump hosts world leaders at Doral golf resort for G20"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El Banco Central Europeo presenta nuevos diseños para billetes de euro",
+   "resumen": "El Banco Central Europeo presentó los nuevos diseños seleccionados para los billetes de euro, los cuales incluyen motivos de fauna y naturaleza. Se prevé que la nueva serie entre en circulación entre 2030 y 2031.",
+   "enfoques": "The Guardian detalla las especies de aves representadas, mientras que NL Times resalta la participación de 10 millones de votos en la selección.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+     "title": "Storks and kingfishers to feature on redesigned euro banknotes"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
+     "title": "ECB presents new euro banknotes"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/14/new-euro-banknotes-unveiled-featuring-birds-european-buildings-10-million-votes",
+     "title": "New euro banknotes unveiled featuring birds, European buildings; 10 million votes"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Israel aprueba investigación sobre los ataques del 7 de octubre",
+   "resumen": "El nuevo gobierno de Israel aprobó la creación de una comisión oficial de investigación sobre los fallos ocurridos durante los ataques del 7 de octubre. Asimismo, el primer ministro Gadi Eisenkot se reunirá la próxima semana con Donald Trump en Florida.",
+   "enfoques": "Washington Examiner resalta la llegada de Eisenkot tras desplazar a Benjamin Netanyahu, mientras que los demás medios se centran en el inicio de la investigación oficial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+     "title": "Israel’s new prime minister announces October 7 investigation"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4833109/trump-meeting-gadi-eisenkot-first-talks-new-israeli-prime-minister-mar-a-lago/",
+     "title": "Trump meeting Gadi Eisenkot at Mar-a-Lago in first talks with new Israeli prime minister"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Líderes del G20 exigen a Rusia el fin de la guerra",
+   "resumen": "Durante la cumbre del G20, varios líderes internacionales exigieron a Vladimir Putin poner fin a las acciones militares en Ucrania. El mandatario ruso intervino por videoconferencia para negar que la guerra sea una invasión y criticar las sanciones occidentales.",
+   "enfoques": "The Guardian enfatiza la postura del primer ministro australiano Anthony Albanese, mientras que BBC destaca el llamado del dirigente británico Andy Burnham.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+     "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Juzgarán como adulto a joven acusado de homicidio en Nueva York",
+   "resumen": "Un joven de 17 años se declaró no culpable del homicidio de un hombre en el metro de Nueva York. El juez del caso determinó que el proceso se mantendrá en un tribunal penal para adultos.",
+   "enfoques": "The Guardian menciona el origen chino de la víctima, mientras que BBC remarca la diferencia en la severidad de las condenas entre juzgados de menores y de adultos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult",
+     "title": "Judge rules that 17-year-old charged in New York City subway killing will be tried in adult court"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+     "title": "Teenager pleads not guilty to murder of chef in New York subway attack"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Proponen aumento en el impuesto de renta para salarios medios en Colombia",
+   "resumen": "Un proyecto de reforma tributaria en Colombia propone modificaciones al impuesto de renta para personas con ingresos de 6,5 millones de pesos. Los reportes indican que la carga fiscal para este segmento podría incrementarse respecto al esquema actual.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/07/18/6a5bf0e6d1636.r_d.512-248-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/impuesto-de-renta-en-colombia-quienes-ganan-6-5-millones-podrian-pagar-hasta-seis-veces-mas-508279",
+     "title": "Impuesto de renta en Colombia: quienes ganan $6,5 millones podrían pagar hasta seis veces más"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/salarios-de-6-5-millones-declararian-y-pagarian-seis-veces-mas-impuesto-de-renta-4545546",
+     "title": "Salarios de $6,5 millones declararían y pagarían seis veces más impuesto de renta"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Meta resuelve falla masiva en Instagram, Facebook y WhatsApp",
+   "resumen": "Las aplicaciones Instagram, Facebook y WhatsApp registraron una interrupción del servicio a nivel global que afectó a miles de usuarios. La empresa Meta confirmó que solucionó el problema y ofreció disculpas por los inconvenientes causados.",
+   "enfoques": "Al Jazeera destaca la cantidad de reportes generados en Downdetector, mientras que BBC resalta las declaraciones oficiales del portavoz de Meta.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+     "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+     "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataque armado deja al menos 13 muertos en el Cauca, Colombia",
+   "resumen": "Un tiroteo registrado en la región del Cauca, Colombia, provocó la muerte de al menos 13 personas. Ningún grupo armado ha asumido la responsabilidad de este hecho.",
+   "enfoques": "Según Al Jazeera, el presidente atribuyó la autoría del ataque a hombres que se desplazaban en dos camiones, detalle no mencionado por BBC.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+     "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+     "title": "At least 13 killed in armed attack in Colombia, president says"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Avanza el trámite de la reforma tributaria en el Congreso colombiano",
+   "resumen": "Quedó lista la ponencia de la reforma tributaria para iniciar su segundo debate en el Congreso de Colombia. Las plenarias de la Cámara de Representantes y el Senado debatirán el texto esta semana.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/tributaria-lista-la-ponencia-para-arrancar-el-segundo-debate/",
+     "title": "Tributaria: lista la ponencia para arrancar el segundo debate"
+    }
+   ]
+  }
+ ]
+}
