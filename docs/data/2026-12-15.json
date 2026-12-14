@@ -1,0 +1,248 @@
+{
+ "day": "2026-12-15",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "El Banco Central Europeo presenta nuevos diseños para billetes de euro",
+   "resumen": "El Banco Central Europeo ha presentado los nuevos diseños para los futuros billetes de euro con temática de fauna y paisajes. Se estima que estas nuevas piezas entren en circulación entre 2030 y 2031.",
+   "enfoques": "Mientras DW enfatiza los aspectos técnicos de seguridad y sostenibilidad de los billetes, The Guardian y NL Times centran su atención en los elementos artísticos de fauna y edificios.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+     "title": "Storks and kingfishers to feature on redesigned euro banknotes"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
+     "title": "ECB presents new euro banknotes"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/14/new-euro-banknotes-unveiled-featuring-birds-european-buildings-10-million-votes",
+     "title": "New euro banknotes unveiled featuring birds, European buildings; 10 million votes"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Rusia confirma ceses al fuego en Ucrania durante las festividades navideñas",
+   "resumen": "El ejército de Rusia confirmó la implementación de pausas militares en Ucrania durante las festividades de Navidad y Año Nuevo. La medida otorgará varios días de interrupción en las acciones bélicas.",
+   "enfoques": "Washington Examiner destaca el papel del presidente Donald Trump en la ampliación del cese al fuego, mientras que BBC y DW se enfocan principalmente en los anuncios hechos por Rusia.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+     "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4833443/trump-announces-expansion-russia-ukraine-ceasefire-christmas/",
+     "title": "Trump announces expansion of Russia-Ukraine ceasefire to Christmas"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "La Corte Suprema estadounidense rechaza revisar leyes sobre los Diez Mandamientos",
+   "resumen": "La Corte Suprema de Estados Unidos desestimó revisar los recursos legales contra la exhibición obligatoria de los Diez Mandamientos en escuelas públicas. La decisión mantiene vigentes las normativas estatales apeladas por diversos colectivos.",
+   "enfoques": "The Guardian enfatiza la reacción de protesta de los demandantes de Texas, mientras que Al Jazeera se centra en la postura y las expectativas no cumplidas de los grupos de derechos humanos.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+     "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss",
+     "title": "US Supreme Court declines to hear challenge to displaying Ten Commandments"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Marruecos nombra a su primera embajadora ante el Estado de Israel",
+   "resumen": "El rey Mohamed VI de Marruecos designó a Zineb Bentahila como la primera embajadora del país en Israel. La decisión busca profundizar las relaciones diplomáticas bilaterales tras la formación del nuevo gobierno israelí.",
+   "enfoques": "BBC resalta las raíces judías marroquíes del nuevo primer ministro israelí, mientras que The Guardian enfoca la noticia en el avance del acuerdo diplomático entre ambas naciones.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+     "title": "Morocco appoints first ambassador to Israel to deepen ties"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+     "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Tributaristas proponen modificaciones a impuestos en la Ley de Rescate económico",
+   "resumen": "Expertos del Instituto Colombiano de Derecho Tributario plantearon cambios a la Ley de Rescate dirigidos a los impuestos corporativos y de dividendos. Las propuestas buscan ajustar las cargas tributarias contempladas para las empresas.",
+   "enfoques": "La República detalla los porcentajes específicos de las tarifas propuestas, mientras que Portafolio subraya la calificación de los tributaristas sobre el carácter excesivo de los impuestos.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/24/6b059a755a350.r_d.782-59-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/ley-de-rescate-economico-expertos-tributarios-piden-cambios-a-impuestos-para-empresas-y-dividendos-508298",
+     "title": "Ley de rescate económico: expertos tributarios piden cambios a impuestos para empresas y dividendos"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/las-propuestas-de-los-tributaristas-del-icdt-para-ajustar-la-ley-de-rescate-economico-4545872",
+     "title": "Las propuestas de los tributaristas del Icdt para ajustar la Ley de Rescate"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El gobierno israelí aprueba investigación sobre los ataques del 7 de octubre",
+   "resumen": "El gabinete de gobierno de Israel aprobó la creación de una comisión para investigar los eventos del 7 de octubre de 2023. La indagatoria evaluará las actuaciones y respuestas de las autoridades ante el ataque.",
+   "enfoques": "BBC resalta que es la primera vez que Israel investiga formalmente a sus propias autoridades, mientras que Al Jazeera enfoca su análisis en el alcance y las facultades de la comisión.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
+     "title": "What are the powers of Israel’s new October 7 commission?"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Sindicatos y empresarios en Colombia siguen sin acuerdo sobre el salario mínimo",
+   "resumen": "Los gremios económicos y las centrales obreras ajustaron sus propuestas sobre el incremento del salario mínimo sin lograr un consenso. La falta de acuerdo mantiene abiertas las conversaciones para evitar que el ajuste se fije por decreto.",
+   "enfoques": "Portafolio detalla los porcentajes exactos de las ofertas del 8,86% empresarial y 14,4% sindical, mientras que La Silla Vacía enfatiza el intento de las partes por evitar la intervención gubernamental.",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/14/6b203bd3990d2.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/sin-acuerdo-gremios-y-sindicatos-acercan-posiciones-por-el-minimo/",
+     "title": "Sin acuerdo: gremios y sindicatos acercan posiciones por el mínimo"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/salario-minimo-gremios-y-sindicatos-presentan-contrapropuestas-pero-no-se-llega-a-un-acuerdo-para-el-incremento-508283",
+     "title": "Salario mínimo de 2027: empresarios ofrecen 8,86% y sindicatos piden 14,4%, pero no logran un acuerdo"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Fallece el líder indígena amazónico Raoni Metuktire en Brasil",
+   "resumen": "El líder indígena de la Amazonía brasileña, Raoni Metuktire, falleció a una edad calculada entre los 89 y 94 años. Durante su vida destacó por su labor en la preservación ambiental y la defensa de los territorios indígenas.",
+   "enfoques": "DW resalta el respaldo internacional recibido por celebridades como Sting, mientras que The Guardian hace énfasis en la dimensión histórica de su figura a nivel global.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=700&quality=85&auto=format&fit=max&s=8369efdf1f3e87aba4f5412c8e51bfbf",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+     "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+     "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Declaraciones sobre donaciones navideñas causan controversia diplomática entre Colombia y China",
+   "resumen": "Un conjunto de declaraciones relacionadas con la entrega de obsequios navideños generó un roce diplomático entre el gobierno de Colombia y la representación china. La Embajada de China afirmó que sus entregas carecen de cualquier finalidad o connotación política.",
+   "enfoques": "La Silla Vacía menciona directamente los señalamientos sobre la ciudad de Pereira expresados en el marco de la controversia, mientras que Portafolio enfatiza la respuesta oficial de la embajada asiática.",
+   "blind": "",
+   "image": "https://www.youtube.com/embed/Q-r7oa5bGio",
+   "image_source": "La Silla Vacía",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/frase-de-petro-desato-roce-diplomatico-entre-colombia-y-china/",
+     "title": "Frase de Petro desató roce diplomático entre Colombia y China"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/china-responde-a-la-cancilleria-de-colombia-por-los-regalos-de-navidad-y-rechaza-manipulaciones-politicas-508292",
+     "title": "Regalos de Navidad entregados por Petro desatan controversia diplomática entre China y el Gobierno colombiano"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El presidente finlandés advierte en el G20 sobre la inteligencia artificial",
+   "resumen": "El presidente de Finlandia, Alexander Stubb, afirmó en la cumbre del G20 que podría ocurrir un suceso crítico vinculado a la inteligencia artificial en los próximos seis meses. El mandatario pidió situar la regulación tecnológica como prioridad de la agenda internacional.",
+   "enfoques": "Washington Examiner precisa que el encuentro del G20 tuvo lugar en Miami y subraya la relevancia asignada al tema, mientras que Al Jazeera sintetiza la advertencia sin detallar la sede.",
+   "blind": "",
+   "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348498675850.jpg?w=1024",
+   "image_source": "Washington Examiner",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+     "title": "Finnish president warns of ‘AI catastrophe’ at G20"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4833559/finland-president-alexander-stubb-g20-ai-catastrophe-six-months/",
+     "title": "Finnish president tells G20 leaders ‘AI catastrophe’ will come in next six months"
+    }
+   ]
+  }
+ ]
+}
