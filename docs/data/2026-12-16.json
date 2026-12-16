@@ -1,0 +1,254 @@
+{
+ "day": "2026-12-16",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Israel y la Unión Europea buscan recomponer sus relaciones diplomáticas",
+   "resumen": "El ministro de Asuntos Exteriores de Israel y el jefe de la diplomacia de la Unión Europea abordaron la recomposición de sus relaciones y la violencia en Cisjordania. El representante israelí prometió tomar medidas contra la violencia de los colonos durante los encuentros.",
+   "enfoques": "Mientras DW destaca que la Unión Europea aún señala políticas preocupantes por discutir, The Guardian enfatiza el continuo respaldo del gobierno israelí a la expansión de asentamientos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+     "title": "New Israeli foreign minister promises to crack down on settler violence"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel looks to reset EU relations, vows crackdown on settler violence"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+     "title": "Israel and EU's top diplomats promise to repair strained relations"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Donald Trump declarará bajo juramento en demanda por difamación contra BBC",
+   "resumen": "Donald Trump aceptó prestar declaración bajo juramento a partir del 19 de enero en su demanda por difamación contra la BBC. La medida se acordó entre los equipos legales tras meses de negociaciones.",
+   "enfoques": "Al Jazeera y The Guardian destacan la suma de 10.000 millones de dólares reclamada en la demanda, aspecto que la BBC no incluye en su reporte.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+     "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+     "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+     "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El gobierno de AfD en Sajonia-Anhalt anuncia sus primeras medidas",
+   "resumen": "El jefe de gobierno de Sajonia-Anhalt, Ulrich Siegmund, anunció la creación de una oficina de remigración en su primer discurso. Asimismo, la administración de la AfD planteó rescindir el contrato estatal con la radiotelevisión pública regional.",
+   "enfoques": "DW y The Guardian enfatizan la medida sobre la radiotelevisión pública, mientras que BBC se centra en los anuncios sobre políticas migratorias.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+     "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+     "title": "Saxony-Anhalt's AfD government moves to defund public broadcaster"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+     "title": "AfD premier plans office to organise 'remigration' from eastern German state"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "La FDA aprueba el primer análisis de sangre para detectar cáncer",
+   "resumen": "La FDA autorizó el primer análisis de sangre diseñado para detectar múltiples tipos de cáncer. Diversos expertos expresaron reserva ante la posibilidad de que la prueba genere falsos positivos o falsos negativos.",
+   "enfoques": "The Guardian precisa el nombre comercial del test Galleri y su fabricante Grail, mientras que Ars Technica enfatiza su precio de 800 dólares.",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+     "title": "Food and Drug Administration approves first blood-draw cancer-screening test"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+     "title": "FDA approves unproven blood test for multiple cancers; experts wary"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Corea del Sur presenta chatbots de inteligencia artificial de origen nacional",
+   "resumen": "Empresas tecnológicas de Corea del Sur lanzaron herramientas gratuitas de inteligencia artificial respaldadas por su gobierno. La iniciativa busca contrarrestar el dominio de los modelos desarrollados en Estados Unidos.",
+   "enfoques": "BBC enfoca su reporte en la experiencia directa al probar la herramienta, mientras que DW aporta datos sobre el uso previo de inteligencia artificial generativa por la población surcoreana.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
+     "title": "South Korea introduces free native AI chatbots"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+     "title": "Watch: Trying out South Korea's free official AI chatbot"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Fiscalía investiga a Verónica Alcocer tras señalamientos de Eva Ferrer",
+   "resumen": "La Fiscalía abrió una investigación a Verónica Alcocer a partir del testimonio y capturas de pantalla entregadas por Eva Ferrer. Según La Silla Vacía, la fiscal a cargo considera que las pruebas presentadas son muy precarias.",
+   "enfoques": "Semana enfatiza la entrevista exclusiva concedida a su medio y la entrega de chats, mientras que La Silla Vacía subraya la debilidad de las pruebas señalada por la fiscalía.",
+   "blind": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CGQUQK6CYBAADCJERDZRJTTPRM.jpg?auth=aa27a370ae16c0e0ecc8f1e8d7f7ef452bd288e6f8fdbe6bc6b82ba3e562c4e8&smart=true&width=1366&height=768",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/fiscalia-investiga-a-veronica-alcocer-por-presunto-narcotrafico/",
+     "title": "Fiscalía investiga a Verónica Alcocer por presunto narcotráfico"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/eva-ferrer-le-entrego-capturas-de-pantalla-a-la-fiscalia-con-los-chats-que-tuvo-con-veronica-alcocer/202655/",
+     "title": "Eva Ferrer le entregó capturas de pantalla a la Fiscalía con los chats que tuvo con Verónica Alcocer"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Imputan por asesinato a un agente migratorio en Estados Unidos",
+   "resumen": "Fiscales de Minnesota presentaron cargos de asesinato en segundo grado contra el agente federal Jesus Ochoa por la muerte de Alex Pretti. El suceso ocurrió hace casi un año durante un operativo de agentes migratorios.",
+   "enfoques": "Al Jazeera remarca los ocho disparos efectuados por el agente, mientras que The Guardian resalta la profesión de enfermero de la víctima y su rol de observador.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/0ee2ad912ebacdb1a799cbb501be384b7efb3f51/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=63ff122eb2f292241120ae839f55c1b3",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+     "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+     "title": "US immigration agent who shot Alex Pretti charged with second-degree murder"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Rusia y Ucrania realizan un intercambio de 1.000 prisioneros de guerra",
+   "resumen": "Rusia y Ucrania liberaron a 1.000 prisioneros de guerra en una operación llevada a cabo en Bielorrusia. Los términos del intercambio fueron pactados el mes anterior en Abu Dabi.",
+   "enfoques": "Al Jazeera destaca la mediación ejercida por Estados Unidos y los Emiratos Árabes Unidos, mientras que la BBC resalta las imágenes del cruce en la frontera y las etapas del proceso.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+     "title": "Russia and Ukraine free 1,000 prisoners of war"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine begin largest prisoner exchange of the war"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Warren Buffett destina parte de su herencia a sus empleados",
+   "resumen": "El testamento de Warren Buffett establece la entrega de fondos para sus empleados de mayor antigüedad. El documento asigna 100 millones de dólares a su esposa y 20 millones a cada uno de sus tres hijos.",
+   "enfoques": "The Guardian detalla montos específicos destinados a cargos ejecutivos y trabajadores con seis meses de antigüedad, mientras que la BBC subraya que la tajada de sus hijos representa menos del 1% de su patrimonio.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+     "title": "Warren Buffett’s will sets aside millions for his longtime employees"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "title": "Billionaire Warren Buffett leaves millions for longtime employees"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Reportan participación de inteligencia holandesa en operaciones contra Rusia",
+   "resumen": "Servicios de inteligencia y ciberdefensa de los Países Bajos forman parte de una red secreta en el norte de Europa enfocada en operar contra Rusia. El grupo comparte información sobre el campo de batalla y realiza labores de sabotaje.",
+   "enfoques": "NL Times menciona el nombre en clave de la red Legoland, en tanto que DutchNews atribuye la revelación original al periódico Volkskrant.",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/dutch-hackers-in-secret-network-sabotaging-russia-volkskrant/",
+     "title": "Dutch hackers in secret network sabotaging Russia: Volkskrant"
+    },
+    {
+     "name": "NL Times",
+     "label": "centro",
+     "link": "https://nltimes.nl/2026/12/15/dutch-spies-reportedly-involved-secret-network-conducting-operations-russia",
+     "title": "Dutch spies reportedly involved in secret network conducting operations against Russia"
+    }
+   ]
+  }
+ ]
+}
