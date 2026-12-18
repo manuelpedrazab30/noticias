@@ -1,0 +1,278 @@
+{
+ "day": "2026-12-18",
+ "ai": "Gemini/gemini-flash-latest",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "El primer ministro británico planea abolir la Cámara de los Lores",
+   "resumen": "El primer ministro británico, Andy Burnham, presentó una propuesta a diez años para abolir la Cámara de los Lores y reemplazarla por un senado electo indirectamente. La iniciativa contempla coordinar detalles con el Palacio de Buckingham para atender las consultas sobre la reforma.",
+   "enfoques": "The Guardian y BBC priorizan el papel y las consultas con la monarquía británica, mientras Washington Examiner y Al Jazeera subrayan la historia y el alcance del proceso de abolición.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+     "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
+     "title": "UK plans to abolish 700-year-old House of Lords: What happens next?"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4837473/burnham-reveal-plan-abolish-house-of-lords/",
+     "title": "Burnham reveals plan to abolish House of Lords in dramatic list of reforms"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El Congreso de Estados Unidos anula el veto presidencial a la ley Epstein",
+   "resumen": "El Senado y la Cámara de Representantes de Estados Unidos votaron para anular el veto del presidente Donald Trump a la ley sobre los archivos de Epstein. Tras la votación legislativa, la legislación entrará en vigor de manera definitiva.",
+   "enfoques": "DW presenta el voto como una muestra de la pérdida de influencia de Trump en Washington, en tanto The Guardian destaca las acciones legales iniciadas por víctimas del caso.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+     "title": "Expert picks apart Trump’s defence of Epstein files veto"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+     "title": "US Congress overrides Trump's veto of Epstein files bill"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El secretario de Comercio de Estados Unidos testifica ante el Senado",
+   "resumen": "El secretario de Comercio de Estados Unidos, Howard Lutnick, compareció ante un comité del Senado por acusaciones sobre ventas de chips de Nvidia a China. Lutnick rechazó las críticas a su gestión sobre la seguridad nacional y descartó peticiones de renuncia.",
+   "enfoques": "The Guardian pone el foco en señalamientos de conflictos de interés empresariales de Lutnick, mientras Washington Examiner enfatiza las alertas del Departamento de Estado sobre el contrabando de chips.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+     "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+     "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/policy/technology/4837416/state-department-warns-billion-smuggled-chips-china-howard-lutnick-senate/",
+     "title": "State Department warning of ‘at least $1.2 billion’ of smuggled chips sent to China heightens Howard Lutnick scrutiny: Report"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataque militar israelí en Siria deja cuatro soldados de la ONU muertos",
+   "resumen": "Cuatro integrantes nepaleses de la misión de paz de la ONU murieron tras un ataque militar israelí en el sur de Siria. El ejército israelí declaró que un proyectil impactó de forma accidental contra las instalaciones, según reportó Washington Examiner.",
+   "enfoques": "Al Jazeera destaca las exigencias de rendición de cuentas por parte de delegaciones de la ONU, mientras DW aborda el hecho en el marco de las negociaciones de un acuerdo de seguridad entre Israel y Siria.",
+   "blind": "",
+   "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/01/AP25346650768379.jpg?w=1024",
+   "image_source": "Washington Examiner",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+     "title": "UN envoys demand accountability over Israeli killing of peacekeepers"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel-Syria security deal in high demand, but details still unclear"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4837735/israeli-military-admits-accidentally-killed-four-un-peacekeeper-syria-strike/",
+     "title": "Israeli military admits to accidentally killing four UN peacekeepers in Syrian strike"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Moody's cambia a negativa la perspectiva crediticia de Colombia",
+   "resumen": "La calificadora Moody's modificó la perspectiva crediticia de Colombia de estable a negativa, manteniendo la calificación soberana en Baa3. La firma advirtió sobre presiones fiscales derivadas del gasto público y del nivel de endeudamiento del país.",
+   "enfoques": "Portafolio resalta el peligro para el grado de inversión del país, mientras La Silla Vacía señala las condiciones fiscales necesarias para revertir la perspectiva a mediano plazo.",
+   "blind": "",
+   "image": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/12/como-va-ley-de-rescate-1845.png?fit=2400%2C1350&quality=80&strip=all&ssl=1",
+   "image_source": "La Silla Vacía",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/moodys-bajo-la-perspectiva-de-colombia-a-negativa-y-le-mantuvo-el-baa3/",
+     "title": "Moody’s bajó la perspectiva de Colombia a negativa y le mantuvo el Baa3"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
+     "title": "Moody’s cambia a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/moody-s-cambio-a-negativa-la-perspectiva-de-colombia-pero-sostiene-la-nota-soberana-baa3-4549302",
+     "title": "Moody’s cambió a negativa la perspectiva de Colombia, pero sostiene la nota soberana Baa3"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Sube a 42 la cifra de muertos por explosión minera en India",
+   "resumen": "El número de fallecidos por la explosión en una mina de carbón en el este de India aumentó a 42 trabajadores. Según DW, tres personas fueron detenidas por las autoridades mientras disminuyen las expectativas de rescatar a sobrevivientes.",
+   "enfoques": "Al Jazeera enfatiza las fallas en los protocolos de seguridad y la concentración de gases tóxicos, mientras DW añade detalles sobre los arrestos y la agenda internacional del gobierno indio.",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+     "title": "India mine blast exposes safety lapses as death toll climbs"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
+     "title": "India news: West Bengal coal mine blast toll rises to 42"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Protestas de la derecha en Israel registran disturbios y detenciones",
+   "resumen": "Manifestaciones de sectores de derecha en respaldo al ex primer ministro Benjamin Netanyahu derivaron en episodios de violencia en Israel. Netanyahu condenó públicamente las agresiones y al mismo tiempo convocó a nuevas movilizaciones, según Washington Examiner.",
+   "enfoques": "Al Jazeera subraya la detención de once manifestantes y las acusaciones del nuevo gobierno contra el exmandatario, mientras Washington Examiner prioriza el llamado de Netanyahu contra los desmanes.",
+   "blind": "",
+   "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344615273413-1.jpg?w=1024",
+   "image_source": "Washington Examiner",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+     "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4837699/benjamin-netanyahu-condemns-violent-protests-new-israel-government/",
+     "title": "Netanyahu condemns violent protests while calling for more demonstrations"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "La exvicepresidenta de Filipinas Sara Duterte acepta su destitución",
+   "resumen": "La exvicepresidenta de Filipinas, Sara Duterte, aceptó la resolución del Senado que aprobó su destitución mediante juicio político. Duterte indicó que el fallo no fue una sorpresa, según Al Jazeera, en tanto BBC reportó que la medida le impide competir en las elecciones de 2028.",
+   "enfoques": "BBC pone el énfasis en la inhabilitación para su candidatura presidencial en 2028, mientras Al Jazeera se centra en las declaraciones donde Duterte afirma no haber presionado a los legisladores.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+     "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+     "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Un militar muerto tras atentado con explosivos en Yumbo, Colombia",
+   "resumen": "Un soldado falleció tras la detonación de un artefacto explosivo contra una patrulla militar en el municipio de Yumbo, Valle del Cauca. Las autoridades establecieron una recompensa económica de hasta 100 millones de pesos y atribuyeron el hecho al ELN, según reportaron los medios.",
+   "enfoques": "Semana se concentra en la acusación directa de la gobernación hacia el ELN, mientras El Tiempo detalla las estrategias institucionales de recompensa y seguridad tras el hecho.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GEYQEYHSKRGL7A4YYAVWB77DI4.jpeg?auth=51661462c3a0194767e3fd227a516b6f4d5fe0d4b0d4b6cb9fa7727e9afcb428&smart=true&width=1156&height=868",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/estas-son-las-estrategias-contra-terrorismo-tras-ataque-con-explosivo-que-dejo-a-un-militar-muerto-en-yumbo-valle-recompensa-de-hasta-100-millones-3610206",
+     "title": "Estas son las estrategias contra terrorismo tras ataque con explosivo que dejó a un militar muerto en Yumbo, Valle: recompensa de hasta $ 100 millones"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cali/articulo/gobernadora-del-valle-atribuyo-al-eln-atentado-contra-patrulla-militar-en-yumbo-que-dejo-un-soldado-muerto/202608/",
+     "title": "Gobernadora del Valle atribuyó al ELN atentado contra patrulla militar en Yumbo que dejó un soldado muerto"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "La empresa Boskalis traslada su sede de Países Bajos a Luxemburgo",
+   "resumen": "La compañía marítima Boskalis anunció la reubicación de su sede principal a Luxemburgo tras 116 años de operar en los Países Bajos. De acuerdo con De Limburger, el traslado corporativo se fundamenta en el incremento de normativas vinculadas al medio ambiente y a la responsabilidad social.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/regio/limburg/p8wq6i-anp-308550489.jpg/alternates/BASE_SIXTEEN_NINE/ANP-308550489.jpg",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/economie/oer-hollands-baggerbedrijf-boskalis-vertrekt-na-116-jaar-uit-nederland-stapeling-van-milieu-eisen-en-doorgeschoten-wetgeving/166444959.html",
+     "title": "Oer-Hollands baggerbedrijf Boskalis vertrekt na 116 jaar uit Nederland: ‘Stapeling van milieu-eisen en doorgeschoten wetgeving’"
+    }
+   ]
+  }
+ ]
+}
