@@ -1,0 +1,260 @@
+{
+ "day": "2026-12-19",
+ "ai": "Gemini/gemini-flash-lite-latest",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Trump condiciona tropas en Corea del Sur a un acuerdo comercial",
+   "resumen": "El presidente de Estados Unidos advirtió que retirará tropas de Corea del Sur a menos que se reduzca el déficit comercial y se compartan los costos militares. Además, anunció su intención de reunirse el próximo año con el líder norcoreano Kim Jong Un.",
+   "enfoques": "Washington Examiner destacó la relación y la fecha de la futura reunión con Kim Jong Un, mientras que The Guardian y Al Jazeera enfatizaron la presión sobre el déficit comercial surcoreano.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=700&quality=85&auto=format&fit=max&s=035c8264c7bd245970e1ae9093e3379b",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+     "title": "Trump threatens to pull US troops from South Korea over trade deficit"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/",
+     "title": "Trump says he will meet with North Korea’s Kim Jong Un in 2027"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Cancelan el estreno en China de la película Dune: Part Three",
+   "resumen": "La premier en China de la nueva película de Dune ha sido cancelada y se han suspendido las proyecciones anticipadas. Según DW y The Guardian, la medida ocurre tras la controversia por un diseño de vestuario inspirado en el Dalai Lama.",
+   "enfoques": "BBC reportó la cancelación sin detallar los motivos, mientras DW y The Guardian señalaron directamente el vínculo con las declaraciones sobre el Dalai Lama.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+     "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
+     "title": "China 'Dune' premiere canceled amid rumored costume furore"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "title": "Chinese premiere of Dune: Part Three cancelled"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos inicia planes para deportar a miles de refugiados somalíes",
+   "resumen": "El gobierno estadounidense avanza en la deportación de refugiados somalíes que carecen de tarjeta de residencia permanente. El Departamento de Estado justificó la medida al considerar que representan un riesgo para la seguridad nacional.",
+   "enfoques": "DW destacó las críticas sobre los retrasos en la tramitación de los documentos por parte de las autoridades, mientras Al Jazeera y BBC se centraron en la decisión oficial y la justificación de seguridad.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+     "title": "Somali refugees in the US face deportation under new plans"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump administration moves to deport 4,400 Somali refugees"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "title": "US says thousands of Somali refugees could be deported"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Luigi Mangione es condenado a 35 años de prisión por homicidio",
+   "resumen": "Luigi Mangione fue condenado a más de 35 años de prisión tras declararse culpable del asesinato del director ejecutivo de UnitedHealthcare, Brian Thompson. Durante la audiencia, el acusado ofreció una disculpa y la familia de la víctima dio su testimonio.",
+   "enfoques": "DW relacionó el caso con el descontento hacia el sistema de salud estadounidense, mientras The Guardian y BBC se enfocaron en el desarrollo de la sentencia y los testimonios emotivos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+     "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Una superluna coincidirá con la víspera de Navidad",
+   "resumen": "La última luna llena del año se aproximará a la Tierra en la víspera de Navidad. Según DutchNews, se tratará de la superluna más grande del año.",
+   "enfoques": "The Guardian centró su relato en la descripción poética del fenómeno astronómico, y DutchNews destacó la inusual coincidencia con las festividades navideñas.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/38fdf2a7ac3088a6f0b60a136c4937231d2978a1/138_0_1340_1072/master/1340.jpg?width=700&quality=85&auto=format&fit=max&s=bebd7d8b5a7f13f0fdef57779f884d37",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+     "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/first-christmas-supermoon-in-over-a-century-set-to-rise/",
+     "title": "First Christmas supermoon in over a century set to rise"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "El secretario de Defensa de EE. UU. emite discurso en AmericaFest",
+   "resumen": "El secretario de Defensa, Pete Hegseth, ofreció un discurso en el evento AmericaFest de Turning Point USA. En su intervención expuso su visión general y criticó diversos aspectos educativos y sociales, según The Guardian.",
+   "enfoques": "Al Jazeera describió el evento como un discurso de campaña, mientras The Guardian detalló con mayor énfasis las polémicas declaraciones sobre derechos y educación.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/49c477fbc3f14b7b2153aebc504095787747e762/475_0_5663_4531/master/5663.jpg?width=700&quality=85&auto=format&fit=max&s=2b7b2de6eab3950eb778ba5ee2aaafa5",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+     "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+     "title": "Hegseth casts himself apart from ‘boring’ conservatives"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Rusia reporta ataque ucraniano contra puente a Crimea",
+   "resumen": "Rusia informó sobre un ataque ucraniano dirigido a un puente hacia Crimea que provocó la suspensión temporal de los servicios ferroviarios. Por su parte, The Guardian reportó un aumento general de la tensión y temores de un conflicto europeo.",
+   "enfoques": "BBC centró su reporte en el incidente específico del puente, mientras The Guardian abordó el contexto geopolítico más amplio sobre la seguridad en Europa.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+     "title": "Will Russia attack Europe? Spy agencies on what could happen next"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Sector agropecuario advierte impacto del impuesto al carbono en fertilizantes",
+   "resumen": "La SAC solicitó excluir a los fertilizantes de un nuevo impuesto al carbono propuesto en el Senado. Ambas fuentes señalan que el gravamen podría incrementar el precio de los insumos agrícolas y de los alimentos.",
+   "enfoques": "La Silla Vacía detalló el monto estimado de recaudo del nuevo impuesto, mientras Portafolio se centró específicamente en las declaraciones del presidente de la SAC.",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/12/6af5d837678a6.png",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/sac-pide-sacar-fertilizantes-del-impuesto-al-carbono-que-metio-el-senado/",
+     "title": "SAC pide sacar fertilizantes del impuesto al carbono que metió el Senado"
+    },
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/nuevo-impuesto-al-carbono-podria-encarecer-los-fertilizantes-alerta-del-sector-agropecuario-508636",
+     "title": "Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuario"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Reforma tributaria mantiene exención del 4x1000 entre cuentas del mismo titular",
+   "resumen": "Se aprobó una exención en el proyecto de reforma tributaria para permitir transferencias financieras entre cuentas del mismo titular en diferentes bancos sin pagar el gravamen del 4x1000. Asimismo, la iniciativa incluye un IVA para plataformas de contenido para adultos.",
+   "enfoques": "La República enumeró un mayor número de cambios generales en la reforma tributaria, mientras Portafolio profundizó en la mecánica y el impacto de la exención del 4x1000.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/05/22/682f4f0ef248f.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/finanzas/cambios-en-el-4x1-000-aprueban-exencion-para-mover-dinero-entre-cuentas-del-mismo-titular-en-diferentes-bancos-508631",
+     "title": "Cambios en el 4x1.000: aprueban exención para mover dinero entre cuentas del mismo titular en diferentes bancos"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/reforma-tributaria-mantiene-la-exencion-del-4x1000-entre-las-cuentas-del-mismo-titular-4550101",
+     "title": "Reforma tributaria mantiene la exención del 4x1000 entre las cuentas del mismo titular"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Preocupación internacional por posibles ataques informáticos impulsados por inteligencia artificial",
+   "resumen": "Diversas advertencias apuntan al riesgo de incidentes disruptivos causados por ataques cibernéticos de inteligencia artificial en el corto plazo. El asunto fue tratado por líderes internacionales durante la cumbre del G20 en Miami.",
+   "enfoques": "NOS centró su cobertura en las declaraciones específicas de líderes políticos como el presidente finlandés y el primer ministro británico sobre el peligro inminente.",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/3/G/G/f/j/z/Vr9zFrNrEvxhA1uTcJCZVESRxh45svaDpAMZFQW/5x85x1568x882-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2644598",
+     "title": "Stroomuitval en platgelegde banken: zorgen over ontwrichtende AI-aanvallen"
+    }
+   ]
+  }
+ ]
+}
