@@ -1,0 +1,260 @@
+{
+ "day": "2026-12-20",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Ciberataque afecta al Departamento de Asuntos Internos de Australia",
+   "resumen": "El Departamento de Asuntos Internos de Australia sufrió un ciberataque que afectó a varios de sus servicios en línea no esenciales. El incidente forma parte de una reciente serie de ataques informáticos registrados en el país.",
+   "enfoques": "The Guardian destaca el impacto en empresas privadas y menciona el uso de inteligencia artificial, mientras que BBC, Al Jazeera y DW se enfocan en la respuesta del departamento gubernamental.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+     "title": "Cyberattack hits Australia’s Home Affairs Department"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "title": "Australia's Home Affairs Department hit in latest cyberattack"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Manifestaciones en Tel Aviv contra el gobierno israelí derivan en disturbios",
+   "resumen": "Miles de simpatizantes del ex primer ministro Benjamin Netanyahu protestaron en Tel Aviv para exigir la salida del primer ministro Gadi Eisenkot. Las manifestaciones derivaron en enfrentamientos violentos que dejaron decenas de personas y agentes de policía heridos.",
+   "enfoques": "The Guardian enfatiza las acusaciones contra Netanyahu por incitar la violencia y detalla el número de heridos, mientras que BBC y DW se centran en las declaraciones del gobierno y las demandas de la oposición.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+     "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataques militares de Estados Unidos contra presuntas lanchas narco dejan víctimas",
+   "resumen": "Operaciones militares de Estados Unidos contra presuntas embarcaciones de narcotráfico en el Caribe dejaron un saldo de cuatro personas muertas. En otro ataque realizado en el océano Pacífico, tres personas sobrevivieron al impacto contra su embarcación.",
+   "enfoques": "The Guardian cubre los eventos ocurridos tanto en el Caribe como en el Pacífico, mientras que Al Jazeera enfoca su reporte en el ataque mortal del Caribe y Washington Examiner prioriza a los sobrevivientes en el Pacífico.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=700&quality=85&auto=format&fit=max&s=3c6614508a2f255d149aa3cf9a9cd5df",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+     "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "title": "US strike on alleged drug boat in Caribbean kills four"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
+     "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Abuchean al vicepresidente de Estados Unidos JD Vance en conferencia conservadora",
+   "resumen": "El vicepresidente de Estados Unidos, JD Vance, enfrentó abucheos durante su intervención en la conferencia conservadora de Turning Point USA. Parte del público presente interrumpió su discurso con cánticos en su contra.",
+   "enfoques": "Al Jazeera enfatiza las consignas específicas gritadas por los asistentes, mientras que BBC menciona el contexto de la organización organizadora.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+     "title": "US Vice President JD Vance jeered at conservative convention"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "title": "Vance calls out hecklers as he's booed at conservative conference"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Sídney albergará la entrega del premio ambiental Earthshot en 2027",
+   "resumen": "La ciudad de Sídney fue anunciada como sede oficial para la entrega de los premios ambientales Earthshot Prize en el año 2027. La elección implicará la visita del príncipe Guillermo a Australia tras más de una década.",
+   "enfoques": "The Guardian resalta el retorno del príncipe Guillermo a Australia tras 13 años y las figuras que respaldan el evento, mientras que BBC enfatiza las declaraciones del príncipe sobre el medio ambiente.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+     "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+     "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Autoridades solicitan respeto a la policía tras altercado con alcaldesa",
+   "resumen": "Un incidente en una carretera del departamento de Sucre entre la alcaldesa de San Onofre y uniformados provocó llamadas al respeto hacia la Policía Nacional. La mandataria local anunció que remitirá el caso a la Fiscalía y la Procuraduría.",
+   "enfoques": "El Tiempo resalta el pronunciamiento del presidente de la República sobre el incidente, mientras que Semana destaca las solicitudes del director de la Policía y de Abelardo De La Espriella.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FKLNNCN6NBFODN4K2CMRZSWXTQ.jpg?auth=e626c474c97662cce468ec3e70be8f67aa40450f4353a4f85daa43a5ede18b5c&smart=true&width=1920&height=1080",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-presidente-de-la-republica-pidio-respeto-por-la-policia-nacional-tras-choque-entre-alcaldesa-de-san-onofre-y-uniformados-en-carretera-de-sucre-3610688",
+     "title": "El Presidente de la República pidió respeto por la Policía Nacional tras choque entre alcaldesa de San Onofre y uniformados, en carretera de Sucre"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/nuestros-policias-merecen-respeto-director-de-la-policia-se-pronuncio-por-polemica-con-alcaldesa-de-san-onofre/202645/",
+     "title": "“Nuestros policías merecen respeto”: director de la Policía se pronunció por polémica con alcaldesa de San Onofre"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Melania Trump tilda de falsas las acusaciones sobre caso Epstein",
+   "resumen": "La primera dama de Estados Unidos, Melania Trump, calificó como mentiras las afirmaciones formuladas por un congresista sobre los archivos de Jeffrey Epstein. Las declaraciones se produjeron en el contexto de las disputas legislativas sobre la divulgación de dichos documentos.",
+   "enfoques": "BBC menciona específicamente al congresista Thomas Massie y el alegato sobre el contenido de los archivos, mientras que DW enmarca las declaraciones tras la votación del Congreso sobre el veto presidencial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+     "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Solicitan traslado de Sneyder Pinilla a cárcel de máxima seguridad",
+   "resumen": "Se dio la instrucción al Instituto Nacional Penitenciario y Carcelario para trasladar a Sneyder Pinilla a la cárcel de máxima seguridad de Cómbita. El procesado está vinculado a las investigaciones por el desfalco en la Ungrd.",
+   "enfoques": "La Silla Vacía atribuye la orden de traslado al presidente de la República, mientras que Semana destaca la petición realizada por Abelardo De La Espriella.",
+   "blind": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FQOG3O35RBFJ3DOWBTHZVDREMU.jpg?auth=cacb0da664982efef292ffa5223c25865d52530f62585d2fddbdb93b783f5e58&smart=true&width=1280&height=720",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/en-vivo/abelardo-ordena-traslado-de-cabeza-de-desfalco-de-la-ungrd-en-la-era-petro/",
+     "title": "Abelardo ordena traslado de cabeza de desfalco de la Ungrd en la era Petro"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-pide-al-inpec-que-traslade-a-sneyder-pinilla-a-la-carcel-de-maxima-seguridad-de-combita/202605/",
+     "title": "Abelardo De La Espriella pide al Inpec que traslade a Sneyder Pinilla a la cárcel de máxima seguridad de Cómbita"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Ideam advierte sobre temperaturas máximas en varias regiones de Colombia",
+   "resumen": "El Instituto de Hidrología, Meteorología y Estudios Ambientales advirtió sobre un incremento notable en las temperaturas registradas en Colombia durante diciembre. En ciudades como Bogotá se han pronosticado valores elevados junto con algunas precipitaciones.",
+   "enfoques": "Semana enfatiza la cifra de 53 récords de temperatura a nivel nacional, mientras que Portafolio centra su informe en los datos y pronósticos de clima para Bogotá.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DQGC2CXVNNFQXH4OD4PJX6LK3A.png?auth=d8a0fd47dd85aaf8e185a113658079db1f23f970f43f087cbe5e5d4be55bea68&smart=true&width=1536&height=1024",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/regiones/ideam-advierte-por-altas-temperaturas-en-colombia-este-fin-de-semana-asi-estara-el-clima-en-bogota-508652",
+     "title": "Ideam advierte por altas temperaturas en Colombia este fin de semana: así estará el clima en Bogotá"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/ideam-dice-que-colombia-ha-registrado-53-records-de-temperatura-maxima-en-diciembre-excepcionalmente-altas/202606/",
+     "title": "Ideam dice que Colombia ha registrado 53 récords de temperatura máxima en diciembre: “Excepcionalmente altas”"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Aplazan entrada en vigencia del nuevo marco tarifario de aseo",
+   "resumen": "La entrada en vigor de la nueva regulación tarifaria para el servicio público de aseo en Colombia fue pospuesta hasta julio de 2027. La medida fue respaldada por el gremio Andesco mientras se resuelven trámites judiciales relacionados.",
+   "enfoques": "La República señala que el aplazamiento responde a demandas ante el Consejo de Estado, mientras que Portafolio enfatiza las advertencias de Andesco sobre los riesgos para la inversión y el empleo.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/19/6b26b3a990945.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/regiones/aplazan-hasta-julio-de-2027-la-entrada-en-vigor-del-nuevo-marco-tarifario-del-servicio-publico-de-aseo-en-colombia-508653",
+     "title": "Aplazan hasta julio de 2027 la entrada en vigor del nuevo marco tarifario del servicio público de aseo en Colombia"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/cra-aplazo-hasta-julio-de-2027-la-entrada-en-vigencia-del-nuevo-marco-tarifario-de-aseo-4550674",
+     "title": "CRA aplazó hasta julio de 2027 la entrada en vigencia del nuevo marco tarifario de aseo"
+    }
+   ]
+  }
+ ]
+}
