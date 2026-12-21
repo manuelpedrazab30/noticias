@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbiased — lunes 21 de diciembre de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400;1,8..60,700&display=swap" rel="stylesheet">
+<style>
+  /* Tema oscuro: "papel" casi negro y cálido, "tinta" color hueso. */
+  :root {
+    color-scheme: dark;
+    --yellow: #ffc500;   /* único color: solo marca los puntos ciegos */
+    --ink: #ece8df;
+    --cream: #121110;
+    --white: #1b1a18;    /* superficie de la barra superior */
+    --panel: #26241f;
+    --rule: #3a3833;
+    --caption: #a8a399;
+    --mute: #77736b;
+    --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+    --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--cream); }
+  body { margin: 0; color: var(--ink); font: 16px/1.38 var(--serif); letter-spacing: .01em; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  .utility { background: var(--white); border-bottom: 1px solid var(--rule); }
+  .utility .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; padding-bottom: 8px;
+                   font: 700 13px/1.25 var(--sans); letter-spacing: .01em; text-transform: uppercase; }
+  .utility nav { display: flex; gap: 16px; }
+
+  .masthead { padding: 22px 0 16px; }
+  .wordmark { margin: 0; font-weight: 700; font-style: italic; font-size: 52px; line-height: 1; letter-spacing: -.02em; text-align: center; }
+  .sections { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0;
+              text-align: center; font-size: 13px; letter-spacing: .075em; text-transform: uppercase; }
+  .sections span { color: var(--mute); padding: 0 10px; }
+
+  .eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .eyebrow small { font-weight: 400; color: var(--caption); letter-spacing: .05em; }
+  h2, h3, h4 { margin: 0 0 8px; font-weight: 400; text-wrap: balance; overflow-wrap: break-word; }
+  .h-display { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.02; letter-spacing: -.02em; }
+  .h-lg { font-size: 28px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-md { font-size: 24px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-sm { font-size: 20px; line-height: 1.25; letter-spacing: -.02em; }
+  p { margin: 0 0 8px; }
+  .angles { font-style: italic; font-size: 15px; }
+  img { display: block; width: 100%; height: auto; object-fit: cover; background: var(--panel); filter: brightness(.9); }
+  .credit { font-size: 12px; color: var(--mute); margin: 4px 0 10px; }
+
+  .sources { font-size: 13px; line-height: 1.45; color: var(--caption); font-variant: small-caps; letter-spacing: .05em;
+             border-top: 1px solid var(--rule); padding-top: 6px; margin-top: 10px; }
+  /* Medidor de sesgo: barra de 5 tramos, de izquierda a derecha; claros los lados que cubren la historia */
+  .meter { display: flex; align-items: center; margin: 2px 0 6px;
+           font: 700 11px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--caption); }
+  .meter::before { content: "Izq"; margin-right: 6px; }
+  .meter::after { content: "Der"; margin-left: 6px; }
+  .meter i { width: 28px; height: 9px; background: var(--rule); }
+  .meter i + i { box-shadow: inset 2px 0 0 var(--cream); }
+  .meter i.on { background: var(--ink); }
+  .lead .meter i { width: 40px; height: 12px; }
+  /* El único amarillo de la página: lo que de verdad importa para leer con criterio. */
+  .blind { display: inline-block; margin-top: 6px; padding: 1px 6px; background: var(--yellow);
+           font: 700 12px/1.4 var(--sans); letter-spacing: .02em; text-transform: uppercase; color: #000; }
+
+  .grid { display: grid; grid-template-columns: 1.55fr 1fr 300px; padding: 24px 0 8px; }
+  .grid.cols-2 { grid-template-columns: 1.55fr 1fr; }
+  .grid.cols-1 { grid-template-columns: 1fr; }
+  .grid > * { padding: 0 20px; }
+  .grid > *:first-child { padding-left: 0; }
+  .grid > *:last-child { padding-right: 0; }
+  .grid > * + * { border-left: 1px solid var(--rule); }
+  .story { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }
+  .story:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .lead img { aspect-ratio: 3 / 2; margin-top: 12px; }
+  .lead .summary { font-size: 18px; line-height: 1.44; }
+  .mid img { aspect-ratio: 16 / 10; margin-bottom: 4px; }
+
+  .card { margin-bottom: 20px; }
+  .card h3 { margin: 0; padding: 8px 12px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .card .item { padding: 12px; border-bottom: 1px solid var(--rule); }
+  .card .item:last-of-type { border-bottom: 0; }
+  .card .sources { border-top: 0; padding-top: 0; margin-top: 4px; }
+  /* Colombia: amarillo (mitad), azul y rojo */
+  .card.co { background: #1f1c10; }
+  .card.co h3 { background: #003893; color: #fff; border-top: 10px solid #fcd116; border-bottom: 5px solid #ce1126; }
+  /* Países Bajos: rojo, blanco y azul en franjas iguales */
+  .card.nl { background: #151923; }
+  .card.nl h3 { background: #fff; color: #21468b; border-top: 7px solid #ae1c28; border-bottom: 7px solid #21468b; }
+
+  .row-title { border-top: 1px solid var(--ink); padding-top: 8px; margin-top: 40px; }
+  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 12px 0 0; }
+  .features img { aspect-ratio: 4 / 3; border-radius: 8px; margin-bottom: 10px; }
+
+  footer { border-top: 1px solid var(--rule); margin-top: 56px; padding: 16px 0 40px;
+           font-size: 13px; color: var(--caption); letter-spacing: .05em; }
+  footer a { text-decoration: underline; text-underline-offset: 2px; }
+
+  /* Celular: una columna, titulares igual de grandes */
+  @media (max-width: 860px) {
+    .wrap { padding: 0 16px; }
+    .masthead { padding: 16px 0 12px; }
+    .wordmark { font-size: 44px; }
+    .sections { overflow-x: auto; white-space: nowrap; text-align: left; }
+    .grid, .grid.cols-2, .features { grid-template-columns: 1fr; }
+    .grid > * { padding: 0; }
+    .grid > * + * { border-left: 0; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 16px; }
+    .h-display { font-size: 40px; }
+    .utility .wrap { font-size: 12px; }
+    .utility nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="utility"><div class="wrap">
+  <span>Edición de la mañana · lunes 21 de diciembre de 2026</span>
+  <nav><a href="#archivo">Ediciones anteriores</a><a href="https://github.com/manuelpedrazab30/noticias#readme">Cómo funciona</a></nav>
+</div></div>
+<div class="wrap">
+  <header>
+    <div class="masthead"><h1 class="wordmark">Unbiased</h1></div>
+    <nav class="sections"><a href="#t-geopolitica">Geopolítica</a><span>|</span><a href="#t-economia">Economía</a><span>|</span><a href="#t-colombia">Colombia</a><span>|</span><a href="#t-paises_bajos">Países Bajos</a><span>|</span><a href="#t-limburg">Maastricht</a></nav>
+  </header>
+  <main>
+    <div class="grid cols-3"><article class="lead" id="t-geopolitica"><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h2 class="h-display">Ataques en el puente de Crimea interrumpen el tráfico ferroviario</h2><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg" alt="" referrerpolicy="no-referrer" fetchpriority="high"><p class="credit">Foto: BBC</p><div class="summary"><p>Se han suspendido los servicios en el puente de Crimea tras registrarse nuevos ataques. Según Ucrania, las acciones armadas han cortado por completo los enlaces de transporte con el territorio.</p><p class="angles">Al Jazeera detalla la ubicación geográfica del puente, mientras que DW destaca la interrupción total del transporte y BBC menciona la inspección de daños estructurales.</p></div><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><section class="mid"><article class="story"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h3 class="h-lg">Policía de Tailandia investiga red de tráfico de personas</h3><p>Las autoridades de Tailandia rescataron a más de un centenar de migrantes en islas del sur del país. Según la policía, las personas pagaron a traficantes para ir a Malasia pero fueron llevadas a un campamento clandestino.</p><p class="angles">BBC y Al Jazeera reportan la cifra de 240 extranjeros encontrados, mientras que DW menciona la cifra inicial de 120 migrantes y detalla la fuga de dos hombres.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article class="story"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h3 class="h-md">Muere Frankie Valli, vocalista de The Four Seasons, a los 92 años</h3><p>El cantante estadounidense Frankie Valli falleció a la edad de 92 años. Era conocido por ser el vocalista principal de la exitosa banda de pop de los años sesenta y setenta.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92">The Guardian</a>, izq. · <a href="https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article class="story" id="t-colombia"><p class="eyebrow">Colombia <small>· 2 medios</small></p><h3 class="h-sm">Modificaciones en la medida de Pico y Placa en Medellín</h3><p>Se anunciaron novedades sobre la restricción vehicular de Pico y Placa en la ciudad de Medellín. Las medidas abarcan restricciones o suspensiones de movilidad para la temporada.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i></i></span><a href="https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-21-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3610311">El Tiempo</a>, ~c.-der. · <a href="https://www.larepublica.co/economia/anuncian-suspension-del-pico-y-placa-en-medellin-del-23-de-diciembre-al-11-de-enero-4550981">La República</a>, ~c.-der.</div><span class="blind">Punto ciego · solo derecha</span></article></section><aside><section class="card co"><h3>Colombia</h3><div class="item" id="t-economia"><p class="eyebrow">Economía <small>· 2 medios</small></p><h4 class="h-sm">La Andi solicita eliminar el impuesto al patrimonio en Colombia</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i></i></span><a href="https://www.portafolio.co/economia/la-andi-pide-sacar-el-impuesto-al-patrimonio-de-la-ley-fiscal-por-su-impacto-sobre-la-inversion-empresarial-508695">Portafolio</a>, ~c.-der. · <a href="https://www.larepublica.co/economia/impuesto-al-patrimonio-4550991">La República</a>, ~c.-der.</div><span class="blind">Punto ciego · solo derecha</span></div></section><section class="card nl"><h3>Países Bajos y Maastricht</h3><div class="item" id="t-limburg"><h4 class="h-sm">El Mijnschadeloket rechaza más reclamaciones de las que aprueba</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i class="on"></i><i></i><i></i></span><a href="https://www.limburger.nl/regio/limburg/mijnschadeloket-wijst-vooralsnog-meer-claims-af-dan-toe-schadebedrag-hoger-dan-gedacht/166564094.html">De Limburger</a>, ~centro</div></div><div class="item" id="t-paises_bajos"><h4 class="h-sm">El gobierno de Países Bajos asume mayor control en la gestión del agua</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i></i></span><a href="https://nos.nl/l/2644871">NOS</a>, c.-der.</div></div></section></aside></div>
+    <p class="eyebrow row-title">También hoy</p><div class="features"><article><img src="https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8c0a7f1f2df34b2475f4bcd1c3cd70bb" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: The Guardian</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Fallece el cantante egipcio Mohamed Mounir a los 72 años</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss">Al Jazeera</a>, c.-izq.</div><span class="blind">Punto ciego · solo izquierda</span></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Investigadores europeos ayudarán a Serbia tras explosión mortal</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8e8cd9cc27f66677898e15acfcf79fc4" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: The Guardian</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">China confirma tres casos de MERS a la OMS</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss">Al Jazeera</a>, c.-izq.</div><span class="blind">Punto ciego · solo izquierda</span></article></div>
+  </main>
+  <footer id="archivo">
+    <p>Orientación: AllSides y Media Bias/Fact Check · ~ = estimación propia</p>
+    <p>Ediciones anteriores: <a href="../archivo/2026-12-20.html">2026-12-20</a> · <a href="../archivo/2026-12-19.html">2026-12-19</a> · <a href="../archivo/2026-12-18.html">2026-12-18</a> · <a href="../archivo/2026-12-17.html">2026-12-17</a> · <a href="../archivo/2026-12-16.html">2026-12-16</a> · <a href="../archivo/2026-12-15.html">2026-12-15</a> · <a href="../archivo/2026-12-14.html">2026-12-14</a> · <a href="../archivo/2026-12-13.html">2026-12-13</a> · <a href="../archivo/2026-12-12.html">2026-12-12</a> · <a href="../archivo/2026-12-11.html">2026-12-11</a> · <a href="../archivo/2026-12-10.html">2026-12-10</a> · <a href="../archivo/2026-12-09.html">2026-12-09</a> · <a href="../archivo/2026-12-08.html">2026-12-08</a> · <a href="../archivo/2026-12-07.html">2026-12-07</a></p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,242 @@
+{
+ "day": "2026-12-21",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Ataques en el puente de Crimea interrumpen el tráfico ferroviario",
+   "resumen": "Se han suspendido los servicios en el puente de Crimea tras registrarse nuevos ataques. Según Ucrania, las acciones armadas han cortado por completo los enlaces de transporte con el territorio.",
+   "enfoques": "Al Jazeera detalla la ubicación geográfica del puente, mientras que DW destaca la interrupción total del transporte y BBC menciona la inspección de daños estructurales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+     "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Policía de Tailandia investiga red de tráfico de personas",
+   "resumen": "Las autoridades de Tailandia rescataron a más de un centenar de migrantes en islas del sur del país. Según la policía, las personas pagaron a traficantes para ir a Malasia pero fueron llevadas a un campamento clandestino.",
+   "enfoques": "BBC y Al Jazeera reportan la cifra de 240 extranjeros encontrados, mientras que DW menciona la cifra inicial de 120 migrantes y detalla la fuga de dos hombres.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+     "title": "Thai authorities rescue 240 people, probe suspected trafficking network"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+     "title": "Over 120 migrants found on Thai island in human trafficking probe"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+     "title": "Thai police launch trafficking probe as 240 foreigners found on islands"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Muere Frankie Valli, vocalista de The Four Seasons, a los 92 años",
+   "resumen": "El cantante estadounidense Frankie Valli falleció a la edad de 92 años. Era conocido por ser el vocalista principal de la exitosa banda de pop de los años sesenta y setenta.",
+   "enfoques": "The Guardian destaca la influencia cultural del artista y su inspiración en el musical Jersey Boys, mientras que BBC y DW se centran en su trayectoria y sus éxitos musicales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+     "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+     "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "title": "Four Seasons singer Frankie Valli dies aged 92"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Fallece el cantante egipcio Mohamed Mounir a los 72 años",
+   "resumen": "El cantante Mohamed Mounir falleció a la edad de 72 años. El Ministerio de Cultura de Egipto expresó sus condolencias y destacó la importancia del artista para las artes.",
+   "enfoques": "The Guardian enfatiza la mezcla musical y la influencia del artista en el mundo árabe, mientras que Al Jazeera destaca directamente las declaraciones oficiales del Ministerio de Cultura.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=700&quality=85&auto=format&fit=max&s=8c0a7f1f2df34b2475f4bcd1c3cd70bb",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+     "title": "King of Egyptian pop Mohamed Mounir dies aged 72"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
+     "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Investigadores europeos ayudarán a Serbia tras explosión mortal",
+   "resumen": "Un equipo de Eurojust colaborará con los fiscales locales en Serbia tras una explosión en una fábrica de explosivos. El consejo de seguridad nacional acordó internacionalizar la investigación del suceso.",
+   "enfoques": "DW menciona que la decisión se toma en medio de informes sobre posibles sospechas de sabotaje ruso, un detalle omitido por BBC.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+     "title": "Serbia to seek international help over arms factory blast"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "title": "European investigators to help Serbia establish cause of deadly explosion"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "China confirma tres casos de MERS a la OMS",
+   "resumen": "La Administración Nacional de Control y Prevención de Enfermedades de China notificó a la OMS sobre tres casos confirmados de MERS. Las infecciones se registraron en la ciudad de Urumqi.",
+   "enfoques": "The Guardian detalla que los afectados son personas mayores de 50 años con condiciones médicas subyacentes e incluye el fallecimiento de un paciente.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=700&quality=85&auto=format&fit=max&s=8e8cd9cc27f66677898e15acfcf79fc4",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+     "title": "China confirms first Mers virus cases since 2015, including one death"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+     "title": "China confirms three MERS cases to WHO"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Modificaciones en la medida de Pico y Placa en Medellín",
+   "resumen": "Se anunciaron novedades sobre la restricción vehicular de Pico y Placa en la ciudad de Medellín. Las medidas abarcan restricciones o suspensiones de movilidad para la temporada.",
+   "enfoques": "El Tiempo informa sobre la restricción vigente para un lunes específico, mientras que La República anuncia la suspensión temporal de la medida por temporada de fin de año.",
+   "blind": "derecha",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2021/09/06/61365401d6f4a.jpeg",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-21-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3610311",
+     "title": "Pico y placa en Medellín para el lunes 21 de diciembre de 2026: restricciones para carros, motos y taxis"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/anuncian-suspension-del-pico-y-placa-en-medellin-del-23-de-diciembre-al-11-de-enero-4550981",
+     "title": "Anuncian suspensión del Pico y Placa en Medellín del 23 de diciembre al 11 de enero"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "La Andi solicita eliminar el impuesto al patrimonio en Colombia",
+   "resumen": "La Asociación Nacional de Empresarios de Colombia ha solicitado que se retire el impuesto al patrimonio de la ley fiscal. El gremio advierte sobre el impacto que dicha medida tendría en la inversión empresarial.",
+   "enfoques": "Portafolio profundiza en las repercusiones directas sobre las decisiones de inversión de los accionistas, mientras que La República se centra en la solicitud formal de acoger el texto del Senado.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/02/18/6995f9ab7f639.png",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/la-andi-pide-sacar-el-impuesto-al-patrimonio-de-la-ley-fiscal-por-su-impacto-sobre-la-inversion-empresarial-508695",
+     "title": "La Andi pide sacar el impuesto al patrimonio de la ley fiscal por su impacto sobre la inversión empresarial"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/impuesto-al-patrimonio-4550991",
+     "title": "Andi pide que en conciliación de Ley de Rescate se elimine el impuesto a patrimonio"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "El Mijnschadeloket rechaza más reclamaciones de las que aprueba",
+   "resumen": "En su primer año de existencia, el Mijnschadeloket ha rechazado más reclamaciones de las que ha aprobado. El importe medio de los daños resultó ser superior al previsto inicialmente.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/ece-incoming/gv0f6p-file7zretwy7dbl14wvfhipe/alternates/BASE_SIXTEEN_NINE/file7zretwy7dbl14wvfhipe",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/regio/limburg/mijnschadeloket-wijst-vooralsnog-meer-claims-af-dan-toe-schadebedrag-hoger-dan-gedacht/166564094.html",
+     "title": "Mijnschadeloket wijst vooralsnog meer claims af dan toe, schadebedrag hoger dan gedacht"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "El gobierno de Países Bajos asume mayor control en la gestión del agua",
+   "resumen": "El gobierno nacional de Países Bajos se involucrará de forma más activa en la gestión y las políticas del agua. La medida responde a los cambios en la lucha contra los desafíos climáticos.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/3/A/q/k/4/R/yWwb9StBV4tRzxB4u4B8QUi3nRmyX8KjzvXo9tr/8x150x3984x2241-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2644871",
+     "title": "Vanwege droogte en piekbuien trekt overheid waterbeheer meer naar zich toe"
+    }
+   ]
+  }
+ ]
+}
