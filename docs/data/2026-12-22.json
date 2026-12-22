@@ -1,0 +1,236 @@
+{
+ "day": "2026-12-22",
+ "ai": null,
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+     "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
+     "title": "Rare, massive mosaic unearthed at Alexander the Great's school"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+     "title": "Iran vows revenge over 'assassinations' in Iraq"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "¿Qué pasó con los recursos del Ministerio de Igualdad? Cuarto informe de liquidación reveló millonarias cifras",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FC4CY3WQN5DUPICEJMAYNUTPL4.jpg?auth=6352d3d913301a2b7d206d9c77303224297f8b5358015e8ddd49f0a61987311c&smart=true&width=1920&height=1080",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/liquidacion-del-ministerio-de-igualdad-reportan-695-682-millones-en-recursos-salvados-y-3-900-millones-de-costos-508787",
+     "title": "Liquidación del Ministerio de Igualdad: reportan $695.682 millones en recursos salvados y $3.900 millones de costos"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/que-paso-con-los-recursos-del-ministerio-de-igualdad-cuarto-informe-de-liquidacion-revelo-millonarias-cifras/202634/",
+     "title": "¿Qué pasó con los recursos del Ministerio de Igualdad? Cuarto informe de liquidación reveló millonarias cifras"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "MERS cases confirmed in China: Here’s what you need to know",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP617125111330.jpg?w=1024",
+   "image_source": "Washington Examiner",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+     "title": "MERS cases confirmed in China: Here’s what you need to know"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4841257/china-mers-coronavirus-outbreak/",
+     "title": "China reports three cases of MERS coronavirus and one death in puzzling outbreak"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "India bans foreigners from joining anti-government protests",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
+     "title": "India news: New orders bar foreigners from joining protests"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "title": "India bans foreigners from joining anti-government protests"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+     "title": "Famine to hit several areas of South Sudan imminently, experts warn"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+     "title": "UN food agency scales up efforts to prevent famine in South Sudan"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Pico y placa en Cali para el martes 22 de diciembre de 2026: estos son los carros que no pueden circular",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VOJBI7TCCRC3LK4OXYV4APQJRQ.jpg?auth=5990cc051a0650b1bdd317af8fc83d8083fadc362130ca824218168f3e609c44&smart=true&width=1920&height=1080",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-el-martes-22-de-diciembre-de-2026-estos-son-los-carros-que-no-pueden-circular-3610935",
+     "title": "Pico y placa en Cali para el martes 22 de diciembre de 2026: estos son los carros que no pueden circular"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/vehiculos/articulo/habra-pico-y-placa-el-25-de-diciembre-esto-pasara-en-bogota-medellin-y-cali-durante-la-jornada-de-navidad/202628/",
+     "title": "¿Habrá pico y placa el 25 de diciembre? Esto pasará en Bogotá, Medellín y Cali durante la jornada de Navidad"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "As the AfD enters power, some in eastern Germany organise to resist",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+     "title": "As the AfD enters power, some in eastern Germany organise to resist"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
+     "title": "Germany: Resistance is mounting against the far-right AfD's measures"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+     "title": "US Congress approves restrictions on AI chip exports"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
+   "resumen": "",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/con-el-nuevo-salario-minimo-la-vivienda-vis-sera-hasta-26-5-millones-mas-cara-4551799",
+     "title": "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara"
+    }
+   ]
+  }
+ ]
+}
