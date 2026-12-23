@@ -1,0 +1,254 @@
+{
+ "day": "2026-12-23",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Donald Trump y el primer ministro israelí Gadi Eisenkot se reúnen",
+   "resumen": "El presidente estadounidense Donald Trump mantuvo su primer encuentro con el nuevo primer ministro de Israel, Gadi Eisenkot, en su residencia de Mar-a-Lago. Tras las conversaciones sobre la situación en Irán, Gaza y Siria, Trump afirmó que no existe un plan inmediato para nuevas acciones militares contra Irán.",
+   "enfoques": "Mientras BBC, Al Jazeera y DW resaltaron la declaración de Trump sobre no tener planes militares inmediatos, Washington Examiner enfatizó las advertencias previas del ex primer ministro Benjamin Netanyahu sobre atacar a Irán.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+     "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4842464/netanyahu-warn-time-run-out-attack-iran-trump-eisenkot-meeting/",
+     "title": "Netanyahu warns ‘time is running out’ to attack Iran ahead of Trump-Eisenkot meeting"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataques rusos causan muertos en Ucrania antes de una tregua navideña",
+   "resumen": "Incursiones nocturnas de Rusia con misiles y drones causaron la muerte de al menos diez personas en varias zonas de Ucrania antes del inicio del alto el fuego festivo. Los impactos afectaron infraestructuras residenciales en ciudades como Zaporiyia y provocaron un corte masivo de suministro eléctrico en Kiev.",
+   "enfoques": "DW incluyó análisis sobre si esta tregua temporal podría conducir a un cese del fuego duradero, mientras que BBC, Al Jazeera y The Guardian centraron su atención en los daños y las víctimas inmediatas.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+     "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "SpaceX recupera ambas etapas del cohete Starship en una misma misión",
+   "resumen": "SpaceX completó la décimo sexta prueba de su cohete Starship recuperando tanto la nave espacial como su propulsor principal tras el lanzamiento. Se trata de la primera ocasión en que la compañía logra recuperar ambas fases de un vehículo orbital en una sola operación.",
+   "enfoques": "DW enfatizó el impacto de este avance en la reducción de costos de los vuelos espaciales, mientras que BBC y TechCrunch enfocaron el hecho como un hito técnico de recuperación simultánea.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+     "title": "SpaceX recovered Starship and its booster together for the first time"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+     "title": "SpaceX achieves historic milestone in bid for fully reusable rockets"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "title": "SpaceX makes historic double catch of Starship rocket"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Kenia declara el fin del brote de Ébola en su territorio",
+   "resumen": "Las autoridades sanitarias de Kenia dieron por concluido el brote de Ébola tras cumplirse 42 días continuos sin registrar nuevos contagios. El brote finalizó con un saldo total de nueve casos confirmados y dos personas fallecidas a partir del contagio inicial.",
+   "enfoques": "DW destacó que la epidemia continúa activa en la República Democrática del Congo, mientras que BBC se limitó a detallar las estadísticas correspondientes a Kenia.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+     "title": "Kenya: Ebola outbreak over, says Health Ministry"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "title": "Kenya declares itself free of Ebola after 42 days with no new cases"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Manifestantes afines a Hezbolá bloquean carreteras en Beirut",
+   "resumen": "Simpatizantes de Hezbolá realizaron protestas en Beirut mediante la quema de neumáticos y el bloqueo de puentes y vías principales. Según DW, un manifestante falleció durante las jornadas de protesta convocadas en respuesta a medidas gubernamentales contra la milicia.",
+   "enfoques": "Al Jazeera se enfocado en el impacto sobre la parálisis del tráfico vial en la capital, mientras que DW destacó el deceso reportado de un manifestante.",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+     "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+     "title": "Lebanon: Hezbollah supporters block roads, light fires"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Movimiento estudiantil de Serbia nomina a Dejan Šoškić como primer ministro",
+   "resumen": "El movimiento estudiantil triunfante en las elecciones serbias nominó al exgobernador del Banco Central, Dejan Šoškić, como su candidato a primer ministro. El economista cuenta con experiencia en la administración de instituciones del Estado a diferencia de otros integrantes de la lista.",
+   "enfoques": "The Guardian enmarcó la nominación dentro del historial de dos años de protestas y una mortal explosión en una fábrica, mientras que BBC resaltó el perfil técnico de Šoškić en el Banco Central.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+     "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "La exprimera ministra Sheikh Hasina anuncia su regreso a Bangladesh",
+   "resumen": "La exprimera ministra de Bangladesh, Sheikh Hasina, comunicó que planea retornar a su país entre el 25 y el 27 de diciembre tras exiliarse en la India. La noticia coincide con un periodo de creciente tensión en las relaciones bilaterales tras la represión a las protestas gubernamentales anteriores.",
+   "enfoques": "DW incorporó en su reporte los detalles sobre el rescate tras la explosión de una mina de carbón en Bengala Occidental, asunto no mencionado por BBC.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
+     "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Atacan con drones explosivos la estación de Policía de Arenal",
+   "resumen": "La estación de Policía del municipio de Arenal, al sur de Bolívar, registró un nuevo ataque nocturno mediante drones cargados con explosivos. Según El Tiempo, el alcalde Ramón Zayas señaló que es el sexto atentado contra esta sede y solicitó asistencia del Estado.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SRU7AZNWJ5FTNDQDBJZDTD2FOU.jpg?auth=ff6eb686a27b24da9dfe0eed8ec14dfe0143fd0907fe16bfc0caa71b06ae58bd&smart=true&width=567&height=250",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/nuevo-ataque-con-drones-cargados-de-explosivos-golpeo-la-estacion-de-policia-de-arenal-en-el-sur-de-bolivar-la-noche-del-martes-22-de-diciembre-3611390",
+     "title": "Nuevo ataque con drones cargados de explosivos golpeó la estación de Policía de Arenal, en el sur de Bolívar, la noche del martes 22 de diciembre"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cartagena/articulo/estacion-de-policia-de-arenal-bolivar-es-atacada-nuevamente-con-drones-bomba/202614/",
+     "title": "Estación de Policía de Arenal, Bolívar, es atacada nuevamente con drones bomba"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Proyecto tributario proyecta reducir la deuda neta en Colombia",
+   "resumen": "La propuesta tributaria busca generar una mejora en el balance fiscal equivalente al dos por ciento del PIB para el año 2027. Según el análisis de Grupo Cibest reportado por La República, el proyecto permitiría que la deuda neta se ubique en 71 % del PIB en 2030.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/la-nueva-tributaria-generaria-una-mejora-fiscal-equivalente-a-2-del-pib-en-2027-segun-bancolombia-y-grupo-cibest-4552461",
+     "title": "La nueva tributaria generaría una mejora fiscal equivalente a 2% del PIB para 2027"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "Cooperativas de Limburgo buscan promover la energía verde local",
+   "resumen": "Cooperativas energéticas de Limburgo junto a las autoridades provinciales analizan mecanismos para proveer electricidad de origen renovable a los hogares locales. La iniciativa aspira a aumentar la competencia frente a los grandes productores de energía del mercado.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/ece-incoming/kt8qv4-windmolens/alternates/BASE_SIXTEEN_NINE/Windmolens",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/regio/limburg/limburgse-windcooperaties-en-provincie-gaan-strijd-aan-met-de-grote-jongens/166618494.html",
+     "title": "Limburgse windcoöperaties en provincie gaan strijd aan met de grote jongens"
+    }
+   ]
+  }
+ ]
+}
