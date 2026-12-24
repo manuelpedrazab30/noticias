@@ -1,0 +1,254 @@
+{
+ "day": "2026-12-24",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Ucrania y sus aliados europeos piden extender la tregua navideña",
+   "resumen": "Un alto el fuego de 48 horas con motivo de la Navidad entró en vigor entre Rusia y Ucrania. Ucrania y varios países europeos han propuesto prolongar la tregua durante dos semanas o más.",
+   "enfoques": "Mientras The Guardian resalta la propuesta de Zelenskyy y la acusación rusa de violaciones ucranianas, Al Jazeera destaca el llamado de Donald Trump a respetar el acuerdo.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+     "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine war: Kyiv and European allies call for extending two-day truce"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine and European allies call for 48-hour truce to extend into January"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos y China acuerdan extender su tregua comercial seis meses",
+   "resumen": "Estados Unidos y China acordaron prorrogar su tregua comercial por un periodo de seis meses. La extensión se produce en medio de tensiones por las restricciones estadounidenses al acceso chino a chips de inteligencia artificial.",
+   "enfoques": "DW enfatiza las declaraciones de Trump respaldando la prórroga, mientras The Guardian resalta el riesgo que supone un proyecto de ley sobre tecnología de inteligencia artificial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+     "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+     "title": "US, China extend trade truce by six months amid AI chip tensions"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "US and China agree to extend trade truce by six months"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "SpaceX limitó el uso de Starlink en Ucrania por uso no autorizado",
+   "resumen": "SpaceX afirmó que restringió la velocidad del servicio de internet por satélite Starlink en Ucrania. La empresa justificó la medida por un uso no autorizado de la red en operaciones de drones.",
+   "enfoques": "Ars Technica enfatiza que la medida cuenta con el respaldo de la Fuerza Aérea y enfrenta indagaciones en el Congreso de Estados Unidos, a diferencia de los demás medios.",
+   "blind": "",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
+   "image_source": "Ars Technica",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+    },
+    {
+     "name": "Ars Technica",
+     "label": "centro",
+     "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Imperial Brands evalúa una oferta de compra por 30.200 millones de libras",
+   "resumen": "La tabacalera Imperial Brands indicó que contempla recomendar una oferta de compra conjunta de Altria y Japan Tobacco. El acuerdo valora a la empresa en 30.200 millones de libras esterlinas.",
+   "enfoques": "La BBC enfatiza las consecuencias de la salida de la empresa del índice FTSE 100 de la bolsa de Londres, mientras The Guardian resalta detalles de la propuesta comercial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+     "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+     "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Trasladan bajo custodia policial al alcalde de Sincelejo Yahir Acuña",
+   "resumen": "El alcalde de Sincelejo, Yahir Acuña, fue dado de alta médica y trasladado a un comando policial tras aplazarse su audiencia judicial. El mandatario enfrenta una investigación por supuestas anomalías en contratos con el Cuerpo de Bomberos.",
+   "enfoques": "Semana centra su cobertura en las pruebas presentadas por la Fiscalía, mientras El Tiempo detalla el traslado bajo custodia y el estado de la audiencia.",
+   "blind": "derecha",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a5346bcaa2.r_d.391-313-1.jpeg",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/dan-de-alta-a-yahir-acuna-alcalde-sincelejo-sera-trasladado-bajo-custodia-policial-al-comando-de-la-ciudad-audiencia-fue-aplazada-3611616",
+     "title": "Dan de alta a Yahir Acuña, alcalde de Sincelejo, y será trasladado bajo custodia policial al Comando de la ciudad: audiencia fue aplazada"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cartagena/articulo/fiscalia-revela-pruebas-contra-el-capturado-alcalde-de-sincelejo-yahir-acuna/202649/",
+     "title": "Fiscalía revela pruebas contra el capturado alcalde de Sincelejo, Yahir Acuña"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Cali y Bogotá mantienen la restricción vehicular para el 24 de diciembre",
+   "resumen": "Las medidas de restricción vehicular conocidas como pico y placa se mantendrán operativas este 24 de diciembre en Cali y Bogotá. Según La República, las autoridades de Bogotá confirmaron que la medida se levantará el 31 de diciembre.",
+   "enfoques": "El Tiempo centra su informe en los detalles de la medida para Cali, mientras La República enfoca su reporte en las fechas anunciadas para Bogotá.",
+   "blind": "derecha",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/27/66547c9eb48f3.r_d.349-213-0.png",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-este-jueves-24-de-diciembre-de-2026-la-medida-se-mantiene-en-visperas-de-navidad-asi-opera-la-restriccion-3611525",
+     "title": "Pico y placa en Cali este jueves 24 de diciembre de 2026: la medida se mantiene en vísperas de Navidad; así opera la restricción"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/bogota-levantara-el-pico-y-placa-para-los-vehiculos-particulares-el-31-de-diciembre-4553246",
+     "title": "Bogotá levantará el pico y placa para los vehículos particulares el 31 de diciembre"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Dejan Soskic es nominado como primer ministro designado de Serbia",
+   "resumen": "El movimiento estudiantil que ganó las elecciones de octubre en Serbia nominó al economista Dejan Soskic como primer ministro designado. Soskic ocupó la jefatura del banco central serbio entre 2010 y 2012.",
+   "enfoques": "DW destaca el perfil de Soskic como un crítico del exlíder serbio Aleksandar Vucic, aspecto omitido en la cobertura de Al Jazeera.",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+     "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+     "title": "Serbia's Student List nominates economics professor as prime minister"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "El FMI celebra la aprobación de la Ley de Rescate Económico en Colombia",
+   "resumen": "El Fondo Monetario Internacional respaldó la aprobación de la Ley de Rescate Económico en Colombia. El organismo destacó los esfuerzos para estabilizar la deuda pública y reiteró su disposición de apoyo al país.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2025/11/09/6910e2cd23e45.r_d.345-513-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/reforma-tributaria/fmi-califica-aprobacion-de-la-ley-de-rescate-como-un-importante-paso-adelante-este-es-el-mensaje-para-colombia-508931",
+     "title": "FMI califica aprobación de la Ley de Rescate como 'un importante paso adelante': este es el mensaje para Colombia"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/el-fondo-monetario-internacional-celebro-la-aprobacion-de-la-ley-de-rescate-4553496",
+     "title": "Fondo Monetario Internacional celebró la aprobación de la Ley de Rescate Económico"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "El Congreso aprueba un ajuste fiscal menor al proyectado en Colombia",
+   "resumen": "El Congreso de Colombia aprobó una ley de ajuste fiscal que conserva cerca de la mitad del ajuste previsto inicialmente. Según Corficolombiana, el déficit nacional alcanzaría al menos 150 billones de pesos para 2027.",
+   "enfoques": "La República enfatiza las proyecciones del déficit fiscal a largo plazo según Corficolombiana, mientras Portafolio se enfoca en el recorte del alcance de la ley frente al proyecto original.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/02/6b10705beb775.r_d.1293-1172-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/congreso-recorto-el-alcance-fiscal-de-la-reforma-el-ajuste-de-2028-bajo-de-82-7-a-43-4-billones-en-la-ley-508918",
+     "title": "Congreso recortó el alcance fiscal de la reforma: el ajuste de 2028 bajó de $82,7 a $43,4 billones en la ley"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/aun-con-ley-de-ajuste-fiscal-el-deficit-nacional-llegaria-a-al-menos-150-billones-para-2027-4553471",
+     "title": "Aún con Ley de Ajuste Fiscal, el déficit nacional llegaría a al menos $150 billones para 2027"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Hospitales de Ámsterdam y Groninga alcanzan acuerdos con aseguradoras de salud",
+   "resumen": "Los hospitales universitarios de Groninga y Ámsterdam alcanzaron acuerdos con aseguradoras sobre la cobertura de tratamientos médicos antes de Navidad. El pacto se concretó tras previas advertencias de los centros asistenciales sobre la falta de contratos.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/2/C/y/H/J/G/LEMSnUb1zzstt2A4vS5MSA7AUfAS6mzukHfq84s/0x0x4000x2250-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2645179",
+     "title": "Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars"
+    }
+   ]
+  }
+ ]
+}
