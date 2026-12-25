@@ -1,0 +1,260 @@
+{
+ "day": "2026-12-25",
+ "ai": "Gemini/gemini-flash-latest",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Tregua navideña se mantiene entre acusaciones mutuas de Rusia y Ucrania",
+   "resumen": "La tregua navideña de dos días entre Rusia y Ucrania se mantiene en gran medida a pesar de acusaciones mutuas de violaciones. El papa rezó por la paz según BBC, mientras que The Guardian señala que Ucrania y líderes europeos piden extender el cese al fuego.",
+   "enfoques": "BBC resalta el pronunciamiento del papa, DW menciona que es la primera de tres treguas, y The Guardian enfatiza el pedido de extensión a dos semanas.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+     "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Christmas ceasefire largely holding despite minor violations"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Evaluaciones y tensiones sobre posible acción militar estadounidense contra Cuba",
+   "resumen": "Donald Trump no descartó una acción militar estadounidense contra Cuba y señaló que evaluará su necesidad en las próximas semanas. Según DW, el presidente cubano Miguel Díaz-Canel advirtió sobre una respuesta ante cualquier ataque.",
+   "enfoques": "DW subraya la respuesta de Cuba y los límites a armas que amenacen a EE. UU., Washington Examiner cita las declaraciones de Trump a NBC News, y BBC aborda las razones del incremento de las especulaciones.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump doesn't rule out US military action against Cuba"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "title": "Why talk of US military action against Cuba is growing"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
+     "title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Tormentas navideñas provocan retrasos en miles de vuelos en Estados Unidos",
+   "resumen": "Una tormenta durante la víspera de Navidad ha generado retrasos en miles de vuelos y dificultades para los viajeros en Estados Unidos. El fenómeno climático incluyó lluvias intensas, nieve y alertas de inundaciones en diversas regiones.",
+   "enfoques": "BBC menciona alertas de inundación que alcanzan a Canadá, mientras The Guardian y DW detallan las condiciones de ventiscas y el impacto en carreteras.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+     "title": "Christmas storm brings snow and rain and threatens US holiday travelers"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+     "title": "Storms spark US holiday travel chaos"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Justicia neerlandesa prohíbe venta de gafas inteligentes de Meta",
+   "resumen": "Un tribunal de los Países Bajos ordenó suspender la venta de las gafas inteligentes de Meta al considerar que vulneran la privacidad pública. La empresa tecnológica anunció que apelará el fallo.",
+   "enfoques": "BBC recoge el argumento de Meta sobre una evaluación errónea de sus productos, mientras TechCrunch y DW se centran en los riesgos derivados de la imposibilidad de rechazar las grabaciones.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "TechCrunch",
+     "label": "centro-izq",
+     "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+     "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+     "title": "Meta ordered to stop selling smart glasses in the Netherlands"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "title": "Sale of Meta smart glasses banned in Netherlands"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Posible retorno de Sheikh Hasina a Bangladés genera alertas y tensiones",
+   "resumen": "La promesa de retorno de la ex primera ministra Sheikh Hasina a Bangladés genera repercusiones políticas e institucionales. Según Al Jazeera, las autoridades de Bangladés han reforzado la seguridad fronteriza, mientras que BBC señala que Hasina afronta una condena a muerte.",
+   "enfoques": "BBC analiza el impacto de la división social y la pena capital, mientras Al Jazeera se centra en las medidas de seguridad fronteriza tomadas por las autoridades.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+     "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Nevada en verano ocurre en el este de Australia durante Navidad",
+   "resumen": "Zonas elevadas de Nueva Gales del Sur en la parte continental de Australia registraron nevadas durante el periodo navideño en pleno verano. El fenómeno climático poco frecuente se produjo tras la llegada de aire frío desde la Antártida.",
+   "enfoques": "BBC resalta que es la primera Navidad blanca en 20 años en la zona continental, mientras The Guardian contrasta la nevada tras una ola de calor con el clima cálido registrado en Europa.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+     "title": "Mainland Australia experiences rare Christmas snow in midst of summer"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+     "title": "Australian mainland set for first white Christmas in 20 years"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Deslizamiento de tierra en Perú deja múltiples víctimas y daños viales",
+   "resumen": "Un deslizamiento de tierra provocado por fuertes lluvias destruyó viviendas y bloqueó vehículos y carreteras en Perú. Al Jazeera reporta que la cifra de muertos aumentó a 64 y vincula las lluvias con el fenómeno de El Niño.",
+   "enfoques": "Al Jazeera especifica la cifra de 64 fallecidos y el vínculo con El Niño, mientras que BBC detalla la destrucción de infraestructura y el sepultamiento de vehículos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+     "title": "Peru landslide death toll climbs to 64 as rescue operations continue"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "title": "Peru landslide death toll jumps as rescue efforts continue"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Ataque con drones contra vivienda deja dos heridos en El Tarra",
+   "resumen": "Un ataque con drones impactó una vivienda en El Tarra, Norte de Santander, y dejó dos personas heridas, entre ellas un menor de edad. Según El Tiempo, el hecho ocurrió en la vereda La Paz y la Personería Municipal pidió atención prioritaria para el menor.",
+   "enfoques": "El Tiempo aporta detalles sobre la vereda afectada y el pronunciamiento de la Personería Municipal, mientras Semana se limita a reportar el suceso.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/ZYD6N3ZEFJEOTCF7BJKPTDQG6U.jpg?auth=8be62214ea63cf005b2e6a71ab94427926d564eba9af46c1a97a247fa2b440ba&smart=true&width=1366&height=768",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-una-vivienda-de-la-vereda-la-paz-en-el-tarra-norte-de-santander-dejo-heridos-a-una-joven-y-a-un-menor-de-edad-3611864",
+     "title": "Ataque con drones contra una vivienda de la vereda La Paz, en El Tarra, Norte de Santander, dejó heridos a una joven y a un menor de edad"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/cucuta/articulo/nuevo-ataque-con-drones-contra-una-vivienda-en-el-tarra-dejo-dos-personas-heridas-entre-ellas-un-menor-de-edad/202621/",
+     "title": "Nuevo ataque con drones contra una vivienda en El Tarra dejó dos personas heridas, entre ellas un menor de edad"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Camión de carga cae a abismo en vía San Gil–Bucaramanga",
+   "resumen": "Un camión de carga cayó a un abismo en la carretera que comunica a San Gil con Bucaramanga. De acuerdo con El Tiempo, las labores de extracción provocaron paso restringido cerca del Parque Nacional del Chicamocha.",
+   "enfoques": "El Tiempo detalla la ubicación exacta cerca del Parque Nacional del Chicamocha y las restricciones viales, mientras Semana solo presenta el reporte del accidente.",
+   "blind": "derecha",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d94c5a1e93.jpeg",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/santander/camion-de-carga-cayo-a-un-abismo-en-la-via-entre-san-gil-y-bucaramanga-hay-paso-restringido-cerca-del-parque-nacional-del-chicamocha-en-santander-3611841",
+     "title": "Camión de carga cayó a un abismo en la vía entre San Gil y Bucaramanga: hay paso restringido cerca del Parque Nacional del Chicamocha, en Santander"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/bucaramanga/articulo/camion-de-carga-cayo-a-un-abismo-en-la-via-san-gilbucaramanga/202607/",
+     "title": "Camión de carga cayó a un abismo en la vía San Gil–Bucaramanga"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Banco de la República advierte presiones sobre inflación para 2027",
+   "resumen": "El Banco de la República prevé que el aumento del salario mínimo representará presiones adicionales sobre la inflación en Colombia de cara a 2027. Según Portafolio, el incremento salarial de referencia es del 10,1%, mientras La República menciona también el impacto del fenómeno de El Niño.",
+   "enfoques": "La República destaca el análisis de las minutas de diciembre e incluye el factor de El Niño, mientras Portafolio especifica la cifra del 10,1% del aumento salarial.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29254997a9f.r_d.672-378-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/banco-de-la-republica-el-emisor-proyecta-un-2027-complejo-en-varios-frentes-509000",
+     "title": "Banco de la República: El Emisor proyecta un 2027 complejo en varios frentes"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/emisor-advierte-que-inflacion-seguiria-presionada-en-2027-por-salario-minimo-y-el-nino-4553850",
+     "title": "Emisor advierte que inflación seguiría presionada en 2027 por salario mínimo y El Niño"
+    }
+   ]
+  }
+ ]
+}
