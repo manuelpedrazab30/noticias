@@ -1,0 +1,284 @@
+{
+ "day": "2026-12-26",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Ataque de Boko Haram deja 56 soldados muertos en Chad",
+   "resumen": "Un ataque de Boko Haram contra una patrulla militar en la región del lago Chad causó la muerte de 56 soldados. Según el ejército chadiano, en el enfrentamiento también murieron más de 200 combatientes del grupo yihadista.",
+   "enfoques": "The Guardian y Al Jazeera destacaron la cifra de combatientes yihadistas muertos informada por el ejército, mientras que la BBC y DW se centraron principalmente en el número de soldados fallecidos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "title": "Chad says 56 soldiers killed in Boko Haram attack"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Rusia reanuda ataques en Ucrania tras finalizar la tregua navideña",
+   "resumen": "Rusia lanzó ataques con misiles balísticos contra Kiev y otras zonas después de que concluyera una tregua de 48 horas por Navidad. Ambas partes se acusaron mutuamente de haber violado el cese al fuego durante su vigencia.",
+   "enfoques": "The Guardian y DW enfatizaron que Moscú ignoró los llamamientos a extender la tregua, en tanto que otros medios reportaron de manera más directa los daños y las acusaciones mutuas de violaciones.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Incendio en un hogar de ancianos deja 14 muertos en Brasil",
+   "resumen": "Al menos 14 personas murieron y varias resultaron heridas en un incendio registrado en un hogar de ancianos en el sur de Brasil. Las autoridades locales iniciaron una investigación para esclarecer las causas del siniestro.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "title": "At least 14 die in retirement home fire in Brazil"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+     "title": "At least 14 people killed in retirement home fire in southern Brazil"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+     "title": "Fire at retirement home in Brazil leaves several dead"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "title": "At least 14 elderly killed in retirement home fire in southern Brazil"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ecuador registra 17 muertes por inundaciones y deslizamientos",
+   "resumen": "Al menos 17 personas murieron en Ecuador a causa de deslizamientos de tierra y lluvias torrenciales. Los fenómenos meteorológicos forman parte de los efectos asociados al fenómeno de El Niño en la región.",
+   "enfoques": "The Guardian contextualizó el suceso vinculándolo con la cifra de muertes por deslizamientos en el vecino país de Perú.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+     "title": "17 people killed in landslides and floods in Ecuador"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+     "title": "Ecuador floods and landslides kill at least 17"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+     "title": "Rescuers search for survivors after deadly Ecuador landslides"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Expectativa y protestas en Bangladesh ante el anunciado retorno de Sheikh Hasina",
+   "resumen": "La ex primera ministra Sheikh Hasina anunció su intención de regresar a Bangladesh, lo que ha generado protestas y movilizaciones de sus partidarios. El país se mantiene en tensión ante el posible retorno de la exmandataria.",
+   "enfoques": "Al Jazeera y DW enfocaron sus coberturas en las protestas callejeras y el despliegue de seguridad en el país ante la inminente llegada.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+     "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+     "title": "Sheikh Hasina plans to return to Bangladesh on December 28"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Sudán acusa a Etiopía de agresión a través de fuerzas paramilitares",
+   "resumen": "Sudán acusó a las fuerzas paramilitares de las RSF de atacar su territorio desde Etiopía y señaló que la situación constituye una agresión. Addis Abeba rechazó las acusaciones de estar vinculada a los ataques y pidió un alto el fuego.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+     "title": "What’s happening along the Sudan-Ethiopia border?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Avistan buque de guerra estadounidense cerca de las costas de Cuba",
+   "resumen": "Un buque de guerra de la Armada de Estados Unidos fue avistado frente a las costas de Cuba en medio de un aumento de las tensiones bilaterales. La situación se da en un contexto marcado por sanciones económicas y amenazas de acciones militares.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+     "title": "US warship spotted near Cuba as military tensions escalate"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "title": "Why are tensions high between the US and Cuba right now?"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Reportan sismos en varias regiones de Colombia durante Navidad",
+   "resumen": "El Servicio Geológico Colombiano registró diversos movimientos telúricos durante las festividades de Navidad. Los departamentos de Santander, Huila y Meta concentraron la actividad sísmica principal de la jornada.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/QZBT65SFLNHZ5CG6HTGFCSY5RM.jpg?auth=8c508cfa2f990a698ff2df84efaded86b651f6d455f424dc7ad834dd93ec25ce&smart=true&width=1600&height=900",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-en-colombia-hoy-25-de-diciembre-estos-fueron-los-sismos-registrados-durante-navidad-y-sus-magnitudes-3611960",
+     "title": "Temblor en Colombia hoy, 25 de diciembre: estos fueron los sismos registrados durante Navidad y sus magnitudes"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/temblor-en-la-tarde-de-navidad-esta-fue-la-magnitud-del-sismo-que-reporto-el-servicio-geologico-colombiano-este-25-de-diciembre/202647/",
+     "title": "Temblor en la tarde de Navidad: esta fue la magnitud del sismo que reportó el Servicio Geológico Colombiano este 25 de diciembre"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Sancionan ley de rescate económico y reforma tributaria en Colombia",
+   "resumen": "Fue sancionada una nueva ley económica que establece cambios en los impuestos para personas y empresas, así como modificaciones en cotizaciones de salud. La normativa también contempla medidas de austeridad y recortes en el gasto público y en entidades estatales.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/15/6b2163ae13bc3.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
+     "title": "Reforma tributaria sancionada por De La Espriella: estos son los cambios en impuestos, salud y gasto público"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-que-incluye-recorte-de-gasto-4554498",
+     "title": "De la Espriella sancionó la Ley de Rescate Económico que incluye recorte de gasto"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Aumentan los campamentos de tiendas para personas sin hogar en Países Bajos",
+   "resumen": "Los servicios de ayuda social en Ámsterdam y otras grandes ciudades de los Países Bajos reportan un incremento en los campamentos de tiendas habitados por personas sin hogar. Las organizaciones municipales señalan que los recursos de acogida son insuficientes para atender a toda la población afectada.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/1/8/a/8/N/t/859LpNbqSkw3NPeRF9sN1igadhRbfkwyebcPYFU/5x2x1824x1026-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2645371",
+     "title": "Hulpverleners zien steeds meer tentenkampen: 'Niet iedereen kan in de opvang'"
+    }
+   ]
+  }
+ ]
+}
