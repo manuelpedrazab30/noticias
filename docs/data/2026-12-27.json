@@ -1,0 +1,260 @@
+{
+ "day": "2026-12-27",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Israel mata a comandante de Hizbulá cerca de Beirut en un ataque",
+   "resumen": "Un ataque aéreo israelí cerca de Beirut provocó la muerte de un alto comandante de Hizbulá, según confirmaron el grupo y medios internacionales. El bombardeo representa la primera acción de este tipo bajo el mandato del primer ministro israelí Gadi Eisenkot.",
+   "enfoques": "Al Jazeera destaca el riesgo para la tregua y las protestas en Líbano, mientras que DW enfatiza los bombardeos posteriores en el valle de Bekaa.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+     "title": "Hezbollah says top commander killed in Israeli strike near Beirut"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah's top military commander killed in Israeli air strike"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Manifestantes y policía chocan en Tel Aviv tras llamado de Netanyahu",
+   "resumen": "Cientos de manifestantes se enfrentaron a la policía en Tel Aviv provocando heridos y el bloqueo de autopistas principales. El exprimer ministro Benjamin Netanyahu instó a mantener las movilizaciones pero pidió evitar los actos violentos.",
+   "enfoques": "BBC y DW se concentran en las cargas policiales y los heridos, mientras que The Guardian resalta la reunión de emergencia entre el ministro de Seguridad Nacional y el primer ministro.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Avalanchas durante repartos de ayuda navideña dejan decenas de muertos en Nigeria",
+   "resumen": "Al menos 39 personas murieron en Nigeria en dos días debido a estampidas durante eventos caritativos de distribución de alimentos y regalos. Las avalanchas ocurrieron en distintas regiones del país, incluyendo los estados de Bauchi y Calabar.",
+   "enfoques": "DW puntualiza que en el evento del estado de Bauchi las víctimas fatales fueron al menos 20 mujeres, mientras BBC y Al Jazeera reportan los saldos generales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+     "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "title": "Nigeria: At least 20 women killed in second Christmas stampede"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "La ex primera ministra de Bangladés planea regresar al país desde India",
+   "resumen": "La ex primera ministra Sheikh Hasina planea regresar a Bangladés tras permanecer exiliada en la India desde su caída del poder. Las autoridades judiciales advirtieron que enfrenta un arresto inmediato al ingresar al país, mientras la policía refuerza la seguridad.",
+   "enfoques": "Al Jazeera remarca la condena a muerte que pesa sobre Hasina, en tanto BBC resalta los bloqueos de calles montados por sus seguidores en la frontera.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+     "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Zelenski advierte sobre posibles ataques masivos rusos en Ucrania",
+   "resumen": "El presidente de Ucrania advirtió que Rusia podría realizar bombardeos masivos antes del fin de año tras el término de la tregua navideña. Los ataques recientes sobre Kiev causaron víctimas humanas y dejaron sin calefacción a miles de viviendas.",
+   "enfoques": "Washington Examiner resalta la interrupción del alto el fuego navideño de dos días por parte de Rusia, mientras BBC y DW priorizan el aviso de Zelenski y los daños urbanos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Un incendio en un geriátrico de Brasil deja al menos 14 muertos",
+   "resumen": "Un incendio en una residencia de ancianos en el estado de Santa Catarina causó la muerte de al menos 14 personas durante la Navidad. Las autoridades locales lograron evacuar a varios residentes del recinto consumido por las llamas.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+     "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Serbia celebra elecciones presidenciales tras mortales explosiones en una fábrica",
+   "resumen": "Serbia celebró comicios presidenciales marcados por el impacto de mortales explosiones en una fábrica que interrumpieron las campañas políticas. El líder del movimiento estudiantil figura como el principal favorito para obtener la presidencia.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+     "title": "Serbia heads to presidential polls in shadow of deadly factory blasts"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+     "title": "Serbia votes for president in shadow of factory blasts"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Un sismo de magnitud 3,5 sacude el departamento de Antioquia en Colombia",
+   "resumen": "Un temblor de magnitud 3,5 se registró en el departamento de Antioquia durante la tarde del sábado 26 de diciembre. El movimiento telúrico presentó una profundidad menor a 30 kilómetros, según informaron medios locales.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IY2PKTBSYBGBHLEOAGTYV7P4VQ.jpg?auth=9a908bfc916decdbf266dc2115dbb27f4108b51f7bce3501832e8b01b1508cf0&smart=true&width=2000&height=1125",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-temblor-en-antioquia-de-magnitud-3-5-este-sabado-26-de-diciembre-conozca-el-epicentro-y-los-detalles-del-sismo-3612086",
+     "title": "Reportan temblor en Antioquia de magnitud 3,5 este sábado 26 de diciembre: conozca el epicentro y los detalles del sismo"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/temblor-en-colombia-este-sabado-26-de-diciembre-magnitud-y-epicentro/202654/",
+     "title": "Temblor en Colombia este sábado, 26 de diciembre: magnitud y epicentro"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "De la Espriella ordena reforma para reducir costos burocráticos en Colombia",
+   "resumen": "Un memorándum firmado por De la Espriella contempla una reforma estatal destinada a reducir un 40% el gasto burocrático. El plan incluye fusionar ministerios, eliminar entidades descentralizadas y recortar un 70% los gastos de contratación.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/abelardo-de-la-espriella-ordena-reducir-40-el-costo-burocratico-del-estado-4554755",
+     "title": "De la Espriella ordenó una reforma del Estado para reducir 40% el costo de la burocracia"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Países Bajos implementará nuevos cambios fiscales y tarifarios para 2027",
+   "resumen": "Países Bajos modificará diversas normativas en 2027, incluyendo un alza en el precio del agua de grifo y ajustes al salario juvenil. Asimismo, finalizan las exenciones fiscales para descuentos a empleados y el sistema de compensación de energía solar.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/7/2/1/5/Z/b/p2yVGo7NSVJwCV4HktA2cWuDLFYUfcERHqLumCG/0x0x1920x1080-1024x576.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2645452",
+     "title": "Dit verandert in 2027: kraanwater duurder, jeugdloon omhoog, einde saldering en meer"
+    }
+   ]
+  }
+ ]
+}
