@@ -1,0 +1,266 @@
+{
+ "day": "2026-12-28",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos realiza un ataque de precisión contra objetivos militares en Cuba",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, anunció un ataque militar de precisión contra objetivos de drones y misiles en Cuba. Según Al Jazeera, el mandatario cubano Miguel Díaz-Canel reportó un herido y afirmó que la acción viola el derecho internacional.",
+   "enfoques": "The Guardian destaca el impacto previo del bloqueo petrolero estadounidense, mientras que Washington Examiner enfatiza las advertencias de Trump sobre la capacidad militar cubana.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=2f89c2253569e2126cd45dfa1ea54065",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+     "title": "US launches ‘precision strike’ against Cuba, Trump says"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+     "title": "US launches strike against Cuba, Trump says"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump says US military launched strike on Cuba"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+     "title": "Trump announces ‘precision strike’ against Cuban military targets"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Radomir Saičić gana las elecciones presidenciales en Serbia",
+   "resumen": "El profesor de química Radomir Saičić fue elegido presidente de Serbia con el apoyo de un movimiento estudiantil. Según los datos preliminares reportados por BBC, Saičić obtuvo el 83,7% de los votos.",
+   "enfoques": "Al Jazeera resalta el fin del mandato de Aleksandar Vučić, mientras que DW detalla la lista de candidatos que compitieron en la elección.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+     "title": "Who is Radomir Saicic, Serbia’s new president?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+     "title": "Serbia's student movement declares victory in presidential election"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia's student-led movement declares victory in presidential election"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ucrania utiliza por primera vez misiles de fabricación propia contra Rusia",
+   "resumen": "El presidente Volodymyr Zelenskyy anunció que Ucrania utilizó por primera vez únicamente tecnología de misiles propia para atacar a Rusia. Por su parte, Washington Examiner reportó que doce personas murieron en Ucrania tras ataques rusos ocurridos después de la tregua navideña.",
+   "enfoques": "BBC y DW enfocan sus notas en el desarrollo tecnológico de Ucrania, en tanto Washington Examiner se centra en las víctimas por los ataques rusos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine strikes Russia with domestic ballistic missiles for first time"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/",
+     "title": "Russian strikes kill 12 in Ukraine as drones spill over European borders"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Israel realiza ataques en Líbano tras la muerte de un comandante",
+   "resumen": "Las Fuerzas Armadas de Israel abatieron a un alto comandante de Hizbulá cerca de Beirut en un ataque selectivo. Tras la acción militar, Israel ejecutó bombardeos en el este de Líbano y solicitó la evacuación de residentes de la zona.",
+   "enfoques": "Washington Examiner y DW destacan la eliminación del líder de Hizbulá como un objetivo específico, mientras BBC subraya la relevancia política de la acción tras el cambio de primer ministro en Israel.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4845038/israel-hezbollah-chief-of-staff-abu-issa-killed/",
+     "title": "Israel kills Hezbollah chief of staff in targeted strike, citing ‘immediate threat’"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos realiza un ataque contra una instalación naval en La Habana",
+   "resumen": "Donald Trump confirmó que las fuerzas armadas estadounidenses atacaron una instalación naval en La Habana. El evento ocurre tras días de especulaciones sobre posibles acciones militares en la isla.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+     "title": "US strikes Cuba: What we know so far"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "title": "Why has the US struck Cuba and what do we know so far?"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "La ex primera ministra Sheikh Hasina intenta regresar a Bangladés",
+   "resumen": "La ex primera ministra de Bangladés, Sheikh Hasina, no pudo regresar a su país tras ser retenida en la frontera. Según DW, el gobierno en Daca sostiene que Hasina será arrestada inmediatamente si ingresa al territorio nacional.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+     "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Donald Trump rechaza firmar una ley sobre exportación de microchips",
+   "resumen": "El presidente Donald Trump anunció que no firmará el proyecto de ley para restringir la exportación de microchips a China. A pesar de su negativa a firmar, el mandatario confirmó que permitirá que la normativa entre en vigor.",
+   "enfoques": "DutchNews menciona el impacto específico de la norma en la empresa ASML, aspecto omitido en la cobertura de la BBC.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+    },
+    {
+     "name": "DutchNews",
+     "label": "centro",
+     "link": "https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/",
+     "title": "Trump refuses to sign chip bill hitting ASML, but won’t block it"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Donald Trump cuestiona la ley sobre control de exportación de microchips",
+   "resumen": "Donald Trump criticó el proyecto de ley destinado a restringir la exportación de chips de inteligencia artificial a China. A pesar de calificar la legislación de peligrosa para la seguridad nacional, el presidente permitirá que se convierta en ley.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26355706299910.jpg?w=1024",
+   "image_source": "Washington Examiner",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+     "title": "US: Trump rejects export controls bill on AI chips, but allows passage"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+     "title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "La Procuraduría cuestiona la reconstrucción de Providencia tras el huracán Iota",
+   "resumen": "La Procuraduría General de la Nación de Colombia formuló nuevos cuestionamientos sobre las obras de reconstrucción en Providencia tras el huracán Iota. Según Portafolio, los señalamientos incluyen fallas en sistemas de saneamiento básico y dudas sobre la recuperación de terrenos.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5YF2S2I6SBDXRPLW5KSCYE4A5Y.jpeg?auth=b55b05b045de7f47b9c93e65ac9ed2e7bd6e187ed522addd1a7e73a3d34e2203&smart=true&width=1176&height=588",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/procuraduria-pone-la-lupa-sobre-la-reconstruccion-de-providencia-seis-anos-despues-del-paso-del-huracan-iota-509074",
+     "title": "Procuraduría pone la lupa sobre la reconstrucción de Providencia seis años después del paso del huracán Iota"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/seis-anos-despues-de-iota-la-reconstruccion-de-providencia-enfrenta-nuevos-cuestionamientos-por-parte-de-la-procuraduria/202628/",
+     "title": "Seis años después de Iota, la reconstrucción de Providencia enfrenta nuevos cuestionamientos por parte de la Procuraduría"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "La DIAN activa protocolos de ciberseguridad tras detectar una alerta digital",
+   "resumen": "La Dirección de Impuestos y Aduanas Nacionales de Colombia activó protocolos de seguridad tras registrar una alerta en su plataforma de Certificados de Origen. Según La República, la entidad precisó que no hay pruebas concluyentes de que se haya extraído información.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/27/6ae0c65a71478.png",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/dian-activa-protocolos-de-ciberseguridad-tras-detectar-una-alerta-en-su-portal-de-certificados-de-origen-509071",
+     "title": "Dian activa protocolos de ciberseguridad tras detectar una alerta en su portal de Certificados de Origen"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/la-dian-en-alerta-por-ataque-digital-a-su-portal-de-certificados-de-origen-4554862",
+     "title": "La Dian en alerta por reciente ataque digital a su portal de Certificados de Origen"
+    }
+   ]
+  }
+ ]
+}
