@@ -1,0 +1,254 @@
+{
+ "day": "2026-12-29",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Putin atribuye a error técnico incursión de misil en Finlandia",
+   "resumen": "El presidente ruso Vladimir Putin afirmó que un misil ruso ingresó al espacio aéreo finlandés debido a un error técnico. Según DW y The Washington Examiner, el mandatario ofreció una disculpa por el incidente.",
+   "enfoques": "The Guardian y The Washington Examiner discuten el gesto como un intento inusual de reconciliación con Europa, mientras que DW y BBC se centran en la disculpa y la llamada con el presidente finlandés.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+     "title": "A rare near-apology from Putin – but was Finland incursion really an accident?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+     "title": "Putin 'apologizes' to Finland for Russian missile incursion"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+     "title": "Putin admits Russian cruise missile entered Finnish airspace"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4845946/putin-europe-peace-offering-missile-breaches-nato-airspace/",
+     "title": "Putin offers Europe peace offering after missile breaches NATO airspace"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Intento de regreso de Sheikh Hasina genera tensiones con India",
+   "resumen": "El fallido intento de la ex primera ministra Sheikh Hasina de regresar a Bangladés genera cuestionamientos sobre el papel y la estrategia de la India. Los medios reportan que este episodio pone a prueba las relaciones bilaterales y la estabilidad regional.",
+   "enfoques": "Al Jazeera y BBC enfatizan el riesgo político para India, mientras que DW describe la situación como un dilema entre intereses políticos y vínculos bilaterales.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+     "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
+     "title": "Hasina's failed return poses a dilemma for India"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos realiza ataque militar contra objetivos en Cuba",
+   "resumen": "El presidente de Estados Unidos informó que su gobierno autorizó un ataque de precisión contra instalaciones navales y militares en Cuba. Washington Examiner reporta que el mandatario amenazó con más acciones si el país caribeño toma represalias.",
+   "enfoques": "The Washington Examiner resalta el momento elegido por el presidente durante las festividades, mientras que The Guardian se enfoca en las críticas internacionales a la legalidad del ataque.",
+   "blind": "",
+   "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+     "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump says US military launched strike on Cuba"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4845768/trump-knack-launching-strikes-holidays/",
+     "title": "Trump has a knack for launching strikes during the holidays"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Reino Unido rechaza ataques militares de Estados Unidos contra Cuba",
+   "resumen": "El gobierno británico declaró que no puede respaldar la intervención militar estadounidense en Cuba. Según The Guardian, el primer ministro británico señaló que el país prioriza la diplomacia y no ha visto pruebas que justifiquen las acciones.",
+   "enfoques": "The Guardian detalla la postura del primer ministro enfocada en la desescalada y la diplomacia, mientras que Al Jazeera presenta un reporte más conciso sobre la declaración del secretario de Relaciones Exteriores.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+     "title": "Andy Burnham says UK cannot support US strikes against Cuba"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+     "title": "Britain cannot support US strike on Cuba, Foreign Secretary says"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Balance de los eventos que marcaron el año 2026 en Colombia",
+   "resumen": "Medios colombianos publican resúmenes con los acontecimientos más destacados del año 2026. Entre los hechos mencionados figuran elecciones presidenciales, eventos naturales y desafíos de seguridad.",
+   "enfoques": "La Silla Vacía se enfoca en cifras extremas y datos de impacto, mientras que Semana incluye además un recuento de los escándalos políticos del gobierno de Petro.",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La Silla Vacía",
+     "label": "centro-izq",
+     "link": "https://www.lasillavacia.com/silla-nacional/las-cifras-extremas-que-marcaron-el-2026/",
+     "title": "Las cifras extremas que marcaron el 2026"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/politica/articulo/colombia-en-2026-de-las-elecciones-y-el-terremoto-a-los-escandalos-de-petro-los-12-momentos-que-marcaron-el-ano/202625/",
+     "title": "Colombia en 2026: de las elecciones y el terremoto a los escándalos de Petro. Los 12 momentos que marcaron el año"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Rescatan a mujer secuestrada en Entrerríos, Antioquia",
+   "resumen": "Las autoridades rescataron a una mujer de 63 años que permaneció secuestrada durante 21 días en una zona rural de Entrerríos, Antioquia. Los captores exigían una suma de mil millones de pesos a su familia.",
+   "enfoques": "El Tiempo destaca la reacción del presidente Abelardo De La Espriella ordenando intensificar la ofensiva contra estructuras criminales, mientras que Semana se limita a informar los detalles básicos del rescate.",
+   "blind": "derecha",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/29/6b335a1e31819.png",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/rescatan-a-mujer-secuestrada-durante-21-dias-en-zona-rural-de-entrerrios-antioquia-captores-exigian-1-000-millones-a-su-familia-por-liberarla-3612429",
+     "title": "Rescatan a mujer que estuvo secuestrada durante 21 días en zona rural de Entrerríos, Antioquia: captores exigían $1.000 millones a su familia"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/medellin/articulo/rescatan-a-mujer-de-63-anos-que-fue-secuestrada-el-7-de-diciembre-en-entrerrios-antioquia/202615/",
+     "title": "Rescatan a mujer de 63 años que fue secuestrada el 7 de diciembre en Entrerríos, Antioquia"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Líderes mundiales condenan el ataque militar de Estados Unidos a Cuba",
+   "resumen": "El ataque estadounidense contra objetivos navales en La Habana ha generado condenas internacionales por parte de diversos líderes y gobiernos. Cuba declaró que no representa una amenaza para Estados Unidos.",
+   "enfoques": "The Guardian destaca la respuesta del líder cubano prometiendo no rendirse, así como la condena específica de China y la Unión Europea por violación del derecho internacional.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/7423bf7599e741454ececadb104bc2fb63049b3f/573_0_2232_1786/master/2232.jpg?width=700&quality=85&auto=format&fit=max&s=af304a455cce90397e37041cd9959af2",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+     "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf",
+     "title": "World leaders condemn US strike on Cuba"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Superintendencia interviene a la caja de compensación Comfenalco Santander",
+   "resumen": "La Supersubsidio ordenó la intervención de Comfenalco Santander por un periodo de 12 meses y separó de su cargo al director administrativo. La medida se tomó debido a fallas de control e inconsistencias contables.",
+   "enfoques": "Portafolio detalla que las irregularidades persistieron a pesar de los planes de mejoramiento previos presentados por la entidad.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/07/07/6a4d5c94045fd.webp",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/supersubsidio-interviene-a-comfenalco-santander-por-inconsistencias-contables-y-fallas-de-control-509173",
+     "title": "Supersubsidio interviene a Comfenalco Santander por inconsistencias contables y fallas de control"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/supersubsidio-intervino-a-comfenalco-santander-por-12-meses-4555688",
+     "title": "Supersubsidio intervino a Comfenalco Santander por 12 meses"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Niña de un año muere ahogada en Soledad, Atlántico",
+   "resumen": "Una menor de un año de edad falleció por inmersión tras ser hallada dentro de un tanque con agua. El trágico suceso ocurrió en un apartamento ubicado en un conjunto residencial del municipio de Soledad.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GTVY2EHVH5FLFJDY6BS4Y2VTAE.jpg?auth=559a3596523842e9a8115b17bf9cf8078b0badd04c08fef89a45d69c538839eb&smart=true&width=1000&height=667",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/barranquilla/tragedia-en-el-atlantico-nina-de-apenas-un-ano-de-edad-murio-por-inmersion-tras-ser-hallada-dentro-de-un-tanque-con-agua-en-soledad-3612394",
+     "title": "Tragedia en el Atlántico: niña de apenas un año de edad murió por inmersión tras ser hallada dentro de un tanque con agua en Soledad"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/barranquilla/articulo/tragedia-en-soledad-atlantico-nina-de-un-ano-murio-en-un-recipiente-con-agua/202658/",
+     "title": "Tragedia en Soledad, Atlántico: niña de un año murió en un recipiente con agua"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "Ciberdelincuentes exponen datos salariales de trabajadores en Países Bajos",
+   "resumen": "Ciberdelincuentes accedieron durante casi dos semanas a los datos salariales de trabajadores neerlandeses tras vulnerar un servidor de Cash Software. Entre la información comprometida se encuentran números de seguridad social, cuentas bancarias y datos de remuneración.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.telegraaf.nl/public/incoming/ilzlcp-gettyimages-2186361818.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2186361818.jpg",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/economie/consument/salaris-nederlanders-op-straat-na-hack-cybercriminelen-kan-ernstige-gevolgen-hebben-voor-werknemers/166841502.html",
+     "title": "Salaris Nederlanders op straat na hack cybercriminelen: ‘Kan ernstige gevolgen hebben voor werknemers’"
+    }
+   ]
+  }
+ ]
+}
