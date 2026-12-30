@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbiased — miércoles 30 de diciembre de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400;1,8..60,700&display=swap" rel="stylesheet">
+<style>
+  /* Tema oscuro: "papel" casi negro y cálido, "tinta" color hueso. */
+  :root {
+    color-scheme: dark;
+    --yellow: #ffc500;   /* único color: solo marca los puntos ciegos */
+    --ink: #ece8df;
+    --cream: #121110;
+    --white: #1b1a18;    /* superficie de la barra superior */
+    --panel: #26241f;
+    --rule: #3a3833;
+    --caption: #a8a399;
+    --mute: #77736b;
+    --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+    --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--cream); }
+  body { margin: 0; color: var(--ink); font: 16px/1.38 var(--serif); letter-spacing: .01em; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  .utility { background: var(--white); border-bottom: 1px solid var(--rule); }
+  .utility .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; padding-bottom: 8px;
+                   font: 700 13px/1.25 var(--sans); letter-spacing: .01em; text-transform: uppercase; }
+  .utility nav { display: flex; gap: 16px; }
+
+  .masthead { padding: 22px 0 16px; }
+  .wordmark { margin: 0; font-weight: 700; font-style: italic; font-size: 52px; line-height: 1; letter-spacing: -.02em; text-align: center; }
+  .sections { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0;
+              text-align: center; font-size: 13px; letter-spacing: .075em; text-transform: uppercase; }
+  .sections span { color: var(--mute); padding: 0 10px; }
+
+  .eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .eyebrow small { font-weight: 400; color: var(--caption); letter-spacing: .05em; }
+  h2, h3, h4 { margin: 0 0 8px; font-weight: 400; text-wrap: balance; overflow-wrap: break-word; }
+  .h-display { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.02; letter-spacing: -.02em; }
+  .h-lg { font-size: 28px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-md { font-size: 24px; line-height: 1.2;  letter-spacing: -.02em; }
+  .h-sm { font-size: 20px; line-height: 1.25; letter-spacing: -.02em; }
+  p { margin: 0 0 8px; }
+  .angles { font-style: italic; font-size: 15px; }
+  img { display: block; width: 100%; height: auto; object-fit: cover; background: var(--panel); filter: brightness(.9); }
+  .credit { font-size: 12px; color: var(--mute); margin: 4px 0 10px; }
+
+  .sources { font-size: 13px; line-height: 1.45; color: var(--caption); font-variant: small-caps; letter-spacing: .05em;
+             border-top: 1px solid var(--rule); padding-top: 6px; margin-top: 10px; }
+  /* Medidor de sesgo: barra de 5 tramos, de izquierda a derecha; claros los lados que cubren la historia */
+  .meter { display: flex; align-items: center; margin: 2px 0 6px;
+           font: 700 11px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--caption); }
+  .meter::before { content: "Izq"; margin-right: 6px; }
+  .meter::after { content: "Der"; margin-left: 6px; }
+  .meter i { width: 28px; height: 9px; background: var(--rule); }
+  .meter i + i { box-shadow: inset 2px 0 0 var(--cream); }
+  .meter i.on { background: var(--ink); }
+  .lead .meter i { width: 40px; height: 12px; }
+  /* El único amarillo de la página: lo que de verdad importa para leer con criterio. */
+  .blind { display: inline-block; margin-top: 6px; padding: 1px 6px; background: var(--yellow);
+           font: 700 12px/1.4 var(--sans); letter-spacing: .02em; text-transform: uppercase; color: #000; }
+
+  .grid { display: grid; grid-template-columns: 1.55fr 1fr 300px; padding: 24px 0 8px; }
+  .grid.cols-2 { grid-template-columns: 1.55fr 1fr; }
+  .grid.cols-1 { grid-template-columns: 1fr; }
+  .grid > * { padding: 0 20px; }
+  .grid > *:first-child { padding-left: 0; }
+  .grid > *:last-child { padding-right: 0; }
+  .grid > * + * { border-left: 1px solid var(--rule); }
+  .story { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }
+  .story:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .lead img { aspect-ratio: 3 / 2; margin-top: 12px; }
+  .lead .summary { font-size: 18px; line-height: 1.44; }
+  .mid img { aspect-ratio: 16 / 10; margin-bottom: 4px; }
+
+  .card { margin-bottom: 20px; }
+  .card h3 { margin: 0; padding: 8px 12px; font-size: 13px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+  .card .item { padding: 12px; border-bottom: 1px solid var(--rule); }
+  .card .item:last-of-type { border-bottom: 0; }
+  .card .sources { border-top: 0; padding-top: 0; margin-top: 4px; }
+  /* Colombia: amarillo (mitad), azul y rojo */
+  .card.co { background: #1f1c10; }
+  .card.co h3 { background: #003893; color: #fff; border-top: 10px solid #fcd116; border-bottom: 5px solid #ce1126; }
+  /* Países Bajos: rojo, blanco y azul en franjas iguales */
+  .card.nl { background: #151923; }
+  .card.nl h3 { background: #fff; color: #21468b; border-top: 7px solid #ae1c28; border-bottom: 7px solid #21468b; }
+
+  .row-title { border-top: 1px solid var(--ink); padding-top: 8px; margin-top: 40px; }
+  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 12px 0 0; }
+  .features img { aspect-ratio: 4 / 3; border-radius: 8px; margin-bottom: 10px; }
+
+  footer { border-top: 1px solid var(--rule); margin-top: 56px; padding: 16px 0 40px;
+           font-size: 13px; color: var(--caption); letter-spacing: .05em; }
+  footer a { text-decoration: underline; text-underline-offset: 2px; }
+
+  /* Celular: una columna, titulares igual de grandes */
+  @media (max-width: 860px) {
+    .wrap { padding: 0 16px; }
+    .masthead { padding: 16px 0 12px; }
+    .wordmark { font-size: 44px; }
+    .sections { overflow-x: auto; white-space: nowrap; text-align: left; }
+    .grid, .grid.cols-2, .features { grid-template-columns: 1fr; }
+    .grid > * { padding: 0; }
+    .grid > * + * { border-left: 0; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 16px; }
+    .h-display { font-size: 40px; }
+    .utility .wrap { font-size: 12px; }
+    .utility nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="utility"><div class="wrap">
+  <span>Edición de la mañana · miércoles 30 de diciembre de 2026</span>
+  <nav><a href="#archivo">Ediciones anteriores</a><a href="https://github.com/manuelpedrazab30/noticias#readme">Cómo funciona</a></nav>
+</div></div>
+<div class="wrap">
+  <header>
+    <div class="masthead"><h1 class="wordmark">Unbiased</h1></div>
+    <nav class="sections"><a href="#t-geopolitica">Geopolítica</a><span>|</span><a href="#t-economia">Economía</a><span>|</span><a href="#t-colombia">Colombia</a><span>|</span><a href="#t-paises_bajos">Países Bajos</a><span>|</span><a href="#t-limburg">Maastricht</a></nav>
+  </header>
+  <main>
+    <div class="grid cols-3"><article class="lead" id="t-geopolitica"><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h2 class="h-display">Ataques en Ucrania dejan muertos antes de un alto el fuego</h2><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg" alt="" referrerpolicy="no-referrer" fetchpriority="high"><p class="credit">Foto: BBC</p><div class="summary"><p>Se registraron ataques rusos en Ucrania que causaron víctimas mortales y daños materiales en diversas regiones. Las acciones ocurrieron poco antes de la entrada en vigor de un alto el fuego.</p><p class="angles">DW destacó que el alto el fuego fue mediado por Estados Unidos y mencionó el número específico de heridos, mientras que Al Jazeera y BBC se enfocaron en los cortes de energía y el intercambio de prisioneros.</p></div><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><section class="mid"><article class="story"><img src="https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f6ccdf3c4952d745a2efec6d021217a5" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: The Guardian</p><p class="eyebrow">Geopolítica <small>· 3 medios</small></p><h3 class="h-lg">Película Dune será proyectada en China tras controversia</h3><p>La película Dune será proyectada en cines de China tras un retraso inicial. La cancelación previa ocurrió debido a declaraciones de un diseñador sobre el Dalai Lama.</p><p class="angles">The Guardian y DW detallaron que las proyecciones iniciales fueron canceladas tras las declaraciones de un diseñador de vestuario sobre el líder espiritual, un matiz menos desarrollado por Al Jazeera.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><a href="https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks">The Guardian</a>, izq. · <a href="https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq.</div><span class="blind">Punto ciego · solo izquierda</span></article><article class="story" id="t-colombia"><img src="https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/30/6b34c1af87c09.png" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: El Tiempo</p><p class="eyebrow">Colombia <small>· 2 medios</small></p><h3 class="h-md">Ataque con drones contra el Ejército en Antioquia deja un muerto</h3><p>Un ataque con drones contra tropas del Ejército en Amalfi, Antioquia, dejó un soldado profesional muerto y dos uniformados heridos. El Ejército señaló al ELN como el presunto responsable.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i class="on"></i></span><a href="https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-tropas-en-amalfi-antioquia-dejo-soldado-profesional-muerto-y-dos-uniformados-heridos-ejercito-senala-presunto-responsable-3612679">El Tiempo</a>, ~c.-der. · <a href="https://www.semana.com/nacion/medellin/articulo/nuevo-ataque-con-drones-contra-el-ejercito-asesinan-a-un-soldado-y-dejan-dos-heridos-en-antioquia/202612/">Semana</a>, ~der.</div><span class="blind">Punto ciego · solo derecha</span></article><article class="story"><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h3 class="h-sm">Investigan colapso de edificio en Leverkusen que dejó ocho muertos</h3><p>El número de muertos tras el colapso de un edificio en Leverkusen aumentó a ocho, incluyendo a una niña de siete años. La policía investiga imágenes y la posibilidad de que la explosión fuera provocada deliberadamente por un residente.</p><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article></section><aside><section class="card co"><h3>Colombia</h3><div class="item" id="t-economia"><p class="eyebrow">Economía <small>· 2 medios</small></p><h4 class="h-sm">Dian fija la UVT en $55.673 para 2027 tras aumento por inflación</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i></i></span><a href="https://www.portafolio.co/economia/uvt-2027-en-colombia-que-es-para-que-sirve-y-cuales-son-los-indicadores-y-tarifas-que-cambiaran-con-el-ajuste-509237">Portafolio</a>, ~c.-der. · <a href="https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150">La República</a>, ~c.-der.</div><span class="blind">Punto ciego · solo derecha</span></div></section><section class="card nl"><h3>Países Bajos y Maastricht</h3><div class="item" id="t-limburg"><h4 class="h-sm">Empresarios neerlandeses tienen plazo para saldar deudas de coronavirus</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i class="on"></i><i></i><i></i></span><a href="https://www.limburger.nl/economie/klok-tikt-voor-73.000-ondernemers-met-coronaschuld/166877828.html">De Limburger</a>, ~centro</div></div><div class="item" id="t-paises_bajos"><h4 class="h-sm">Consejo de Estado de Países Bajos emitirá fallo sobre proyecto de CO2</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i></i><i></i><i class="on"></i><i></i></span><a href="https://nos.nl/l/2645818">NOS</a>, c.-der.</div></div></section></aside></div>
+    <p class="eyebrow row-title">También hoy</p><div class="features"><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6db1/live/6f6206e0-0440-11f2-b462-6bbda1ac84cb.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Fallece Philomena Lee a los 93 años</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span><a href="https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93">The Guardian</a>, izq. · <a href="https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg" alt="" referrerpolicy="no-referrer" loading="lazy"><p class="credit">Foto: BBC</p><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Niño de 11 años es nombrado líder budista en Mongolia</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&amp;at_campaign=rss">BBC</a>, centro</div></article><article><p class="eyebrow">Geopolítica <small>· 2 medios</small></p><h4 class="h-sm">Bangladesh implementa operativo tras intento de retorno de Hasina</h4><div class="sources"><span class="meter" title="Orientación de los medios, de izquierda a derecha"><i></i><i class="on"></i><i></i><i></i><i></i></span><a href="https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss">Al Jazeera</a>, c.-izq. · <a href="https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf">DW</a>, c.-izq.</div><span class="blind">Punto ciego · solo izquierda</span></article></div>
+  </main>
+  <footer id="archivo">
+    <p>Orientación: AllSides y Media Bias/Fact Check · ~ = estimación propia</p>
+    <p>Ediciones anteriores: <a href="../archivo/2026-12-29.html">2026-12-29</a> · <a href="../archivo/2026-12-28.html">2026-12-28</a> · <a href="../archivo/2026-12-27.html">2026-12-27</a> · <a href="../archivo/2026-12-26.html">2026-12-26</a> · <a href="../archivo/2026-12-25.html">2026-12-25</a> · <a href="../archivo/2026-12-24.html">2026-12-24</a> · <a href="../archivo/2026-12-23.html">2026-12-23</a> · <a href="../archivo/2026-12-22.html">2026-12-22</a> · <a href="../archivo/2026-12-21.html">2026-12-21</a> · <a href="../archivo/2026-12-20.html">2026-12-20</a> · <a href="../archivo/2026-12-19.html">2026-12-19</a> · <a href="../archivo/2026-12-18.html">2026-12-18</a> · <a href="../archivo/2026-12-17.html">2026-12-17</a> · <a href="../archivo/2026-12-16.html">2026-12-16</a></p>
+  </footer>
+</div>
+</body>
+</html>
