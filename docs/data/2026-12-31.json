@@ -1,0 +1,254 @@
+{
+ "day": "2026-12-31",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Alud en Cachemira deja decenas de muertos y desaparecidos",
+   "resumen": "Una avalancha sepultó una aldea en la región de Cachemira en medio de fuertes nevadas. Se reportan al menos 28 cuerpos recuperados, mientras que entre 60 y 65 personas están desaparecidas o se teme que hayan muerto.",
+   "enfoques": "Al Jazeera y The Guardian destacan la cifra de 65 fallecidos y las peores nevadas en décadas, mientras que BBC y DW informan de 28 muertos confirmados y más de 60 desaparecidos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+     "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+     "title": "India news: Scores feared dead after avalanche buries Kashmir village"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Accidente de autobús en Turquía deja 23 muertos",
+   "resumen": "Un autobús turístico que se dirigía a Georgia cayó por una pendiente tras perder el control en una carretera con hielo en el noreste de Turquía. El siniestro dejó 23 personas fallecidas y 25 heridas.",
+   "enfoques": "The Guardian menciona la declaración del gobernador local sobre el motivo del accidente, mientras que DW detalla la ubicación exacta en la carretera Erzurum-Tortum.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+     "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+     "title": "Dozens killed after tour bus plunges down slope in Turkiye"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+     "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Trump firma ley para prohibir vehículos chinos en EE. UU.",
+   "resumen": "Donald Trump firmó una legislación que prohíbe la venta de automóviles chinos en el mercado estadounidense hasta al menos 2042. La medida cuenta con el apoyo de la industria automotriz y del Congreso, mientras que China criticó la decisión.",
+   "enfoques": "DW y The Guardian resaltan que la prohibición se extiende hasta el año 2042 y mencionan las preocupaciones sobre seguridad nacional y empleos.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+     "title": "Trump signs bill banning Chinese car sales in US until at least 2042"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+     "title": "US: Trump signs bill banning Chinese cars until 2042"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump signs legislation to ban Chinese cars from US market"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Ataque con cilindros bomba contra base militar en Tolima",
+   "resumen": "Una base del Ejército en Ataco, Tolima, sufrió un atentado con cilindros bomba este jueves. El ataque dejó dos personas heridas y generó el rechazo de la gobernadora departamental.",
+   "enfoques": "",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4XCLSVN7UJCPHFHO425RZTGT7I.png?auth=491e64ccf561f680c094d72a245c0fa3f5cafc23a8660916aefd16712c50b204&smart=true&width=416&height=561",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-cilindros-bomba-contra-base-del-ejercito-en-ataco-tolima-deja-dos-heridos-gobernadora-cito-a-consejo-extraordinario-de-seguridad-3612927",
+     "title": "Atentado con cilindros bomba contra base del Ejército en Ataco, Tolima, deja dos heridos: gobernadora citó a consejo extraordinario de seguridad"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/ataque-con-cilindros-bomba-contra-base-militar-en-ataco-tolima-hay-dos-personas-heridas/202612/",
+     "title": "Ataque con cilindros bomba contra base militar en Ataco, Tolima: hay dos personas heridas"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Irán advierte que está preparado ante posibles ataques de EE. UU.",
+   "resumen": "El ministro de Relaciones Exteriores de Irán advirtió a Estados Unidos contra nuevos ataques tras reportes de que el presidente Donald Trump evalúa operaciones militares. El funcionario afirmó que las fuerzas iraníes están preparadas para el conflicto.",
+   "enfoques": "The Guardian detalla que el canciller afirmó que las fuerzas están más preparadas que en cualquier momento desde febrero, en un intento por forzar negociaciones.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=700&quality=85&auto=format&fit=max&s=006bff68504b5412de43d53a43a73fbe",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+     "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+     "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Detienen a hombre tras asesinato de niña romaní en Hungría",
+   "resumen": "Un hombre de 56 años fue arrestado en Hungría como sospechoso de disparar y matar a una niña romaní de nueve años. Según el primer ministro Péter Magyar, el sospechoso había publicado amenazas racistas en línea.",
+   "enfoques": "",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/88fa283cedb2e4c65ec397a5e5d3835f95796ecf/0_379_3862_3089/master/3862.jpg?width=700&quality=85&auto=format&fit=max&s=d93a2c7f7c8a7ae0136618128db9df71",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+     "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+     "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Camarógrafo de Al Jazeera muere en ataque en Sudán",
+   "resumen": "Al-Tayeb Hassan, camarógrafo de Al Jazeera, murió en un ataque con dron contra un hotel en la ciudad sudanesa de Gedaref. El hecho ocurre en medio de múltiples explosiones reportadas en la zona.",
+   "enfoques": "Al Jazeera enfatiza el conteo histórico de sus colaboradores caídos desde 1996, mientras que BBC reporta el contexto general de las explosiones en Gedaref.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+     "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Investigación vincula a Jeffrey Epstein con tráfico de mujer británica",
+   "resumen": "Una comisión investigadora en Nuevo México alegó que Jeffrey Epstein traficó a una mujer desde el Reino Unido hacia su rancho. El informe estatal también incluye testimonios sobre la presencia de figuras públicas en la propiedad.",
+   "enfoques": "The Guardian incluye detalles específicos del informe sobre un ex aseverando la estancia de Andrew Mountbatten-Windsor en el rancho.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+     "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Déficit fiscal de Colombia alcanza el 5,6% del PIB",
+   "resumen": "El déficit fiscal de Colombia llegó al 5,6% del PIB, según el seguimiento más reciente del CARF. Se trata del nivel más alto registrado desde 2014, sin contar el periodo de la pandemia.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/20/6ad7e70f9ad7b.png",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/gobierno/deficit-fiscal-de-colombia-llega-a-5-6-del-pib-el-mas-alto-desde-2014-sin-contar-la-pandemia-509336",
+     "title": "Déficit fiscal de Colombia llega a 5,6% del PIB, el más alto desde 2014 sin contar la pandemia"
+    }
+   ]
+  },
+  {
+   "topic": "limburg",
+   "title": "Limburg afronta un año de contrastes económicos",
+   "resumen": "La economía de la región de Limburg experimentó un año de grandes contradicciones marcado por la presión sobre la base industrial tradicional y la asignación de fondos para la innovación.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://prod-img.limburger.nl/public/ece-incoming/7zn67l-eindejaarslijstjes-2026-top-10.jpg/alternates/BASE_SIXTEEN_NINE/EINDEJAARSLIJSTJES%202026%20-%20TOP%2010.jpg",
+   "image_source": "De Limburger",
+   "outlets": [
+    {
+     "name": "De Limburger",
+     "label": "~centro",
+     "link": "https://www.limburger.nl/economie/jaar-van-economische-tegenstellingen-in-limburg-crisissfeer-in-industrie-miljoenen-voor-innovatie/166631731.html",
+     "title": "Jaar van economische tegenstellingen in Limburg: crisissfeer in industrie, miljoenen voor innovatie"
+    }
+   ]
+  }
+ ]
+}
