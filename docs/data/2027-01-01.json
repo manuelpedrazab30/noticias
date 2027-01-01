@@ -1,0 +1,278 @@
+{
+ "day": "2027-01-01",
+ "ai": "Gemini/gemini-3.5-flash",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Una avalancha en Cachemira deja decenas de muertos y desaparecidos",
+   "resumen": "Una avalancha enterró un pueblo en la Cachemira administrada por India y causó decenas de muertos. Las operaciones de rescate continúan entre intensas nevadas que dificultan las labores.",
+   "enfoques": "Mientras BBC y Al Jazeera destacan las oraciones fúnebres y la cifra inicial de más de 40 muertos, DW y The Guardian elevan la cifra de fallecidos a al menos 65 personas.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+     "title": "Indian-administered Kashmir mourns avalanche victims"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+     "title": "India news: Race to find 34 people missing under snow in Kashmir"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ataques israelíes en Gaza provocan la muerte de más de diez personas",
+   "resumen": "Nuevos bombardeos israelíes en Gaza provocaron la muerte de más de diez personas, incluyendo varios miembros de una misma familia. Los servicios de rescate y funcionarios de salud reportaron las víctimas tras los continuos ataques.",
+   "enfoques": "Al Jazeera y DW precisan que entre los fallecidos hay niños y siete miembros de una misma familia, mientras que DW añade la realización de una protesta multitudinaria en Estambul.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+     "title": "Israeli attacks in Gaza kill 15, including two children"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+     "title": "Family killed as Israeli strikes on Gaza continue"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Ciudades de todo el mundo dan la bienvenida al año 2027",
+   "resumen": "Diversas ciudades alrededor del mundo recibieron el año 2027 con celebraciones festivas. Los festejos incluyeron exhibiciones de fuegos artificiales y eventos públicos desde el Pacífico hasta Nueva York.",
+   "enfoques": "Al Jazeera y BBC centran sus reportes en las imágenes y espectáculos visuales, mientras que DW destaca el seguimiento cronológico global desde las islas del Pacífico hasta Times Square.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+     "title": "Who did New Year best? The world welcomes 2027"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+     "title": "New Year's Eve: How the world ushered in 2027"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+     "title": "In pictures: World rings in new year with spectacular celebrations"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Trump invoca una ley anticomunista de la Guerra Fría",
+   "resumen": "El presidente de Estados Unidos invocó una ley anticomunista de la época de la Guerra Fría tras un ataque a Cuba. Críticos advierten que la medida busca perseguir a disidentes y simpatizantes del gobierno cubano, aunque el mandatario defiende que es un asunto de seguridad nacional.",
+   "enfoques": "The Guardian enfatiza que la aplicación de la norma podría ser inconstitucional, mientras DW contrapone la postura de seguridad nacional de Trump con las críticas sobre la libertad de expresión.",
+   "blind": "izquierda",
+   "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34",
+   "image_source": "The Guardian",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+     "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+    },
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+     "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+     "title": "Trump revives anti-communist Cold War law"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos aumenta los aranceles a los vehículos importados de Canadá",
+   "resumen": "El gobierno de Estados Unidos incrementó los aranceles a los vehículos y partes automotrices procedentes de Canadá. El primer ministro canadiense, Mark Carney, afirmó que este aumento viola los acuerdos comerciales vigentes.",
+   "enfoques": "The Guardian especifica que la tasa subió del 25% al 35%, mientras que BBC resalta el posible impacto en el sector automotriz norteamericano.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "title": "US raises tariffs on Canadian vehicles, auto parts"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Tensiones entre Estados Unidos e Irán tras informes de posibles ataques",
+   "resumen": "El gobierno de Irán declaró estar preparado ante cualquier agresión tras reportes de que la administración estadounidense evaluaba ataques militares. Por su parte, el presidente Donald Trump afirmó que no hay nada inminente planificado contra dicho país.",
+   "enfoques": "BBC reportó un aumento del 6% en los precios del petróleo tras las informaciones sobre los ataques, mientras Al Jazeera destacó una reunión de ministros de Exteriores convocada por Irán.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+     "title": "Iran to host foreign ministers of five nations for regional security talks"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+     "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Rusia y Ucrania intercambian prisioneros en medio de una tregua temporal",
+   "resumen": "Rusia y Ucrania realizaron un nuevo intercambio de prisioneros de guerra coincidiendo con un alto el fuego de 48 horas. La tregua de Año Nuevo se mantiene en su mayoría a pesar de denuncias cruzadas sobre violaciones al acuerdo.",
+   "enfoques": "DW especifica el número exacto de 350 prisioneros canjeados por bando, mientras que Washington Examiner resalta que es el segundo de tres ceses al fuego previstos para las festividades.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+     "title": "Russia, Ukraine exchange 350 POWs each in latest swap"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
+    },
+    {
+     "name": "Washington Examiner",
+     "label": "centro-der",
+     "link": "https://www.washingtonexaminer.com/news/world/4848784/ukraine-russia-exchange-prisoners-airstrikes-ceasefire/",
+     "title": "Ukraine and Russia exchange prisoners and airstrikes as second holiday ceasefire commences"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "El presidente Abelardo De La Espriella ordena un bombardeo en La Guajira",
+   "resumen": "El mandatario Abelardo De La Espriella autorizó a la Fuerza Aérea a realizar un bombardeo contra objetivos narcoterroristas en La Guajira. Las autoridades señalaron que se entregarán detalles sobre los resultados de la operación militar.",
+   "enfoques": "Semana destaca que la orden se ejecutó en la madrugada de Año Nuevo, mientras El Tiempo resalta el anuncio de entregas futuras sobre los resultados.",
+   "blind": "derecha",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YIXXN7VS2JGWXLY3TT2VOGN7DQ.jpg?auth=6964199ecdfdf4f29246d73c99f0b6126080944934fb9494baa9c4b6a041cb41&smart=true&width=1280&height=720",
+   "image_source": "Semana",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
+     "title": "Presidente Abelardo De La Espriella anunció bombardeo contra objetivos narcoterroristas en La Guajira: esto se sabe de la operación"
+    },
+    {
+     "name": "Semana",
+     "label": "~derecha",
+     "link": "https://www.semana.com/nacion/articulo/presidente-abelardo-de-la-espriella-ordena-bombardeo-aereo-en-la-guajira-durante-la-madrugada-de-ano-nuevo/202711/",
+     "title": "Presidente Abelardo De La Espriella ordena bombardeo aéreo en La Guajira durante la madrugada de Año Nuevo"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "La ANDI respalda el incremento de la UPC para el año 2027",
+   "resumen": "El gremio empresarial ANDI respaldó el aumento del 12,1 % en la Unidad de Pago por Capitación para el año 2027. La organización advirtió que persisten los retos financieros y los problemas de siniestralidad en el sistema de salud.",
+   "enfoques": "Portafolio señala que la cifra se ajustó al rango estimado por la ANDI entre 11,3 % y 13,3 %, mientras La República resalta la proyección de la siniestralidad del 103,6 % para 2026.",
+   "blind": "derecha",
+   "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/02/6b106dd53ba75.r_d.389-339-0.jpeg",
+   "image_source": "Portafolio",
+   "outlets": [
+    {
+     "name": "Portafolio",
+     "label": "~centro-der",
+     "link": "https://www.portafolio.co/economia/finanzas/andi-respalda-aumento-del-12-1-en-la-upc-para-2027-pero-advierte-que-persisten-brechas-financieras-en-salud-509386",
+     "title": "Andi respalda aumento del 12,1% en la UPC para 2027, pero advierte que persisten brechas financieras en salud"
+    },
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/andi-respaldo-el-aumento-de-12-1-de-la-upc-para-2027-4557216",
+     "title": "Andi respaldó el aumento de 12,1% de la UPC para 2027, en medio de los retos del sistema"
+    }
+   ]
+  },
+  {
+   "topic": "paises_bajos",
+   "title": "Ciberataque a una plataforma de empleo afecta a la policía holandesa",
+   "resumen": "Un ataque informático a la plataforma de selección Ubeeo afectó los datos de la policía holandesa y de miles de solicitantes de empleo. Las autoridades iniciaron una investigación penal y evalúan el impacto de la filtración en la organización.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://images.cdn.nos.nl/4/D/5/h/r/T/8kQZumkwPj64dMsaa7Uag2tuMProFg8MqTiH9Fa/124x39x720x405-720x405.webp",
+   "image_source": "NOS",
+   "outlets": [
+    {
+     "name": "NOS",
+     "label": "centro-der",
+     "link": "https://nos.nl/l/2646080",
+     "title": "Hack bij sollicitatieplatform treft ook politie: opsporingsonderzoek gestart"
+    }
+   ]
+  }
+ ]
+}
