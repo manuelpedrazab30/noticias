@@ -1,0 +1,115 @@
+{
+ "day": "2027-01-02",
+ "ai": "Gemini/gemini-3.5-flash-lite",
+ "stories": [
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos e Israel lanzan ataques aéreos contra Irán",
+   "resumen": "Estados Unidos e Israel iniciaron una nueva campaña de ataques aéreos contra Irán en medio de tensiones bilaterales. Según The Guardian, la acción fue anunciada por el presidente estadounidense y generó respuestas iraníes contra Israel y aliados en el Golfo.",
+   "enfoques": "The Guardian destaca la reanudación del conflicto atribuida al presidente estadounidense, mientras que BBC y DW se centran en el reporte general de las explosiones y los anuncios militares.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "The Guardian",
+     "label": "izquierda",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+    },
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+     "title": "US, Israel launch strikes on Iran, Trump and Israeli military say"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "title": "Why have the US and Israel launched fresh strikes on Iran?"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos utiliza la bomba GBU-43/B contra Irán",
+   "resumen": "Estados Unidos empleó su mayor munición no nuclear contra Irán. Según Al Jazeera, el ataque se llevó a cabo en una isla iraní en el estrecho de Ormuz.",
+   "enfoques": "BBC describe el armamento como su munición no nuclear más potente, mientras que Al Jazeera analiza las razones específicas detrás de su uso en el estrecho de Ormuz.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "label": "centro-izq",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+     "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about US and Israel's latest strikes on Iran"
+    }
+   ]
+  },
+  {
+   "topic": "geopolitica",
+   "title": "Estados Unidos incrementa los aranceles a vehículos y autopartes de Canadá",
+   "resumen": "El gobierno de Estados Unidos aumentó los aranceles a los vehículos y autopartes procedentes de Canadá. Expertos señalan que esta medida afecta al sector automotriz norteamericano, según la BBC.",
+   "enfoques": "DW enfatiza las declaraciones del primer ministro canadiense Mark Carney calificando la medida como una violación a un acuerdo comercial, mientras que la BBC resalta el impacto económico y la escalada en la guerra comercial.",
+   "blind": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "image_source": "BBC",
+   "outlets": [
+    {
+     "name": "DW",
+     "label": "centro-izq",
+     "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "title": "US raises tariffs on Canadian vehicles, auto parts"
+    },
+    {
+     "name": "BBC",
+     "label": "centro",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+    }
+   ]
+  },
+  {
+   "topic": "colombia",
+   "title": "Mueren dos explosivistas al activarse un carro bomba en Meta",
+   "resumen": "Dos integrantes de las estructuras de 'Iván Mordisco' murieron tras la activación accidental de un carro bomba. El hecho ocurrió en un sector despoblado del municipio de Puerto Gaitán durante su traslado.",
+   "enfoques": "",
+   "blind": "",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2027/01/01/6b3862db68d62.jpeg",
+   "image_source": "El Tiempo",
+   "outlets": [
+    {
+     "name": "El Tiempo",
+     "label": "~centro-der",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/dos-explosivistas-de-ivan-mordisco-murieron-al-activarse-carro-bomba-en-puerto-gaitan-meta-3613196",
+     "title": "Dos explosivistas de ‘Iván ‘Mordisco’ murieron al activarse carro bomba en Puerto Gaitán, Meta"
+    }
+   ]
+  },
+  {
+   "topic": "economia",
+   "title": "Colpensiones recibirá transferencia de recursos para mesadas de pensionados",
+   "resumen": "Colpensiones recibirá una transferencia de recursos para el pago de mesadas de personas provenientes de las administradoras de fondos de pensiones. La entidad deberá informar qué usuarios ya cobran su pensión para que se realicen los traslados correspondientes de fondos.",
+   "enfoques": "",
+   "blind": "",
+   "image": null,
+   "image_source": null,
+   "outlets": [
+    {
+     "name": "La República",
+     "label": "~centro-der",
+     "link": "https://www.larepublica.co/economia/colpensiones-recibira-billonaria-tranferencia-para-mesadas-de-quienes-vienen-de-las-afp-4557635",
+     "title": "Colpensiones recibirá billonaria tranferencia para mesadas de quienes vienen de las AFP"
+    }
+   ]
+  }
+ ]
+}
